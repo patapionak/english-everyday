@@ -1,6 +1,847 @@
 {
   "id": "cafe",
   "title": "Кафе и ресторан",
-  "items": [],
-  "dialogues": []
+  "intro": "Столик, меню, заказ, еда с собой, аллергии, счёт и чаевые.",
+  "note": "Чаевые: в США принято оставлять 15–20 %, в Европе обычно 5–10 % или округлить сумму. Если в счёте написано service included, чаевые уже включены.",
+  "items": [
+    {
+      "id": "cafe-001",
+      "type": "word",
+      "level": "A1",
+      "group": "Кафе и меню",
+      "en": "cafe",
+      "ru": "кафе",
+      "ipa": "/kæˈfeɪ/",
+      "ruPron": "кэфэ́й"
+    },
+    {
+      "id": "cafe-002",
+      "type": "word",
+      "level": "A1",
+      "group": "Кафе и меню",
+      "en": "menu",
+      "ru": "меню",
+      "ipa": "/ˈmenjuː/",
+      "ruPron": "мэ́нью"
+    },
+    {
+      "id": "cafe-003",
+      "type": "word",
+      "level": "A1",
+      "group": "Кафе и меню",
+      "en": "table",
+      "ru": "столик, стол",
+      "ipa": "/ˈteɪbəl/",
+      "ruPron": "тэ́йбл"
+    },
+    {
+      "id": "cafe-004",
+      "type": "word",
+      "level": "A1",
+      "group": "Кафе и меню",
+      "en": "waiter",
+      "ru": "официант",
+      "ipa": "/ˈweɪtər/",
+      "ruPron": "уэ́йтэр",
+      "alt": [
+        {
+          "en": "server"
+        }
+      ],
+      "note": "Официантка — waitress /ˈweɪtrəs/."
+    },
+    {
+      "id": "cafe-005",
+      "type": "word",
+      "level": "A1",
+      "group": "Кафе и меню",
+      "en": "breakfast",
+      "ru": "завтрак",
+      "ipa": "/ˈbrekfəst/",
+      "ruPron": "брэ́кфэст"
+    },
+    {
+      "id": "cafe-006",
+      "type": "word",
+      "level": "A1",
+      "group": "Кафе и меню",
+      "en": "lunch",
+      "ru": "обед",
+      "ipa": "/ˈlʌntʃ/",
+      "ruPron": "ла́нч"
+    },
+    {
+      "id": "cafe-007",
+      "type": "word",
+      "level": "A1",
+      "group": "Кафе и меню",
+      "en": "dinner",
+      "ru": "ужин",
+      "ipa": "/ˈdɪnər/",
+      "ruPron": "ди́нэр"
+    },
+    {
+      "id": "cafe-008",
+      "type": "word",
+      "level": "A2",
+      "group": "Кафе и меню",
+      "en": "starter",
+      "ru": "закуска",
+      "ipa": "/ˈstɑːrtər/",
+      "ruPron": "ста́ртэр",
+      "alt": [
+        {
+          "en": "appetizer",
+          "tag": "амер."
+        }
+      ]
+    },
+    {
+      "id": "cafe-009",
+      "type": "word",
+      "level": "A2",
+      "group": "Кафе и меню",
+      "en": "main course",
+      "ru": "основное блюдо",
+      "ipa": "/ˈmeɪn ˈkɔːrs/",
+      "ruPron": "мэ́йн ко́рс"
+    },
+    {
+      "id": "cafe-010",
+      "type": "word",
+      "level": "A1",
+      "group": "Кафе и меню",
+      "en": "dessert",
+      "ru": "десерт",
+      "ipa": "/dɪˈzɝːt/",
+      "ruPron": "дизёрт"
+    },
+    {
+      "id": "cafe-011",
+      "type": "word",
+      "level": "A2",
+      "group": "Кафе и меню",
+      "en": "reservation",
+      "ru": "бронь (столика)",
+      "ipa": "/rezərˈveɪʃən/",
+      "ruPron": "рэзэрвэ́йшн",
+      "alt": [
+        {
+          "en": "booking",
+          "tag": "брит."
+        }
+      ]
+    },
+    {
+      "id": "cafe-012",
+      "type": "word",
+      "level": "A1",
+      "group": "Кафе и меню",
+      "en": "takeaway",
+      "ru": "еда навынос",
+      "ipa": "/ˈteɪkəweɪ/",
+      "ruPron": "тэ́йкэуэй",
+      "alt": [
+        {
+          "en": "takeout",
+          "tag": "амер."
+        }
+      ]
+    },
+    {
+      "id": "cafe-013",
+      "type": "word",
+      "level": "A1",
+      "group": "Еда и напитки",
+      "en": "coffee",
+      "ru": "кофе",
+      "ipa": "/ˈkɑːfi/",
+      "ruPron": "ко́фи"
+    },
+    {
+      "id": "cafe-014",
+      "type": "word",
+      "level": "A1",
+      "group": "Еда и напитки",
+      "en": "tea",
+      "ru": "чай",
+      "ipa": "/ˈtiː/",
+      "ruPron": "ти́"
+    },
+    {
+      "id": "cafe-015",
+      "type": "word",
+      "level": "A1",
+      "group": "Еда и напитки",
+      "en": "juice",
+      "ru": "сок",
+      "ipa": "/ˈdʒuːs/",
+      "ruPron": "джу́с"
+    },
+    {
+      "id": "cafe-016",
+      "type": "word",
+      "level": "A1",
+      "group": "Еда и напитки",
+      "en": "soup",
+      "ru": "суп",
+      "ipa": "/ˈsuːp/",
+      "ruPron": "су́п"
+    },
+    {
+      "id": "cafe-017",
+      "type": "word",
+      "level": "A1",
+      "group": "Еда и напитки",
+      "en": "salad",
+      "ru": "салат",
+      "ipa": "/ˈsæləd/",
+      "ruPron": "сэ́лэд"
+    },
+    {
+      "id": "cafe-018",
+      "type": "word",
+      "level": "A1",
+      "group": "Еда и напитки",
+      "en": "sandwich",
+      "ru": "бутерброд, сэндвич",
+      "ipa": "/ˈsænwɪtʃ/",
+      "ruPron": "сэ́нуич"
+    },
+    {
+      "id": "cafe-019",
+      "type": "word",
+      "level": "A2",
+      "group": "Еда и напитки",
+      "en": "spicy",
+      "ru": "острый",
+      "ipa": "/ˈspaɪsi/",
+      "ruPron": "спа́йси"
+    },
+    {
+      "id": "cafe-020",
+      "type": "word",
+      "level": "A2",
+      "group": "Еда и напитки",
+      "en": "vegetarian",
+      "ru": "вегетарианский",
+      "ipa": "/vedʒəˈteriən/",
+      "ruPron": "вэджэтэ́риэн"
+    },
+    {
+      "id": "cafe-021",
+      "type": "word",
+      "level": "A1",
+      "group": "На столе",
+      "en": "glass",
+      "ru": "стакан, бокал",
+      "ipa": "/ˈɡlæs/",
+      "ruPron": "глэ́с"
+    },
+    {
+      "id": "cafe-022",
+      "type": "word",
+      "level": "A1",
+      "group": "На столе",
+      "en": "cup",
+      "ru": "чашка",
+      "ipa": "/ˈkʌp/",
+      "ruPron": "ка́п"
+    },
+    {
+      "id": "cafe-023",
+      "type": "word",
+      "level": "A1",
+      "group": "На столе",
+      "en": "fork",
+      "ru": "вилка",
+      "ipa": "/ˈfɔːrk/",
+      "ruPron": "фо́рк"
+    },
+    {
+      "id": "cafe-024",
+      "type": "word",
+      "level": "A1",
+      "group": "На столе",
+      "en": "knife",
+      "ru": "нож",
+      "ipa": "/ˈnaɪf/",
+      "ruPron": "на́йф",
+      "note": "Буква k не произносится."
+    },
+    {
+      "id": "cafe-025",
+      "type": "word",
+      "level": "A1",
+      "group": "На столе",
+      "en": "spoon",
+      "ru": "ложка",
+      "ipa": "/ˈspuːn/",
+      "ruPron": "спу́н"
+    },
+    {
+      "id": "cafe-026",
+      "type": "word",
+      "level": "A2",
+      "group": "На столе",
+      "en": "napkin",
+      "ru": "салфетка",
+      "ipa": "/ˈnæpkɪn/",
+      "ruPron": "нэ́пкин"
+    },
+    {
+      "id": "cafe-027",
+      "type": "word",
+      "level": "A1",
+      "group": "Счёт",
+      "en": "bill",
+      "ru": "счёт",
+      "ipa": "/ˈbɪl/",
+      "ruPron": "би́л",
+      "alt": [
+        {
+          "en": "check",
+          "tag": "амер."
+        }
+      ]
+    },
+    {
+      "id": "cafe-028",
+      "type": "word",
+      "level": "A1",
+      "group": "Счёт",
+      "en": "tip",
+      "ru": "чаевые",
+      "ipa": "/ˈtɪp/",
+      "ruPron": "ти́п"
+    },
+    {
+      "id": "cafe-029",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я заказываю",
+      "en": "A table for two, please.",
+      "ru": "Столик на двоих, пожалуйста.",
+      "ipa": "/ə ˈteɪbəl fər ˈtuː ˈpliːz/",
+      "ruPron": "э тэ́йбл фор ту́, пли́з.",
+      "speaker": "me"
+    },
+    {
+      "id": "cafe-030",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Я заказываю",
+      "en": "I have a reservation.",
+      "ru": "У меня забронирован столик.",
+      "ipa": "/aɪ ˈhæv ə rezərˈveɪʃən/",
+      "ruPron": "ай хэ́в э рэзэрвэ́йшн.",
+      "speaker": "me"
+    },
+    {
+      "id": "cafe-031",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я заказываю",
+      "en": "Can I see the menu, please?",
+      "ru": "Можно меню, пожалуйста?",
+      "ipa": "/kən aɪ ˈsiː ðə ˈmenjuː ˈpliːz/",
+      "ruPron": "кэн ай си́ зэ мэ́нью, пли́з?",
+      "speaker": "me"
+    },
+    {
+      "id": "cafe-032",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я заказываю",
+      "en": "What do you recommend?",
+      "ru": "Что вы посоветуете?",
+      "ipa": "/ˈwʌt də juː rekəˈmend/",
+      "ruPron": "уа́т ду ю рэкэмэ́нд?",
+      "speaker": "me"
+    },
+    {
+      "id": "cafe-033",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я заказываю",
+      "en": "I'd like a coffee, please.",
+      "ru": "Мне кофе, пожалуйста.",
+      "ipa": "/aɪd ˈlaɪk ə ˈkɑːfi ˈpliːz/",
+      "ruPron": "айд ла́йк э ко́фи, пли́з.",
+      "speaker": "me"
+    },
+    {
+      "id": "cafe-034",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я заказываю",
+      "en": "Can I have the soup, please?",
+      "ru": "Мне суп, пожалуйста.",
+      "ipa": "/kən aɪ ˈhæv ðə ˈsuːp ˈpliːz/",
+      "ruPron": "кэн ай хэ́в зэ су́п, пли́з?",
+      "speaker": "me"
+    },
+    {
+      "id": "cafe-035",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я заказываю",
+      "en": "Can I have some water, please?",
+      "ru": "Можно воды, пожалуйста?",
+      "ipa": "/kən aɪ ˈhæv səm ˈwɔːtər ˈpliːz/",
+      "ruPron": "кэн ай хэ́в сэм уо́тэр, пли́з?",
+      "speaker": "me"
+    },
+    {
+      "id": "cafe-036",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я заказываю",
+      "en": "Without sugar, please.",
+      "ru": "Без сахара, пожалуйста.",
+      "ipa": "/wɪˈðaʊt ˈʃʊɡər ˈpliːz/",
+      "ruPron": "уиза́ут шу́гэр, пли́з.",
+      "speaker": "me"
+    },
+    {
+      "id": "cafe-037",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я заказываю",
+      "en": "To go, please.",
+      "ru": "С собой, пожалуйста.",
+      "ipa": "/tə ˈɡoʊ ˈpliːz/",
+      "ruPron": "ту го́у, пли́з.",
+      "speaker": "me",
+      "alt": [
+        {
+          "en": "Takeaway, please.",
+          "tag": "брит."
+        }
+      ]
+    },
+    {
+      "id": "cafe-038",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Я заказываю",
+      "en": "Is it spicy?",
+      "ru": "Это острое?",
+      "ipa": "/ɪz ɪt ˈspaɪsi/",
+      "ruPron": "из ит спа́йси?",
+      "speaker": "me"
+    },
+    {
+      "id": "cafe-039",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Аллергии и питание",
+      "en": "I'm allergic to nuts.",
+      "ru": "У меня аллергия на орехи.",
+      "ipa": "/aɪm əˈlɝːdʒɪk tə ˈnʌts/",
+      "ruPron": "айм элёрджик ту на́тс.",
+      "speaker": "me"
+    },
+    {
+      "id": "cafe-040",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Аллергии и питание",
+      "en": "Does it have milk in it?",
+      "ru": "В этом есть молоко?",
+      "ipa": "/dʌz ɪt ˈhæv ˈmɪlk ɪn ɪt/",
+      "ruPron": "даз ит хэ́в ми́лк ин ит?",
+      "speaker": "me"
+    },
+    {
+      "id": "cafe-041",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Аллергии и питание",
+      "en": "I'm vegetarian.",
+      "ru": "Я вегетарианец (вегетарианка).",
+      "ipa": "/aɪm vedʒəˈteriən/",
+      "ruPron": "айм вэджэтэ́риэн.",
+      "speaker": "me"
+    },
+    {
+      "id": "cafe-042",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Счёт и прочее",
+      "en": "The bill, please.",
+      "ru": "Счёт, пожалуйста.",
+      "ipa": "/ðə ˈbɪl ˈpliːz/",
+      "ruPron": "зэ би́л, пли́з.",
+      "speaker": "me",
+      "alt": [
+        {
+          "en": "The check, please.",
+          "tag": "амер."
+        }
+      ]
+    },
+    {
+      "id": "cafe-043",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Счёт и прочее",
+      "en": "Can we pay separately?",
+      "ru": "Можно заплатить отдельно?",
+      "ipa": "/kən wi ˈpeɪ ˈseprətli/",
+      "ruPron": "кэн уи пэ́й сэ́прэтли?",
+      "speaker": "me"
+    },
+    {
+      "id": "cafe-044",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Счёт и прочее",
+      "en": "Is service included?",
+      "ru": "Обслуживание включено в счёт?",
+      "ipa": "/ɪz ˈsɝːvɪs ɪnˈkluːdɪd/",
+      "ruPron": "из сёрвис инклу́дид?",
+      "speaker": "me"
+    },
+    {
+      "id": "cafe-045",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Счёт и прочее",
+      "en": "Where is the restroom?",
+      "ru": "Где туалет?",
+      "ipa": "/ˈwer ɪz ðə ˈrestruːm/",
+      "ruPron": "уэ́р из зэ рэ́струм?",
+      "speaker": "me",
+      "alt": [
+        {
+          "en": "Where is the toilet?",
+          "tag": "брит."
+        }
+      ]
+    },
+    {
+      "id": "cafe-046",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажут в кафе",
+      "en": "How many people?",
+      "ru": "Сколько вас человек?",
+      "ipa": "/ˈhaʊ ˈmeni ˈpiːpəl/",
+      "ruPron": "ха́у мэ́ни пи́пл?",
+      "speaker": "them"
+    },
+    {
+      "id": "cafe-047",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажут в кафе",
+      "en": "Are you ready to order?",
+      "ru": "Вы готовы сделать заказ?",
+      "ipa": "/ɑːr juː ˈredi tə ˈɔːrdər/",
+      "ruPron": "ар ю рэ́ди ту о́рдэр?",
+      "speaker": "them"
+    },
+    {
+      "id": "cafe-048",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажут в кафе",
+      "en": "What would you like to drink?",
+      "ru": "Что будете пить?",
+      "ipa": "/ˈwʌt wʊd juː ˈlaɪk tə ˈdrɪŋk/",
+      "ruPron": "уа́т вуд ю ла́йк ту дри́нк?",
+      "speaker": "them"
+    },
+    {
+      "id": "cafe-049",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажут в кафе",
+      "en": "For here or to go?",
+      "ru": "Здесь или с собой?",
+      "ipa": "/fər ˈhɪr ɔːr tə ˈɡoʊ/",
+      "ruPron": "фор хи́р ор ту го́у?",
+      "speaker": "them",
+      "alt": [
+        {
+          "en": "Eat in or take away?",
+          "tag": "брит."
+        }
+      ]
+    },
+    {
+      "id": "cafe-050",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажут в кафе",
+      "en": "Still or sparkling?",
+      "ru": "Без газа или с газом?",
+      "ipa": "/ˈstɪl ɔːr ˈspɑːrklɪŋ/",
+      "ruPron": "сти́л ор спа́рклинг?",
+      "speaker": "them"
+    },
+    {
+      "id": "cafe-051",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажут в кафе",
+      "en": "Would you like anything else?",
+      "ru": "Желаете что-нибудь ещё?",
+      "ipa": "/wʊd juː ˈlaɪk ˈeniθɪŋ ˈels/",
+      "ruPron": "вуд ю ла́йк э́нисинг э́лс?",
+      "speaker": "them"
+    },
+    {
+      "id": "cafe-052",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажут в кафе",
+      "en": "How is everything?",
+      "ru": "Всё в порядке? Как вам еда?",
+      "ipa": "/ˈhaʊ ɪz ˈevriθɪŋ/",
+      "ruPron": "ха́у из э́врисинг?",
+      "speaker": "them"
+    },
+    {
+      "id": "cafe-053",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажут в кафе",
+      "en": "Enjoy your meal!",
+      "ru": "Приятного аппетита!",
+      "ipa": "/ɪnˈdʒɔɪ jər ˈmiːl/",
+      "ruPron": "инджо́й юр ми́л!",
+      "speaker": "them"
+    },
+    {
+      "id": "cafe-054",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Что скажут в кафе",
+      "en": "Sorry, we're full.",
+      "ru": "Извините, свободных мест нет.",
+      "ipa": "/ˈsɑːri wɪr ˈfʊl/",
+      "ruPron": "со́ри, уир фу́л.",
+      "speaker": "them"
+    },
+    {
+      "id": "cafe-055",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Что скажут в кафе",
+      "en": "The kitchen is closed.",
+      "ru": "Кухня уже закрыта.",
+      "ipa": "/ðə ˈkɪtʃən ɪz ˈkloʊzd/",
+      "ruPron": "зэ ки́чн из кло́узд.",
+      "speaker": "them"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "cafe-d1",
+      "title": "Заказ в кафе",
+      "roles": {
+        "me": "Гость",
+        "them": "Официант"
+      },
+      "lines": [
+        {
+          "role": "them",
+          "en": "Hi! Are you ready to order?",
+          "ru": "Здравствуйте! Вы готовы сделать заказ?",
+          "ipa": "/ˈhaɪ ɑːr juː ˈredi tə ˈɔːrdər/",
+          "ruPron": "ха́й! ар ю рэ́ди ту о́рдэр?"
+        },
+        {
+          "role": "me",
+          "en": "Yes. I'd like the chicken salad, please.",
+          "ru": "Да. Мне салат с курицей, пожалуйста.",
+          "ipa": "/ˈjes aɪd ˈlaɪk ðə ˈtʃɪkən ˈsæləd ˈpliːz/",
+          "ruPron": "е́с. айд ла́йк зэ чи́кн сэ́лэд, пли́з."
+        },
+        {
+          "role": "them",
+          "en": "Sure. What would you like to drink?",
+          "ru": "Конечно. Что будете пить?",
+          "ipa": "/ˈʃʊr ˈwʌt wʊd juː ˈlaɪk tə ˈdrɪŋk/",
+          "ruPron": "шу́р. уа́т вуд ю ла́йк ту дри́нк?"
+        },
+        {
+          "role": "me",
+          "en": "A glass of water, please. Still.",
+          "ru": "Стакан воды, пожалуйста. Без газа.",
+          "ipa": "/ə ˈɡlæs əv ˈwɔːtər ˈpliːz ˈstɪl/",
+          "ruPron": "э глэ́с эв уо́тэр, пли́з. сти́л."
+        },
+        {
+          "role": "them",
+          "en": "OK. Anything else?",
+          "ru": "Хорошо. Что-нибудь ещё?",
+          "ipa": "/oʊˈkeɪ ˈeniθɪŋ ˈels/",
+          "ruPron": "оукэ́й. э́нисинг э́лс?"
+        },
+        {
+          "role": "me",
+          "en": "Does the salad have nuts in it? I'm allergic.",
+          "ru": "В салате есть орехи? У меня аллергия.",
+          "ipa": "/dʌz ðə ˈsæləd ˈhæv ˈnʌts ɪn ɪt aɪm əˈlɝːdʒɪk/",
+          "ruPron": "даз зэ сэ́лэд хэ́в на́тс ин ит? айм элёрджик."
+        },
+        {
+          "role": "them",
+          "en": "No, it doesn't.",
+          "ru": "Нет, орехов нет.",
+          "ipa": "/ˈnoʊ ɪt ˈdʌzənt/",
+          "ruPron": "но́у, ит да́зэнт."
+        },
+        {
+          "role": "me",
+          "en": "Great, thank you.",
+          "ru": "Отлично, спасибо.",
+          "ipa": "/ˈɡreɪt ˈθæŋk juː/",
+          "ruPron": "грэ́йт, сэ́нк ю."
+        }
+      ]
+    },
+    {
+      "id": "cafe-d2",
+      "title": "Счёт, пожалуйста",
+      "roles": {
+        "me": "Гость",
+        "them": "Официант"
+      },
+      "lines": [
+        {
+          "role": "me",
+          "en": "Excuse me, the bill, please.",
+          "ru": "Извините, счёт, пожалуйста.",
+          "ipa": "/ɪkˈskjuːz ˈmiː ðə ˈbɪl ˈpliːz/",
+          "ruPron": "икскью́з ми́, зэ би́л, пли́з."
+        },
+        {
+          "role": "them",
+          "en": "Of course. How was everything?",
+          "ru": "Конечно. Вам всё понравилось?",
+          "ipa": "/əv ˈkɔːrs ˈhaʊ wəz ˈevriθɪŋ/",
+          "ruPron": "эв ко́рс. ха́у уэз э́врисинг?"
+        },
+        {
+          "role": "me",
+          "en": "Very good, thank you.",
+          "ru": "Очень вкусно, спасибо.",
+          "ipa": "/ˈveri ˈɡʊd ˈθæŋk juː/",
+          "ruPron": "вэ́ри гу́д, сэ́нк ю."
+        },
+        {
+          "role": "them",
+          "en": "Here you are. That's thirty-two fifty.",
+          "ru": "Вот, пожалуйста. С вас тридцать два пятьдесят.",
+          "ipa": "/ˈhɪr juː ˈɑːr ðæts ˈθɝːti ˈtuː ˈfɪfti/",
+          "ruPron": "хи́р ю а́р. зэтс сёрти ту́ фи́фти."
+        },
+        {
+          "role": "me",
+          "en": "Can I pay by card?",
+          "ru": "Можно оплатить картой?",
+          "ipa": "/kən aɪ ˈpeɪ baɪ ˈkɑːrd/",
+          "ruPron": "кэн ай пэ́й бай ка́рд?"
+        },
+        {
+          "role": "them",
+          "en": "Sure. Here's the card machine.",
+          "ru": "Конечно. Вот терминал.",
+          "ipa": "/ˈʃʊr ˈhɪrz ðə ˈkɑːrd məˈʃiːn/",
+          "ruPron": "шу́р. хи́рз зэ ка́рд мэши́н."
+        },
+        {
+          "role": "me",
+          "en": "Is service included?",
+          "ru": "Обслуживание включено?",
+          "ipa": "/ɪz ˈsɝːvɪs ɪnˈkluːdɪd/",
+          "ruPron": "из сёрвис инклу́дид?"
+        },
+        {
+          "role": "them",
+          "en": "No, it isn't.",
+          "ru": "Нет, не включено.",
+          "ipa": "/ˈnoʊ ɪt ˈɪzənt/",
+          "ruPron": "но́у, ит и́зэнт."
+        },
+        {
+          "role": "me",
+          "en": "OK, here's a tip. Thank you!",
+          "ru": "Хорошо, вот чаевые. Спасибо!",
+          "ipa": "/oʊˈkeɪ ˈhɪrz ə ˈtɪp ˈθæŋk juː/",
+          "ruPron": "оукэ́й, хи́рз э ти́п. сэ́нк ю!"
+        }
+      ]
+    },
+    {
+      "id": "cafe-d3",
+      "title": "Кофе с собой",
+      "roles": {
+        "me": "Гость",
+        "them": "Бариста"
+      },
+      "lines": [
+        {
+          "role": "them",
+          "en": "Hi, what can I get you?",
+          "ru": "Здравствуйте, что вам предложить?",
+          "ipa": "/ˈhaɪ ˈwʌt kən aɪ ˈɡet juː/",
+          "ruPron": "ха́й, уа́т кэн ай гэ́т ю?"
+        },
+        {
+          "role": "me",
+          "en": "A small latte, please.",
+          "ru": "Маленький латте, пожалуйста.",
+          "ipa": "/ə ˈsmɔːl ˈlɑːteɪ ˈpliːz/",
+          "ruPron": "э смо́л ла́тэй, пли́з."
+        },
+        {
+          "role": "them",
+          "en": "For here or to go?",
+          "ru": "Здесь или с собой?",
+          "ipa": "/fər ˈhɪr ɔːr tə ˈɡoʊ/",
+          "ruPron": "фор хи́р ор ту го́у?"
+        },
+        {
+          "role": "me",
+          "en": "To go, please.",
+          "ru": "С собой, пожалуйста.",
+          "ipa": "/tə ˈɡoʊ ˈpliːz/",
+          "ruPron": "ту го́у, пли́з."
+        },
+        {
+          "role": "them",
+          "en": "Regular milk or oat milk?",
+          "ru": "Обычное молоко или овсяное?",
+          "ipa": "/ˈreɡjələr ˈmɪlk ɔːr ˈoʊt ˈmɪlk/",
+          "ruPron": "рэ́гьюлэр ми́лк ор о́ут ми́лк?"
+        },
+        {
+          "role": "me",
+          "en": "Oat milk, please. No sugar.",
+          "ru": "Овсяное, пожалуйста. Без сахара.",
+          "ipa": "/ˈoʊt ˈmɪlk ˈpliːz ˈnoʊ ˈʃʊɡər/",
+          "ruPron": "о́ут ми́лк, пли́з. но́у шу́гэр."
+        },
+        {
+          "role": "them",
+          "en": "That's four twenty.",
+          "ru": "С вас четыре двадцать.",
+          "ipa": "/ðæts ˈfɔːr ˈtwenti/",
+          "ruPron": "зэтс фо́р туэ́нти."
+        },
+        {
+          "role": "me",
+          "en": "Here you are.",
+          "ru": "Вот, пожалуйста.",
+          "ipa": "/ˈhɪr juː ˈɑːr/",
+          "ruPron": "хи́р ю а́р."
+        }
+      ]
+    }
+  ]
 }

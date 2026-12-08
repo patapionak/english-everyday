@@ -1,6 +1,768 @@
 {
   "id": "home-services",
   "title": "Жильё и услуги",
-  "items": [],
-  "dialogues": []
+  "intro": "Аренда и хозяин квартиры, поломки дома, банк, почта, парикмахерская.",
+  "items": [
+    {
+      "id": "home-services-001",
+      "type": "word",
+      "level": "A1",
+      "group": "Жильё",
+      "en": "apartment",
+      "ru": "квартира",
+      "ipa": "/əˈpɑːrtmənt/",
+      "ruPron": "эпа́ртмэнт",
+      "alt": [
+        {
+          "en": "flat",
+          "tag": "брит."
+        }
+      ]
+    },
+    {
+      "id": "home-services-002",
+      "type": "word",
+      "level": "A1",
+      "group": "Жильё",
+      "en": "rent",
+      "ru": "аренда, арендная плата",
+      "ipa": "/ˈrent/",
+      "ruPron": "рэ́нт"
+    },
+    {
+      "id": "home-services-003",
+      "type": "word",
+      "level": "A2",
+      "group": "Жильё",
+      "en": "landlord",
+      "ru": "хозяин жилья, арендодатель",
+      "ipa": "/ˈlændlɔːrd/",
+      "ruPron": "лэ́ндлорд",
+      "note": "Если это женщина — landlady /ˈlændleɪdi/."
+    },
+    {
+      "id": "home-services-004",
+      "type": "word",
+      "level": "A2",
+      "group": "Жильё",
+      "en": "deposit",
+      "ru": "залог",
+      "ipa": "/dɪˈpɑːzɪt/",
+      "ruPron": "дипо́зит"
+    },
+    {
+      "id": "home-services-005",
+      "type": "word",
+      "level": "A1",
+      "group": "Жильё",
+      "en": "key",
+      "ru": "ключ",
+      "ipa": "/ˈkiː/",
+      "ruPron": "ки́"
+    },
+    {
+      "id": "home-services-006",
+      "type": "word",
+      "level": "A2",
+      "group": "Жильё",
+      "en": "bills",
+      "ru": "коммунальные платежи, счета",
+      "ipa": "/ˈbɪlz/",
+      "ruPron": "би́лз",
+      "alt": [
+        {
+          "en": "utilities",
+          "tag": "амер."
+        }
+      ]
+    },
+    {
+      "id": "home-services-007",
+      "type": "word",
+      "level": "A2",
+      "group": "Проблемы дома",
+      "en": "heating",
+      "ru": "отопление",
+      "ipa": "/ˈhiːtɪŋ/",
+      "ruPron": "хи́тинг"
+    },
+    {
+      "id": "home-services-008",
+      "type": "word",
+      "level": "A1",
+      "group": "Проблемы дома",
+      "en": "hot water",
+      "ru": "горячая вода",
+      "ipa": "/ˈhɑːt ˈwɔːtər/",
+      "ruPron": "хо́т уо́тэр"
+    },
+    {
+      "id": "home-services-009",
+      "type": "word",
+      "level": "A2",
+      "group": "Проблемы дома",
+      "en": "leak",
+      "ru": "протечка",
+      "ipa": "/ˈliːk/",
+      "ruPron": "ли́к"
+    },
+    {
+      "id": "home-services-010",
+      "type": "word",
+      "level": "A1",
+      "group": "Проблемы дома",
+      "en": "broken",
+      "ru": "сломанный, сломан",
+      "ipa": "/ˈbroʊkən/",
+      "ruPron": "бро́укн"
+    },
+    {
+      "id": "home-services-011",
+      "type": "word",
+      "level": "A2",
+      "group": "Проблемы дома",
+      "en": "plumber",
+      "ru": "сантехник",
+      "ipa": "/ˈplʌmər/",
+      "ruPron": "пла́мэр",
+      "note": "Буква b не произносится."
+    },
+    {
+      "id": "home-services-012",
+      "type": "word",
+      "level": "A2",
+      "group": "Проблемы дома",
+      "en": "electrician",
+      "ru": "электрик",
+      "ipa": "/ɪlekˈtrɪʃən/",
+      "ruPron": "илэктри́шн"
+    },
+    {
+      "id": "home-services-013",
+      "type": "word",
+      "level": "A2",
+      "group": "Проблемы дома",
+      "en": "washing machine",
+      "ru": "стиральная машина",
+      "ipa": "/ˈwɑːʃɪŋ məˈʃiːn/",
+      "ruPron": "уа́шинг мэши́н"
+    },
+    {
+      "id": "home-services-014",
+      "type": "word",
+      "level": "A1",
+      "group": "Банк",
+      "en": "bank",
+      "ru": "банк",
+      "ipa": "/ˈbæŋk/",
+      "ruPron": "бэ́нк"
+    },
+    {
+      "id": "home-services-015",
+      "type": "word",
+      "level": "A2",
+      "group": "Банк",
+      "en": "bank account",
+      "ru": "банковский счёт",
+      "ipa": "/ˈbæŋk əˈkaʊnt/",
+      "ruPron": "бэ́нк эка́унт"
+    },
+    {
+      "id": "home-services-016",
+      "type": "word",
+      "level": "A1",
+      "group": "Банк",
+      "en": "ATM",
+      "ru": "банкомат",
+      "ipa": "/eɪ tiː ˈem/",
+      "ruPron": "эй ти э́м",
+      "alt": [
+        {
+          "en": "cash machine",
+          "tag": "брит."
+        }
+      ]
+    },
+    {
+      "id": "home-services-017",
+      "type": "word",
+      "level": "A1",
+      "group": "Банк",
+      "en": "passport",
+      "ru": "паспорт",
+      "ipa": "/ˈpæspɔːrt/",
+      "ruPron": "пэ́спорт"
+    },
+    {
+      "id": "home-services-018",
+      "type": "word",
+      "level": "A1",
+      "group": "Почта",
+      "en": "post office",
+      "ru": "почта",
+      "ipa": "/ˈpoʊst ˌɑːfɪs/",
+      "ruPron": "по́уст о́фис"
+    },
+    {
+      "id": "home-services-019",
+      "type": "word",
+      "level": "A1",
+      "group": "Почта",
+      "en": "parcel",
+      "ru": "посылка",
+      "ipa": "/ˈpɑːrsəl/",
+      "ruPron": "па́рсл",
+      "alt": [
+        {
+          "en": "package",
+          "tag": "амер."
+        }
+      ]
+    },
+    {
+      "id": "home-services-020",
+      "type": "word",
+      "level": "A1",
+      "group": "Почта",
+      "en": "letter",
+      "ru": "письмо",
+      "ipa": "/ˈletər/",
+      "ruPron": "лэ́тэр"
+    },
+    {
+      "id": "home-services-021",
+      "type": "word",
+      "level": "A2",
+      "group": "Почта",
+      "en": "stamp",
+      "ru": "марка",
+      "ipa": "/ˈstæmp/",
+      "ruPron": "стэ́мп"
+    },
+    {
+      "id": "home-services-022",
+      "type": "word",
+      "level": "A1",
+      "group": "Парикмахерская",
+      "en": "hairdresser",
+      "ru": "парикмахер, парикмахерская",
+      "ipa": "/ˈherdresər/",
+      "ruPron": "хэ́рдрэсэр",
+      "note": "Мужской парикмахер — barber /ˈbɑːrbər/."
+    },
+    {
+      "id": "home-services-023",
+      "type": "word",
+      "level": "A1",
+      "group": "Парикмахерская",
+      "en": "haircut",
+      "ru": "стрижка",
+      "ipa": "/ˈherkʌt/",
+      "ruPron": "хэ́ркат"
+    },
+    {
+      "id": "home-services-024",
+      "type": "word",
+      "level": "A2",
+      "group": "Парикмахерская",
+      "en": "appointment",
+      "ru": "запись (на определённое время)",
+      "ipa": "/əˈpɔɪntmənt/",
+      "ruPron": "эпо́йнтмэнт"
+    },
+    {
+      "id": "home-services-025",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Аренда и поломки: я говорю",
+      "en": "I'd like to rent an apartment.",
+      "ru": "Я хочу снять квартиру.",
+      "ipa": "/aɪd ˈlaɪk tə ˈrent ən əˈpɑːrtmənt/",
+      "ruPron": "айд ла́йк ту рэ́нт эн эпа́ртмэнт.",
+      "speaker": "me"
+    },
+    {
+      "id": "home-services-026",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Аренда и поломки: я говорю",
+      "en": "How much is the rent?",
+      "ru": "Сколько стоит аренда?",
+      "ipa": "/ˈhaʊ ˈmʌtʃ ɪz ðə ˈrent/",
+      "ruPron": "ха́у ма́ч из зэ рэ́нт?",
+      "speaker": "me"
+    },
+    {
+      "id": "home-services-027",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Аренда и поломки: я говорю",
+      "en": "Are bills included?",
+      "ru": "Коммунальные платежи включены?",
+      "ipa": "/ɑːr ˈbɪlz ɪnˈkluːdɪd/",
+      "ruPron": "ар би́лз инклу́дид?",
+      "speaker": "me"
+    },
+    {
+      "id": "home-services-028",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Аренда и поломки: я говорю",
+      "en": "There's no hot water.",
+      "ru": "Нет горячей воды.",
+      "ipa": "/ðerz ˈnoʊ ˈhɑːt ˈwɔːtər/",
+      "ruPron": "зэрз но́у хо́т уо́тэр.",
+      "speaker": "me"
+    },
+    {
+      "id": "home-services-029",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Аренда и поломки: я говорю",
+      "en": "The heating doesn't work.",
+      "ru": "Не работает отопление.",
+      "ipa": "/ðə ˈhiːtɪŋ ˈdʌzənt ˈwɝːk/",
+      "ruPron": "зэ хи́тинг да́зэнт уёрк.",
+      "speaker": "me"
+    },
+    {
+      "id": "home-services-030",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Аренда и поломки: я говорю",
+      "en": "The washing machine is broken.",
+      "ru": "Стиральная машина сломалась.",
+      "ipa": "/ðə ˈwɑːʃɪŋ məˈʃiːn ɪz ˈbroʊkən/",
+      "ruPron": "зэ уа́шинг мэши́н из бро́укн.",
+      "speaker": "me"
+    },
+    {
+      "id": "home-services-031",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Аренда и поломки: я говорю",
+      "en": "There's a leak in the bathroom.",
+      "ru": "В ванной протечка.",
+      "ipa": "/ðerz ə ˈliːk ɪn ðə ˈbæθruːm/",
+      "ruPron": "зэрз э ли́к ин зэ бэ́срум.",
+      "speaker": "me"
+    },
+    {
+      "id": "home-services-032",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Аренда и поломки: я говорю",
+      "en": "Can you send a plumber?",
+      "ru": "Можете прислать сантехника?",
+      "ipa": "/kən juː ˈsend ə ˈplʌmər/",
+      "ruPron": "кэн ю сэ́нд э пла́мэр?",
+      "speaker": "me"
+    },
+    {
+      "id": "home-services-033",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Аренда и поломки: я говорю",
+      "en": "When can you come?",
+      "ru": "Когда вы можете прийти?",
+      "ipa": "/ˈwen kən juː ˈkʌm/",
+      "ruPron": "уэ́н кэн ю ка́м?",
+      "speaker": "me"
+    },
+    {
+      "id": "home-services-034",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Аренда и поломки: я говорю",
+      "en": "I lost my key.",
+      "ru": "Я потерял(а) ключ.",
+      "ipa": "/aɪ ˈlɔːst maɪ ˈkiː/",
+      "ruPron": "ай ло́ст май ки́.",
+      "speaker": "me"
+    },
+    {
+      "id": "home-services-035",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Банк и почта: я говорю",
+      "en": "I'd like to open a bank account.",
+      "ru": "Я хочу открыть банковский счёт.",
+      "ipa": "/aɪd ˈlaɪk tə ˈoʊpən ə ˈbæŋk əˈkaʊnt/",
+      "ruPron": "айд ла́йк ту о́упн э бэ́нк эка́унт.",
+      "speaker": "me"
+    },
+    {
+      "id": "home-services-036",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Банк и почта: я говорю",
+      "en": "Where is the nearest ATM?",
+      "ru": "Где ближайший банкомат?",
+      "ipa": "/ˈwer ɪz ðə ˈnɪrɪst eɪ tiː ˈem/",
+      "ruPron": "уэ́р из зэ ни́рист эй ти э́м?",
+      "speaker": "me"
+    },
+    {
+      "id": "home-services-037",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Банк и почта: я говорю",
+      "en": "The ATM took my card.",
+      "ru": "Банкомат забрал мою карту.",
+      "ipa": "/ði eɪ tiː ˈem ˈtʊk maɪ ˈkɑːrd/",
+      "ruPron": "зи эй ти э́м ту́к май ка́рд.",
+      "speaker": "me"
+    },
+    {
+      "id": "home-services-038",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Банк и почта: я говорю",
+      "en": "I'd like to send this parcel.",
+      "ru": "Я хочу отправить эту посылку.",
+      "ipa": "/aɪd ˈlaɪk tə ˈsend ˈðɪs ˈpɑːrsəl/",
+      "ruPron": "айд ла́йк ту сэ́нд зи́с па́рсл.",
+      "speaker": "me"
+    },
+    {
+      "id": "home-services-039",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Банк и почта: я говорю",
+      "en": "How long will it take?",
+      "ru": "Сколько времени это займёт?",
+      "ipa": "/ˈhaʊ ˈlɔːŋ wɪl ɪt ˈteɪk/",
+      "ruPron": "ха́у ло́нг уил ит тэ́йк?",
+      "speaker": "me"
+    },
+    {
+      "id": "home-services-040",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Банк и почта: я говорю",
+      "en": "I have a parcel to pick up.",
+      "ru": "Мне нужно забрать посылку.",
+      "ipa": "/aɪ ˈhæv ə ˈpɑːrsəl tə ˈpɪk ˈʌp/",
+      "ruPron": "ай хэ́в э па́рсл ту пи́к а́п.",
+      "speaker": "me"
+    },
+    {
+      "id": "home-services-041",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Парикмахерская: я говорю",
+      "en": "Can I make an appointment?",
+      "ru": "Можно записаться?",
+      "ipa": "/kən aɪ ˈmeɪk ən əˈpɔɪntmənt/",
+      "ruPron": "кэн ай мэ́йк эн эпо́йнтмэнт?",
+      "speaker": "me"
+    },
+    {
+      "id": "home-services-042",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Парикмахерская: я говорю",
+      "en": "I'd like a haircut.",
+      "ru": "Я хочу подстричься.",
+      "ipa": "/aɪd ˈlaɪk ə ˈherkʌt/",
+      "ruPron": "айд ла́йк э хэ́ркат.",
+      "speaker": "me"
+    },
+    {
+      "id": "home-services-043",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Парикмахерская: я говорю",
+      "en": "Just a little shorter, please.",
+      "ru": "Чуть короче, пожалуйста.",
+      "ipa": "/ˈdʒʌst ə ˈlɪtəl ˈʃɔːrtər ˈpliːz/",
+      "ruPron": "джа́ст э ли́тл шо́ртэр, пли́з.",
+      "speaker": "me"
+    },
+    {
+      "id": "home-services-044",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Что мне скажут",
+      "en": "The rent is due on the first of the month.",
+      "ru": "Аренду нужно платить первого числа.",
+      "ipa": "/ðə ˈrent ɪz ˈduː ɑːn ðə ˈfɝːst əv ðə ˈmʌnθ/",
+      "ruPron": "зэ рэ́нт из ду́ он зэ фёрст эв зэ ма́нс.",
+      "speaker": "them"
+    },
+    {
+      "id": "home-services-045",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что мне скажут",
+      "en": "I'll send someone tomorrow.",
+      "ru": "Я пришлю кого-нибудь завтра.",
+      "ipa": "/aɪl ˈsend ˈsʌmwʌn təˈmɑːroʊ/",
+      "ruPron": "айл сэ́нд са́муан тэмо́роу.",
+      "speaker": "them"
+    },
+    {
+      "id": "home-services-046",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что мне скажут",
+      "en": "Can I see your passport?",
+      "ru": "Покажите, пожалуйста, паспорт.",
+      "ipa": "/kən aɪ ˈsiː jər ˈpæspɔːrt/",
+      "ruPron": "кэн ай си́ юр пэ́спорт?",
+      "speaker": "them"
+    },
+    {
+      "id": "home-services-047",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что мне скажут",
+      "en": "Sign here, please.",
+      "ru": "Распишитесь здесь, пожалуйста.",
+      "ipa": "/ˈsaɪn ˈhɪr ˈpliːz/",
+      "ruPron": "са́йн хи́р, пли́з.",
+      "speaker": "them",
+      "note": "Буква g не произносится."
+    },
+    {
+      "id": "home-services-048",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что мне скажут",
+      "en": "Fill in this form.",
+      "ru": "Заполните этот бланк.",
+      "ipa": "/ˈfɪl ˈɪn ˈðɪs ˈfɔːrm/",
+      "ruPron": "фи́л и́н зи́с фо́рм.",
+      "speaker": "them",
+      "alt": [
+        {
+          "en": "Fill out this form.",
+          "tag": "амер."
+        }
+      ]
+    },
+    {
+      "id": "home-services-049",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что мне скажут",
+      "en": "Put it on the scale, please.",
+      "ru": "Положите на весы, пожалуйста.",
+      "ipa": "/ˈpʊt ɪt ɑːn ðə ˈskeɪl ˈpliːz/",
+      "ruPron": "пу́т ит он зэ скэ́йл, пли́з.",
+      "speaker": "them"
+    },
+    {
+      "id": "home-services-050",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что мне скажут",
+      "en": "How would you like it?",
+      "ru": "Как вас подстричь?",
+      "ipa": "/ˈhaʊ wʊd juː ˈlaɪk ɪt/",
+      "ruPron": "ха́у вуд ю ла́йк ит?",
+      "speaker": "them",
+      "note": "Так спрашивают в парикмахерской; в кафе это значит «Как вам приготовить?»."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "home-services-d1",
+      "title": "Нет горячей воды",
+      "roles": {
+        "me": "Жилец",
+        "them": "Хозяин квартиры"
+      },
+      "lines": [
+        {
+          "role": "them",
+          "en": "Hello?",
+          "ru": "Алло?",
+          "ipa": "/həˈloʊ/",
+          "ruPron": "хэло́у?"
+        },
+        {
+          "role": "me",
+          "en": "Hi, it's Anna from apartment five.",
+          "ru": "Здравствуйте, это Анна из пятой квартиры.",
+          "ipa": "/ˈhaɪ ɪts ˈænə frəm əˈpɑːrtmənt ˈfaɪv/",
+          "ruPron": "ха́й, итс э́нэ фрэм эпа́ртмэнт фа́йв."
+        },
+        {
+          "role": "them",
+          "en": "Hi, Anna. How can I help?",
+          "ru": "Здравствуйте, Анна. Чем могу помочь?",
+          "ipa": "/ˈhaɪ ˈænə ˈhaʊ kən aɪ ˈhelp/",
+          "ruPron": "ха́й, э́нэ. ха́у кэн ай хэ́лп?"
+        },
+        {
+          "role": "me",
+          "en": "There's no hot water since this morning.",
+          "ru": "С утра нет горячей воды.",
+          "ipa": "/ðerz ˈnoʊ ˈhɑːt ˈwɔːtər sɪns ðɪs ˈmɔːrnɪŋ/",
+          "ruPron": "зэрз но́у хо́т уо́тэр синс зис мо́рнинг."
+        },
+        {
+          "role": "them",
+          "en": "Oh, sorry about that. I'll send a plumber.",
+          "ru": "Ой, извините. Я пришлю сантехника.",
+          "ipa": "/ˈoʊ ˈsɑːri əˈbaʊt ˈðæt aɪl ˈsend ə ˈplʌmər/",
+          "ruPron": "о́у, со́ри эба́ут зэ́т. айл сэ́нд э пла́мэр."
+        },
+        {
+          "role": "me",
+          "en": "When can he come?",
+          "ru": "Когда он может прийти?",
+          "ipa": "/ˈwen kən hi ˈkʌm/",
+          "ruPron": "уэ́н кэн хи ка́м?"
+        },
+        {
+          "role": "them",
+          "en": "Tomorrow at ten. Is that OK?",
+          "ru": "Завтра в десять. Вам удобно?",
+          "ipa": "/təˈmɑːroʊ ət ˈten ɪz ˈðæt oʊˈkeɪ/",
+          "ruPron": "тэмо́роу эт тэ́н. из зэ́т оукэ́й?"
+        },
+        {
+          "role": "me",
+          "en": "Yes, that's fine. Thank you.",
+          "ru": "Да, хорошо. Спасибо.",
+          "ipa": "/ˈjes ˈðæts ˈfaɪn ˈθæŋk juː/",
+          "ruPron": "е́с, зэ́тс фа́йн. сэ́нк ю."
+        }
+      ]
+    },
+    {
+      "id": "home-services-d2",
+      "title": "На почте",
+      "roles": {
+        "me": "Клиент",
+        "them": "Сотрудник почты"
+      },
+      "lines": [
+        {
+          "role": "me",
+          "en": "Hi. I'd like to send this parcel.",
+          "ru": "Здравствуйте. Я хочу отправить эту посылку.",
+          "ipa": "/ˈhaɪ aɪd ˈlaɪk tə ˈsend ˈðɪs ˈpɑːrsəl/",
+          "ruPron": "ха́й. айд ла́йк ту сэ́нд зи́с па́рсл."
+        },
+        {
+          "role": "them",
+          "en": "Sure. Where to?",
+          "ru": "Конечно. Куда?",
+          "ipa": "/ˈʃʊr ˈwer ˈtuː/",
+          "ruPron": "шу́р. уэ́р ту́?"
+        },
+        {
+          "role": "me",
+          "en": "To Germany.",
+          "ru": "В Германию.",
+          "ipa": "/tə ˈdʒɝːməni/",
+          "ruPron": "ту джёрмэни."
+        },
+        {
+          "role": "them",
+          "en": "Put it on the scale, please.",
+          "ru": "Положите на весы, пожалуйста.",
+          "ipa": "/ˈpʊt ɪt ɑːn ðə ˈskeɪl ˈpliːz/",
+          "ruPron": "пу́т ит он зэ скэ́йл, пли́з."
+        },
+        {
+          "role": "them",
+          "en": "It's two kilos. That's eighteen euros.",
+          "ru": "Два килограмма. С вас восемнадцать евро.",
+          "ipa": "/ɪts ˈtuː ˈkiːloʊz ðæts eɪˈtiːn ˈjʊroʊz/",
+          "ruPron": "итс ту́ ки́лоуз. зэтс эйти́н ю́роуз."
+        },
+        {
+          "role": "me",
+          "en": "How long will it take?",
+          "ru": "Сколько времени это займёт?",
+          "ipa": "/ˈhaʊ ˈlɔːŋ wɪl ɪt ˈteɪk/",
+          "ruPron": "ха́у ло́нг уил ит тэ́йк?"
+        },
+        {
+          "role": "them",
+          "en": "About five days. Fill in this form, please.",
+          "ru": "Примерно пять дней. Заполните этот бланк, пожалуйста.",
+          "ipa": "/əˈbaʊt ˈfaɪv ˈdeɪz ˈfɪl ˈɪn ˈðɪs ˈfɔːrm ˈpliːz/",
+          "ruPron": "эба́ут фа́йв дэ́йз. фи́л и́н зи́с фо́рм, пли́з."
+        },
+        {
+          "role": "me",
+          "en": "OK. Can I pay by card?",
+          "ru": "Хорошо. Можно оплатить картой?",
+          "ipa": "/oʊˈkeɪ kən aɪ ˈpeɪ baɪ ˈkɑːrd/",
+          "ruPron": "оукэ́й. кэн ай пэ́й бай ка́рд?"
+        }
+      ]
+    },
+    {
+      "id": "home-services-d3",
+      "title": "В парикмахерской",
+      "roles": {
+        "me": "Клиент",
+        "them": "Парикмахер"
+      },
+      "lines": [
+        {
+          "role": "them",
+          "en": "Hi! Do you have an appointment?",
+          "ru": "Здравствуйте! Вы записаны?",
+          "ipa": "/ˈhaɪ duː juː ˈhæv ən əˈpɔɪntmənt/",
+          "ruPron": "ха́й! ду ю хэ́в эн эпо́йнтмэнт?"
+        },
+        {
+          "role": "me",
+          "en": "No. Can I get a haircut now?",
+          "ru": "Нет. Можно подстричься сейчас?",
+          "ipa": "/ˈnoʊ kən aɪ ˈɡet ə ˈherkʌt ˈnaʊ/",
+          "ruPron": "но́у. кэн ай гэ́т э хэ́ркат на́у?"
+        },
+        {
+          "role": "them",
+          "en": "Yes, please sit here. How would you like it?",
+          "ru": "Да, садитесь сюда. Как вас подстричь?",
+          "ipa": "/ˈjes ˈpliːz ˈsɪt ˈhɪr ˈhaʊ wʊd juː ˈlaɪk ɪt/",
+          "ruPron": "е́с, пли́з си́т хи́р. ха́у вуд ю ла́йк ит?"
+        },
+        {
+          "role": "me",
+          "en": "Just a little shorter, please.",
+          "ru": "Чуть короче, пожалуйста.",
+          "ipa": "/ˈdʒʌst ə ˈlɪtəl ˈʃɔːrtər ˈpliːz/",
+          "ruPron": "джа́ст э ли́тл шо́ртэр, пли́з."
+        },
+        {
+          "role": "them",
+          "en": "OK. Short on the sides?",
+          "ru": "Хорошо. По бокам коротко?",
+          "ipa": "/oʊˈkeɪ ˈʃɔːrt ɑːn ðə ˈsaɪdz/",
+          "ruPron": "оукэ́й. шо́рт он зэ са́йдз?"
+        },
+        {
+          "role": "me",
+          "en": "Yes, but not too short.",
+          "ru": "Да, но не слишком коротко.",
+          "ipa": "/ˈjes bət ˈnɑːt ˈtuː ˈʃɔːrt/",
+          "ruPron": "е́с, бат но́т ту́ шо́рт."
+        },
+        {
+          "role": "them",
+          "en": "All done. Do you like it?",
+          "ru": "Готово. Вам нравится?",
+          "ipa": "/ˈɔːl ˈdʌn duː juː ˈlaɪk ɪt/",
+          "ruPron": "о́л да́н. ду ю ла́йк ит?"
+        },
+        {
+          "role": "me",
+          "en": "Yes, it looks great. Thank you!",
+          "ru": "Да, отлично. Спасибо!",
+          "ipa": "/ˈjes ɪt ˈlʊks ˈɡreɪt ˈθæŋk juː/",
+          "ruPron": "е́с, ит лу́кс грэ́йт. сэ́нк ю!"
+        }
+      ]
+    }
+  ]
 }

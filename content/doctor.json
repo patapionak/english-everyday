@@ -1,6 +1,800 @@
 {
   "id": "doctor",
   "title": "Врач и экстренные ситуации",
-  "items": [],
-  "dialogues": []
+  "intro": "Запись к врачу, части тела, симптомы, вызов помощи.",
+  "note": "Номер экстренных служб зависит от страны: 112 — в странах ЕС и во многих других странах, 911 — в США и Канаде, 999 — в Великобритании (112 там тоже работает). Узнайте местный номер заранее и сохраните его в телефоне.",
+  "items": [
+    {
+      "id": "doctor-001",
+      "type": "word",
+      "level": "A1",
+      "group": "Врач и больница",
+      "en": "doctor",
+      "ru": "врач",
+      "ipa": "/ˈdɑːktər/",
+      "ruPron": "до́ктэр"
+    },
+    {
+      "id": "doctor-002",
+      "type": "word",
+      "level": "A1",
+      "group": "Врач и больница",
+      "en": "hospital",
+      "ru": "больница",
+      "ipa": "/ˈhɑːspɪtəl/",
+      "ruPron": "хо́спитл"
+    },
+    {
+      "id": "doctor-003",
+      "type": "word",
+      "level": "A2",
+      "group": "Врач и больница",
+      "en": "emergency",
+      "ru": "экстренный случай, неотложная помощь",
+      "ipa": "/ɪˈmɝːdʒənsi/",
+      "ruPron": "имёрджэнси"
+    },
+    {
+      "id": "doctor-004",
+      "type": "word",
+      "level": "A1",
+      "group": "Врач и больница",
+      "en": "ambulance",
+      "ru": "скорая помощь",
+      "ipa": "/ˈæmbjələns/",
+      "ruPron": "э́мбьюлэнс"
+    },
+    {
+      "id": "doctor-005",
+      "type": "word",
+      "level": "A2",
+      "group": "Врач и больница",
+      "en": "insurance",
+      "ru": "страховка",
+      "ipa": "/ɪnˈʃʊrəns/",
+      "ruPron": "иншу́рэнс"
+    },
+    {
+      "id": "doctor-006",
+      "type": "word",
+      "level": "A2",
+      "group": "Врач и больница",
+      "en": "blood pressure",
+      "ru": "давление (кровяное)",
+      "ipa": "/ˈblʌd ˌpreʃər/",
+      "ruPron": "бла́д прэ́шэр"
+    },
+    {
+      "id": "doctor-007",
+      "type": "word",
+      "level": "A1",
+      "group": "Тело",
+      "en": "head",
+      "ru": "голова",
+      "ipa": "/ˈhed/",
+      "ruPron": "хэ́д"
+    },
+    {
+      "id": "doctor-008",
+      "type": "word",
+      "level": "A1",
+      "group": "Тело",
+      "en": "back",
+      "ru": "спина",
+      "ipa": "/ˈbæk/",
+      "ruPron": "бэ́к"
+    },
+    {
+      "id": "doctor-009",
+      "type": "word",
+      "level": "A1",
+      "group": "Тело",
+      "en": "stomach",
+      "ru": "живот, желудок",
+      "ipa": "/ˈstʌmək/",
+      "ruPron": "ста́мэк"
+    },
+    {
+      "id": "doctor-010",
+      "type": "word",
+      "level": "A1",
+      "group": "Тело",
+      "en": "chest",
+      "ru": "грудь, грудная клетка",
+      "ipa": "/ˈtʃest/",
+      "ruPron": "че́ст"
+    },
+    {
+      "id": "doctor-011",
+      "type": "word",
+      "level": "A1",
+      "group": "Тело",
+      "en": "throat",
+      "ru": "горло",
+      "ipa": "/ˈθroʊt/",
+      "ruPron": "сро́ут"
+    },
+    {
+      "id": "doctor-012",
+      "type": "word",
+      "level": "A1",
+      "group": "Тело",
+      "en": "ear",
+      "ru": "ухо",
+      "ipa": "/ˈɪr/",
+      "ruPron": "и́р"
+    },
+    {
+      "id": "doctor-013",
+      "type": "word",
+      "level": "A1",
+      "group": "Тело",
+      "en": "eye",
+      "ru": "глаз",
+      "ipa": "/ˈaɪ/",
+      "ruPron": "а́й"
+    },
+    {
+      "id": "doctor-014",
+      "type": "word",
+      "level": "A1",
+      "group": "Тело",
+      "en": "tooth",
+      "ru": "зуб",
+      "ipa": "/ˈtuːθ/",
+      "ruPron": "ту́с",
+      "note": "Зубы — teeth /tiːθ/."
+    },
+    {
+      "id": "doctor-015",
+      "type": "word",
+      "level": "A1",
+      "group": "Тело",
+      "en": "arm",
+      "ru": "рука (от плеча до кисти)",
+      "ipa": "/ˈɑːrm/",
+      "ruPron": "а́рм"
+    },
+    {
+      "id": "doctor-016",
+      "type": "word",
+      "level": "A1",
+      "group": "Тело",
+      "en": "hand",
+      "ru": "кисть руки, ладонь",
+      "ipa": "/ˈhænd/",
+      "ruPron": "хэ́нд"
+    },
+    {
+      "id": "doctor-017",
+      "type": "word",
+      "level": "A1",
+      "group": "Тело",
+      "en": "leg",
+      "ru": "нога",
+      "ipa": "/ˈleɡ/",
+      "ruPron": "лэ́г"
+    },
+    {
+      "id": "doctor-018",
+      "type": "word",
+      "level": "A1",
+      "group": "Тело",
+      "en": "foot",
+      "ru": "стопа",
+      "ipa": "/ˈfʊt/",
+      "ruPron": "фу́т",
+      "note": "Стопы — feet /fiːt/."
+    },
+    {
+      "id": "doctor-019",
+      "type": "word",
+      "level": "A1",
+      "group": "Тело",
+      "en": "blood",
+      "ru": "кровь",
+      "ipa": "/ˈblʌd/",
+      "ruPron": "бла́д"
+    },
+    {
+      "id": "doctor-020",
+      "type": "word",
+      "level": "A1",
+      "group": "Самочувствие",
+      "en": "pain",
+      "ru": "боль",
+      "ipa": "/ˈpeɪn/",
+      "ruPron": "пэ́йн"
+    },
+    {
+      "id": "doctor-021",
+      "type": "word",
+      "level": "A2",
+      "group": "Самочувствие",
+      "en": "dizzy",
+      "ru": "(чувствую) головокружение",
+      "ipa": "/ˈdɪzi/",
+      "ruPron": "ди́зи"
+    },
+    {
+      "id": "doctor-022",
+      "type": "word",
+      "level": "A1",
+      "group": "Самочувствие",
+      "en": "sick",
+      "ru": "больной",
+      "ipa": "/ˈsɪk/",
+      "ruPron": "си́к"
+    },
+    {
+      "id": "doctor-023",
+      "type": "word",
+      "level": "A1",
+      "group": "Экстренные слова",
+      "en": "help",
+      "ru": "помощь",
+      "ipa": "/ˈhelp/",
+      "ruPron": "хэ́лп"
+    },
+    {
+      "id": "doctor-024",
+      "type": "word",
+      "level": "A1",
+      "group": "Экстренные слова",
+      "en": "police",
+      "ru": "полиция",
+      "ipa": "/pəˈliːs/",
+      "ruPron": "пэли́с"
+    },
+    {
+      "id": "doctor-025",
+      "type": "word",
+      "level": "A1",
+      "group": "Экстренные слова",
+      "en": "fire",
+      "ru": "пожар, огонь",
+      "ipa": "/ˈfaɪər/",
+      "ruPron": "фа́йр"
+    },
+    {
+      "id": "doctor-026",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Запись к врачу",
+      "en": "I'd like to make an appointment.",
+      "ru": "Я хочу записаться на приём.",
+      "ipa": "/aɪd ˈlaɪk tə ˈmeɪk ən əˈpɔɪntmənt/",
+      "ruPron": "айд ла́йк ту мэ́йк эн эпо́йнтмэнт.",
+      "speaker": "me"
+    },
+    {
+      "id": "doctor-027",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Запись к врачу",
+      "en": "I need to see a doctor.",
+      "ru": "Мне нужно к врачу.",
+      "ipa": "/aɪ ˈniːd tə ˈsiː ə ˈdɑːktər/",
+      "ruPron": "ай ни́д ту си́ э до́ктэр.",
+      "speaker": "me"
+    },
+    {
+      "id": "doctor-028",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Запись к врачу",
+      "en": "Is there a doctor who speaks Russian?",
+      "ru": "Есть врач, который говорит по-русски?",
+      "ipa": "/ɪz ðer ə ˈdɑːktər huː ˈspiːks ˈrʌʃən/",
+      "ruPron": "из зэр э до́ктэр ху спи́кс ра́шн?",
+      "speaker": "me"
+    },
+    {
+      "id": "doctor-029",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Запись к врачу",
+      "en": "I have health insurance.",
+      "ru": "У меня есть медицинская страховка.",
+      "ipa": "/aɪ ˈhæv ˈhelθ ɪnˈʃʊrəns/",
+      "ruPron": "ай хэ́в хэ́лс иншу́рэнс.",
+      "speaker": "me"
+    },
+    {
+      "id": "doctor-030",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Симптомы",
+      "en": "I feel sick.",
+      "ru": "Мне плохо.",
+      "ipa": "/aɪ ˈfiːl ˈsɪk/",
+      "ruPron": "ай фи́л си́к.",
+      "speaker": "me",
+      "note": "В Великобритании также значит «меня тошнит»."
+    },
+    {
+      "id": "doctor-031",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Симптомы",
+      "en": "I have a pain in my chest.",
+      "ru": "У меня боль в груди.",
+      "ipa": "/aɪ ˈhæv ə ˈpeɪn ɪn maɪ ˈtʃest/",
+      "ruPron": "ай хэ́в э пэ́йн ин май че́ст.",
+      "speaker": "me"
+    },
+    {
+      "id": "doctor-032",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Симптомы",
+      "en": "My back hurts.",
+      "ru": "У меня болит спина.",
+      "ipa": "/maɪ ˈbæk ˈhɝːts/",
+      "ruPron": "май бэ́к хёртс.",
+      "speaker": "me"
+    },
+    {
+      "id": "doctor-033",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Симптомы",
+      "en": "It started yesterday.",
+      "ru": "Это началось вчера.",
+      "ipa": "/ɪt ˈstɑːrtɪd ˈjestərdeɪ/",
+      "ruPron": "ит ста́ртид е́стэрдэй.",
+      "speaker": "me"
+    },
+    {
+      "id": "doctor-034",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Симптомы",
+      "en": "I feel dizzy.",
+      "ru": "У меня кружится голова.",
+      "ipa": "/aɪ ˈfiːl ˈdɪzi/",
+      "ruPron": "ай фи́л ди́зи.",
+      "speaker": "me"
+    },
+    {
+      "id": "doctor-035",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Симптомы",
+      "en": "I can't breathe well.",
+      "ru": "Мне трудно дышать.",
+      "ipa": "/aɪ ˈkænt ˈbriːð ˈwel/",
+      "ruPron": "ай кэ́нт бри́з уэ́л.",
+      "speaker": "me",
+      "note": "В британском английском can't звучит «ка́нт»."
+    },
+    {
+      "id": "doctor-036",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Симптомы",
+      "en": "I've been sick for three days.",
+      "ru": "Я болею три дня.",
+      "ipa": "/aɪv bɪn ˈsɪk fər ˈθriː ˈdeɪz/",
+      "ruPron": "айв бин си́к фор сри́ дэ́йз.",
+      "speaker": "me"
+    },
+    {
+      "id": "doctor-037",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Симптомы",
+      "en": "I take medicine for blood pressure.",
+      "ru": "Я принимаю лекарство от давления.",
+      "ipa": "/aɪ ˈteɪk ˈmedəsən fər ˈblʌd ˌpreʃər/",
+      "ruPron": "ай тэ́йк мэ́дисн фор бла́д прэ́шэр.",
+      "speaker": "me"
+    },
+    {
+      "id": "doctor-038",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Симптомы",
+      "en": "I'm diabetic.",
+      "ru": "У меня диабет.",
+      "ipa": "/aɪm daɪəˈbetɪk/",
+      "ruPron": "айм дайэбэ́тик.",
+      "speaker": "me"
+    },
+    {
+      "id": "doctor-039",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Экстренные ситуации",
+      "en": "Help!",
+      "ru": "Помогите!",
+      "ipa": "/ˈhelp/",
+      "ruPron": "хэ́лп!",
+      "speaker": "me"
+    },
+    {
+      "id": "doctor-040",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Экстренные ситуации",
+      "en": "Call an ambulance!",
+      "ru": "Вызовите скорую!",
+      "ipa": "/ˈkɔːl ən ˈæmbjələns/",
+      "ruPron": "ко́л эн э́мбьюлэнс!",
+      "speaker": "me"
+    },
+    {
+      "id": "doctor-041",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Экстренные ситуации",
+      "en": "Call the police!",
+      "ru": "Вызовите полицию!",
+      "ipa": "/ˈkɔːl ðə pəˈliːs/",
+      "ruPron": "ко́л зэ пэли́с!",
+      "speaker": "me"
+    },
+    {
+      "id": "doctor-042",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Экстренные ситуации",
+      "en": "I need help.",
+      "ru": "Мне нужна помощь.",
+      "ipa": "/aɪ ˈniːd ˈhelp/",
+      "ruPron": "ай ни́д хэ́лп.",
+      "speaker": "me"
+    },
+    {
+      "id": "doctor-043",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Экстренные ситуации",
+      "en": "It's an emergency.",
+      "ru": "Это срочно, экстренный случай.",
+      "ipa": "/ɪts ən ɪˈmɝːdʒənsi/",
+      "ruPron": "итс эн имёрджэнси.",
+      "speaker": "me"
+    },
+    {
+      "id": "doctor-044",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Экстренные ситуации",
+      "en": "Someone is hurt.",
+      "ru": "Здесь пострадавший.",
+      "ipa": "/ˈsʌmwʌn ɪz ˈhɝːt/",
+      "ruPron": "са́муан из хёрт.",
+      "speaker": "me"
+    },
+    {
+      "id": "doctor-045",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Экстренные ситуации",
+      "en": "Where is the nearest hospital?",
+      "ru": "Где ближайшая больница?",
+      "ipa": "/ˈwer ɪz ðə ˈnɪrɪst ˈhɑːspɪtəl/",
+      "ruPron": "уэ́р из зэ ни́рист хо́спитл?",
+      "speaker": "me"
+    },
+    {
+      "id": "doctor-046",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажет врач",
+      "en": "What's the problem?",
+      "ru": "Что вас беспокоит?",
+      "ipa": "/ˈwʌts ðə ˈprɑːbləm/",
+      "ruPron": "уа́тс зэ про́блэм?",
+      "speaker": "them"
+    },
+    {
+      "id": "doctor-047",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажет врач",
+      "en": "Where does it hurt?",
+      "ru": "Где болит?",
+      "ipa": "/ˈwer dəz ɪt ˈhɝːt/",
+      "ruPron": "уэ́р даз ит хёрт?",
+      "speaker": "them"
+    },
+    {
+      "id": "doctor-048",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Что скажет врач",
+      "en": "How long have you had it?",
+      "ru": "Как давно это у вас?",
+      "ipa": "/ˈhaʊ ˈlɔːŋ həv juː ˈhæd ɪt/",
+      "ruPron": "ха́у ло́нг хэв ю хэ́д ит?",
+      "speaker": "them"
+    },
+    {
+      "id": "doctor-049",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажет врач",
+      "en": "Do you take any medicine?",
+      "ru": "Вы принимаете какие-нибудь лекарства?",
+      "ipa": "/duː juː ˈteɪk ˈeni ˈmedəsən/",
+      "ruPron": "ду ю тэ́йк э́ни мэ́дисн?",
+      "speaker": "them"
+    },
+    {
+      "id": "doctor-050",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажет врач",
+      "en": "Take a deep breath.",
+      "ru": "Сделайте глубокий вдох.",
+      "ipa": "/ˈteɪk ə ˈdiːp ˈbreθ/",
+      "ruPron": "тэ́йк э ди́п брэ́с.",
+      "speaker": "them"
+    },
+    {
+      "id": "doctor-051",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажет врач",
+      "en": "Lie down here, please.",
+      "ru": "Лягте сюда, пожалуйста.",
+      "ipa": "/ˈlaɪ ˈdaʊn ˈhɪr ˈpliːz/",
+      "ruPron": "ла́й да́ун хи́р, пли́з.",
+      "speaker": "them"
+    },
+    {
+      "id": "doctor-052",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажет врач",
+      "en": "What's your date of birth?",
+      "ru": "Ваша дата рождения?",
+      "ipa": "/ˈwʌts jər ˈdeɪt əv ˈbɝːθ/",
+      "ruPron": "уа́тс юр дэ́йт эв бёрс?",
+      "speaker": "them"
+    },
+    {
+      "id": "doctor-053",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажет врач",
+      "en": "Rest and drink a lot of water.",
+      "ru": "Отдыхайте и пейте много воды.",
+      "ipa": "/ˈrest ənd ˈdrɪŋk ə ˈlɑːt əv ˈwɔːtər/",
+      "ruPron": "рэ́ст энд дри́нк э ло́т эв уо́тэр.",
+      "speaker": "them"
+    },
+    {
+      "id": "doctor-054",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Что скажет врач",
+      "en": "What's your emergency?",
+      "ru": "Что у вас случилось?",
+      "ipa": "/ˈwʌts jər ɪˈmɝːdʒənsi/",
+      "ruPron": "уа́тс юр имёрджэнси?",
+      "speaker": "them",
+      "note": "Так отвечает оператор экстренной службы."
+    },
+    {
+      "id": "doctor-055",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажет врач",
+      "en": "What's the address?",
+      "ru": "Какой адрес?",
+      "ipa": "/ˈwʌts ði ˈædres/",
+      "ruPron": "уа́тс зи э́дрэс?",
+      "speaker": "them"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "doctor-d1",
+      "title": "Запись к врачу",
+      "roles": {
+        "me": "Пациент",
+        "them": "Администратор"
+      },
+      "lines": [
+        {
+          "role": "them",
+          "en": "Good morning, City Clinic.",
+          "ru": "Доброе утро, городская клиника.",
+          "ipa": "/ɡʊd ˈmɔːrnɪŋ ˈsɪti ˈklɪnɪk/",
+          "ruPron": "гуд мо́рнинг, си́ти кли́ник."
+        },
+        {
+          "role": "me",
+          "en": "Hello. I'd like to make an appointment.",
+          "ru": "Здравствуйте. Я хочу записаться на приём.",
+          "ipa": "/həˈloʊ aɪd ˈlaɪk tə ˈmeɪk ən əˈpɔɪntmənt/",
+          "ruPron": "хэло́у. айд ла́йк ту мэ́йк эн эпо́йнтмэнт."
+        },
+        {
+          "role": "them",
+          "en": "What's the problem?",
+          "ru": "Что вас беспокоит?",
+          "ipa": "/ˈwʌts ðə ˈprɑːbləm/",
+          "ruPron": "уа́тс зэ про́блэм?"
+        },
+        {
+          "role": "me",
+          "en": "I have a bad cough and a fever.",
+          "ru": "У меня сильный кашель и температура.",
+          "ipa": "/aɪ ˈhæv ə ˈbæd ˈkɔːf ənd ə ˈfiːvər/",
+          "ruPron": "ай хэ́в э бэ́д ко́ф энд э фи́вэр."
+        },
+        {
+          "role": "them",
+          "en": "Can you come today at four?",
+          "ru": "Можете прийти сегодня в четыре?",
+          "ipa": "/kən juː ˈkʌm təˈdeɪ ət ˈfɔːr/",
+          "ruPron": "кэн ю ка́м тэдэ́й эт фо́р?"
+        },
+        {
+          "role": "me",
+          "en": "Yes, that's fine.",
+          "ru": "Да, хорошо.",
+          "ipa": "/ˈjes ˈðæts ˈfaɪn/",
+          "ruPron": "е́с, зэ́тс фа́йн."
+        },
+        {
+          "role": "them",
+          "en": "What's your name and date of birth?",
+          "ru": "Ваше имя и дата рождения?",
+          "ipa": "/ˈwʌts jər ˈneɪm ənd ˈdeɪt əv ˈbɝːθ/",
+          "ruPron": "уа́тс юр нэ́йм энд дэ́йт эв бёрс?"
+        },
+        {
+          "role": "me",
+          "en": "Anna Petrova, the fifth of May, nineteen eighty-five.",
+          "ru": "Анна Петрова, пятое мая тысяча девятьсот восемьдесят пятого.",
+          "ipa": "/ˈænə peˈtroʊvə ðə ˈfɪfθ əv ˈmeɪ ˈnaɪntiːn ˈeɪti ˈfaɪv/",
+          "ruPron": "э́нэ пэтро́увэ, зэ фи́фс эв мэ́й, на́йнтин э́йти фа́йв."
+        }
+      ]
+    },
+    {
+      "id": "doctor-d2",
+      "title": "У врача",
+      "roles": {
+        "me": "Пациент",
+        "them": "Врач"
+      },
+      "lines": [
+        {
+          "role": "them",
+          "en": "Hello. What's the problem?",
+          "ru": "Здравствуйте. Что вас беспокоит?",
+          "ipa": "/həˈloʊ ˈwʌts ðə ˈprɑːbləm/",
+          "ruPron": "хэло́у. уа́тс зэ про́блэм?"
+        },
+        {
+          "role": "me",
+          "en": "My stomach hurts.",
+          "ru": "У меня болит живот.",
+          "ipa": "/maɪ ˈstʌmək ˈhɝːts/",
+          "ruPron": "май ста́мэк хёртс."
+        },
+        {
+          "role": "them",
+          "en": "How long have you had the pain?",
+          "ru": "Как давно болит?",
+          "ipa": "/ˈhaʊ ˈlɔːŋ həv juː ˈhæd ðə ˈpeɪn/",
+          "ruPron": "ха́у ло́нг хэв ю хэ́д зэ пэ́йн?"
+        },
+        {
+          "role": "me",
+          "en": "Since yesterday.",
+          "ru": "Со вчерашнего дня.",
+          "ipa": "/sɪns ˈjestərdeɪ/",
+          "ruPron": "синс е́стэрдэй."
+        },
+        {
+          "role": "them",
+          "en": "Please lie down here. Does it hurt here?",
+          "ru": "Лягте сюда, пожалуйста. Здесь болит?",
+          "ipa": "/ˈpliːz ˈlaɪ ˈdaʊn ˈhɪr dʌz ɪt ˈhɝːt ˈhɪr/",
+          "ruPron": "пли́з ла́й да́ун хи́р. даз ит хёрт хи́р?"
+        },
+        {
+          "role": "me",
+          "en": "Yes, a lot.",
+          "ru": "Да, очень.",
+          "ipa": "/ˈjes ə ˈlɑːt/",
+          "ruPron": "е́с, э ло́т."
+        },
+        {
+          "role": "them",
+          "en": "It's probably food poisoning. Rest and drink a lot of water.",
+          "ru": "Скорее всего, это пищевое отравление. Отдыхайте и пейте много воды.",
+          "ipa": "/ɪts ˈprɑːbəbli ˈfuːd ˌpɔɪzənɪŋ ˈrest ənd ˈdrɪŋk ə ˈlɑːt əv ˈwɔːtər/",
+          "ruPron": "итс про́бэбли фу́д по́йзнинг. рэ́ст энд дри́нк э ло́т эв уо́тэр."
+        },
+        {
+          "role": "me",
+          "en": "Do I need any medicine?",
+          "ru": "Мне нужны лекарства?",
+          "ipa": "/duː aɪ ˈniːd ˈeni ˈmedəsən/",
+          "ruPron": "ду ай ни́д э́ни мэ́дисн?"
+        },
+        {
+          "role": "them",
+          "en": "No. If you feel worse, come back.",
+          "ru": "Нет. Если станет хуже, приходите снова.",
+          "ipa": "/ˈnoʊ ɪf juː ˈfiːl ˈwɝːs ˈkʌm ˈbæk/",
+          "ruPron": "но́у. иф ю фи́л уёрс, ка́м бэ́к."
+        }
+      ]
+    },
+    {
+      "id": "doctor-d3",
+      "title": "Звонок в экстренную службу",
+      "roles": {
+        "me": "Вы",
+        "them": "Оператор"
+      },
+      "lines": [
+        {
+          "role": "them",
+          "en": "Emergency services. What's your emergency?",
+          "ru": "Экстренная служба. Что у вас случилось?",
+          "ipa": "/ɪˈmɝːdʒənsi ˈsɝːvɪsɪz ˈwʌts jər ɪˈmɝːdʒənsi/",
+          "ruPron": "имёрджэнси сёрвисиз. уа́тс юр имёрджэнси?"
+        },
+        {
+          "role": "me",
+          "en": "I need an ambulance. A man fell down.",
+          "ru": "Нужна скорая. Мужчина упал.",
+          "ipa": "/aɪ ˈniːd ən ˈæmbjələns ə ˈmæn ˈfel ˈdaʊn/",
+          "ruPron": "ай ни́д эн э́мбьюлэнс. э мэ́н фэ́л да́ун."
+        },
+        {
+          "role": "them",
+          "en": "Is he breathing?",
+          "ru": "Он дышит?",
+          "ipa": "/ɪz hi ˈbriːðɪŋ/",
+          "ruPron": "из хи бри́зинг?"
+        },
+        {
+          "role": "me",
+          "en": "Yes, but he isn't talking.",
+          "ru": "Да, но он не говорит.",
+          "ipa": "/ˈjes bət hi ˈɪzənt ˈtɔːkɪŋ/",
+          "ruPron": "е́с, бат хи и́зэнт то́кинг."
+        },
+        {
+          "role": "them",
+          "en": "What's the address?",
+          "ru": "Какой адрес?",
+          "ipa": "/ˈwʌts ði ˈædres/",
+          "ruPron": "уа́тс зи э́дрэс?"
+        },
+        {
+          "role": "me",
+          "en": "Twelve Park Street, near the bank.",
+          "ru": "Парк-стрит, двенадцать, возле банка.",
+          "ipa": "/ˈtwelv ˈpɑːrk ˈstriːt ˈnɪr ðə ˈbæŋk/",
+          "ruPron": "туэ́лв па́рк стри́т, ни́р зэ бэ́нк."
+        },
+        {
+          "role": "them",
+          "en": "OK. The ambulance is on the way. Stay with him.",
+          "ru": "Хорошо. Скорая уже едет. Оставайтесь с ним.",
+          "ipa": "/oʊˈkeɪ ði ˈæmbjələns ɪz ɑːn ðə ˈweɪ ˈsteɪ wɪð ˈhɪm/",
+          "ruPron": "оукэ́й. зи э́мбьюлэнс из он зэ уэ́й. стэ́й уиз хи́м."
+        },
+        {
+          "role": "me",
+          "en": "OK. Thank you.",
+          "ru": "Хорошо. Спасибо.",
+          "ipa": "/oʊˈkeɪ ˈθæŋk juː/",
+          "ruPron": "оукэ́й. сэ́нк ю."
+        }
+      ]
+    }
+  ]
 }

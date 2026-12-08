@@ -1,6 +1,746 @@
 {
   "id": "grocery",
   "title": "Продуктовый магазин",
-  "items": [],
-  "dialogues": []
+  "intro": "Как найти товар, попросить нужный вес, оплатить на кассе и получить чек.",
+  "items": [
+    {
+      "id": "grocery-001",
+      "type": "word",
+      "level": "A1",
+      "group": "Продукты",
+      "en": "bread",
+      "ru": "хлеб",
+      "ipa": "/ˈbred/",
+      "ruPron": "брэ́д"
+    },
+    {
+      "id": "grocery-002",
+      "type": "word",
+      "level": "A1",
+      "group": "Продукты",
+      "en": "milk",
+      "ru": "молоко",
+      "ipa": "/ˈmɪlk/",
+      "ruPron": "ми́лк"
+    },
+    {
+      "id": "grocery-003",
+      "type": "word",
+      "level": "A1",
+      "group": "Продукты",
+      "en": "eggs",
+      "ru": "яйца",
+      "ipa": "/ˈeɡz/",
+      "ruPron": "э́гз"
+    },
+    {
+      "id": "grocery-004",
+      "type": "word",
+      "level": "A1",
+      "group": "Продукты",
+      "en": "cheese",
+      "ru": "сыр",
+      "ipa": "/ˈtʃiːz/",
+      "ruPron": "чи́з"
+    },
+    {
+      "id": "grocery-005",
+      "type": "word",
+      "level": "A1",
+      "group": "Продукты",
+      "en": "butter",
+      "ru": "сливочное масло",
+      "ipa": "/ˈbʌtər/",
+      "ruPron": "ба́тэр"
+    },
+    {
+      "id": "grocery-006",
+      "type": "word",
+      "level": "A1",
+      "group": "Продукты",
+      "en": "oil",
+      "ru": "растительное масло",
+      "ipa": "/ˈɔɪl/",
+      "ruPron": "о́йл"
+    },
+    {
+      "id": "grocery-007",
+      "type": "word",
+      "level": "A1",
+      "group": "Продукты",
+      "en": "meat",
+      "ru": "мясо",
+      "ipa": "/ˈmiːt/",
+      "ruPron": "ми́т"
+    },
+    {
+      "id": "grocery-008",
+      "type": "word",
+      "level": "A1",
+      "group": "Продукты",
+      "en": "chicken",
+      "ru": "курица",
+      "ipa": "/ˈtʃɪkən/",
+      "ruPron": "чи́кн"
+    },
+    {
+      "id": "grocery-009",
+      "type": "word",
+      "level": "A1",
+      "group": "Продукты",
+      "en": "fish",
+      "ru": "рыба",
+      "ipa": "/ˈfɪʃ/",
+      "ruPron": "фи́ш"
+    },
+    {
+      "id": "grocery-010",
+      "type": "word",
+      "level": "A1",
+      "group": "Продукты",
+      "en": "fruit",
+      "ru": "фрукты",
+      "ipa": "/ˈfruːt/",
+      "ruPron": "фру́т"
+    },
+    {
+      "id": "grocery-011",
+      "type": "word",
+      "level": "A1",
+      "group": "Продукты",
+      "en": "vegetables",
+      "ru": "овощи",
+      "ipa": "/ˈvedʒtəbəlz/",
+      "ruPron": "вэ́джтэблз"
+    },
+    {
+      "id": "grocery-012",
+      "type": "word",
+      "level": "A1",
+      "group": "Продукты",
+      "en": "apples",
+      "ru": "яблоки",
+      "ipa": "/ˈæpəlz/",
+      "ruPron": "э́плз"
+    },
+    {
+      "id": "grocery-013",
+      "type": "word",
+      "level": "A1",
+      "group": "Продукты",
+      "en": "potatoes",
+      "ru": "картофель",
+      "ipa": "/pəˈteɪtoʊz/",
+      "ruPron": "пэтэ́йтоуз"
+    },
+    {
+      "id": "grocery-014",
+      "type": "word",
+      "level": "A1",
+      "group": "Продукты",
+      "en": "tomatoes",
+      "ru": "помидоры",
+      "ipa": "/təˈmeɪtoʊz/",
+      "ruPron": "тэмэ́йтоуз",
+      "note": "В британском английском: «тэма́тоуз»."
+    },
+    {
+      "id": "grocery-015",
+      "type": "word",
+      "level": "A1",
+      "group": "Продукты",
+      "en": "rice",
+      "ru": "рис",
+      "ipa": "/ˈraɪs/",
+      "ruPron": "ра́йс"
+    },
+    {
+      "id": "grocery-016",
+      "type": "word",
+      "level": "A1",
+      "group": "Продукты",
+      "en": "water",
+      "ru": "вода",
+      "ipa": "/ˈwɔːtər/",
+      "ruPron": "уо́тэр",
+      "note": "still water — без газа, sparkling water — с газом."
+    },
+    {
+      "id": "grocery-017",
+      "type": "word",
+      "level": "A1",
+      "group": "Продукты",
+      "en": "sugar",
+      "ru": "сахар",
+      "ipa": "/ˈʃʊɡər/",
+      "ruPron": "шу́гэр"
+    },
+    {
+      "id": "grocery-018",
+      "type": "word",
+      "level": "A1",
+      "group": "Упаковка и вес",
+      "en": "bottle",
+      "ru": "бутылка",
+      "ipa": "/ˈbɑːtəl/",
+      "ruPron": "бо́тл"
+    },
+    {
+      "id": "grocery-019",
+      "type": "word",
+      "level": "A2",
+      "group": "Упаковка и вес",
+      "en": "can",
+      "ru": "консервная банка",
+      "ipa": "/ˈkæn/",
+      "ruPron": "кэ́н",
+      "alt": [
+        {
+          "en": "tin",
+          "tag": "брит."
+        }
+      ]
+    },
+    {
+      "id": "grocery-020",
+      "type": "word",
+      "level": "A2",
+      "group": "Упаковка и вес",
+      "en": "jar",
+      "ru": "стеклянная банка",
+      "ipa": "/ˈdʒɑːr/",
+      "ruPron": "джа́р"
+    },
+    {
+      "id": "grocery-021",
+      "type": "word",
+      "level": "A1",
+      "group": "Упаковка и вес",
+      "en": "pack",
+      "ru": "пачка, упаковка",
+      "ipa": "/ˈpæk/",
+      "ruPron": "пэ́к",
+      "alt": [
+        {
+          "en": "packet",
+          "tag": "брит."
+        }
+      ]
+    },
+    {
+      "id": "grocery-022",
+      "type": "word",
+      "level": "A1",
+      "group": "Упаковка и вес",
+      "en": "box",
+      "ru": "коробка",
+      "ipa": "/ˈbɑːks/",
+      "ruPron": "бо́кс"
+    },
+    {
+      "id": "grocery-023",
+      "type": "word",
+      "level": "A1",
+      "group": "Упаковка и вес",
+      "en": "kilo",
+      "ru": "килограмм",
+      "ipa": "/ˈkiːloʊ/",
+      "ruPron": "ки́лоу",
+      "note": "В США вес часто указывают в фунтах: a pound ≈ 450 г."
+    },
+    {
+      "id": "grocery-024",
+      "type": "word",
+      "level": "A1",
+      "group": "Магазин и касса",
+      "en": "supermarket",
+      "ru": "супермаркет",
+      "ipa": "/ˈsuːpərmɑːrkɪt/",
+      "ruPron": "су́пэрмаркит"
+    },
+    {
+      "id": "grocery-025",
+      "type": "word",
+      "level": "A2",
+      "group": "Магазин и касса",
+      "en": "aisle",
+      "ru": "ряд, проход (в магазине)",
+      "ipa": "/ˈaɪl/",
+      "ruPron": "а́йл",
+      "note": "Буква s не произносится."
+    },
+    {
+      "id": "grocery-026",
+      "type": "word",
+      "level": "A1",
+      "group": "Магазин и касса",
+      "en": "cart",
+      "ru": "тележка",
+      "ipa": "/ˈkɑːrt/",
+      "ruPron": "ка́рт",
+      "alt": [
+        {
+          "en": "trolley",
+          "tag": "брит."
+        }
+      ]
+    },
+    {
+      "id": "grocery-027",
+      "type": "word",
+      "level": "A1",
+      "group": "Магазин и касса",
+      "en": "basket",
+      "ru": "корзина",
+      "ipa": "/ˈbæskɪt/",
+      "ruPron": "бэ́скит"
+    },
+    {
+      "id": "grocery-028",
+      "type": "word",
+      "level": "A1",
+      "group": "Магазин и касса",
+      "en": "checkout",
+      "ru": "касса",
+      "ipa": "/ˈtʃekaʊt/",
+      "ruPron": "че́каут"
+    },
+    {
+      "id": "grocery-029",
+      "type": "word",
+      "level": "A1",
+      "group": "Магазин и касса",
+      "en": "receipt",
+      "ru": "чек",
+      "ipa": "/rɪˈsiːt/",
+      "ruPron": "риси́т",
+      "note": "Буква p не произносится."
+    },
+    {
+      "id": "grocery-030",
+      "type": "word",
+      "level": "A1",
+      "group": "Магазин и касса",
+      "en": "cash",
+      "ru": "наличные",
+      "ipa": "/ˈkæʃ/",
+      "ruPron": "кэ́ш"
+    },
+    {
+      "id": "grocery-031",
+      "type": "word",
+      "level": "A1",
+      "group": "Магазин и касса",
+      "en": "card",
+      "ru": "карта (банковская)",
+      "ipa": "/ˈkɑːrd/",
+      "ruPron": "ка́рд"
+    },
+    {
+      "id": "grocery-032",
+      "type": "word",
+      "level": "A1",
+      "group": "Магазин и касса",
+      "en": "bag",
+      "ru": "пакет, сумка",
+      "ipa": "/ˈbæɡ/",
+      "ruPron": "бэ́г"
+    },
+    {
+      "id": "grocery-033",
+      "type": "word",
+      "level": "A1",
+      "group": "Магазин и касса",
+      "en": "price",
+      "ru": "цена",
+      "ipa": "/ˈpraɪs/",
+      "ruPron": "пра́йс"
+    },
+    {
+      "id": "grocery-034",
+      "type": "word",
+      "level": "A2",
+      "group": "Магазин и касса",
+      "en": "on sale",
+      "ru": "со скидкой",
+      "ipa": "/ɑːn ˈseɪl/",
+      "ruPron": "он сэ́йл"
+    },
+    {
+      "id": "grocery-035",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "Excuse me, where is the bread?",
+      "ru": "Извините, где хлеб?",
+      "ipa": "/ɪkˈskjuːz ˈmiː ˈwer ɪz ðə ˈbred/",
+      "ruPron": "икскью́з ми́, уэ́р из зэ брэ́д?",
+      "speaker": "me"
+    },
+    {
+      "id": "grocery-036",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "Where can I find milk?",
+      "ru": "Где найти молоко?",
+      "ipa": "/ˈwer kən aɪ ˈfaɪnd ˈmɪlk/",
+      "ruPron": "уэ́р кэн ай фа́йнд ми́лк?",
+      "speaker": "me"
+    },
+    {
+      "id": "grocery-037",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "I'd like half a kilo of cheese, please.",
+      "ru": "Мне полкило сыра, пожалуйста.",
+      "ipa": "/aɪd ˈlaɪk ˈhæf ə ˈkiːloʊ əv ˈtʃiːz ˈpliːz/",
+      "ruPron": "айд ла́йк хэ́ф э ки́лоу эв чи́з, пли́з.",
+      "speaker": "me"
+    },
+    {
+      "id": "grocery-038",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "Two hundred grams of ham, please.",
+      "ru": "Двести граммов ветчины, пожалуйста.",
+      "ipa": "/ˈtuː ˈhʌndrəd ˈɡræmz əv ˈhæm ˈpliːz/",
+      "ruPron": "ту́ ха́ндрэд грэ́мз эв хэ́м, пли́з.",
+      "speaker": "me"
+    },
+    {
+      "id": "grocery-039",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "How much is it per kilo?",
+      "ru": "Сколько стоит килограмм?",
+      "ipa": "/ˈhaʊ ˈmʌtʃ ɪz ɪt pər ˈkiːloʊ/",
+      "ruPron": "ха́у ма́ч из ит пэр ки́лоу?",
+      "speaker": "me"
+    },
+    {
+      "id": "grocery-040",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Я спрашиваю",
+      "en": "Is this on sale?",
+      "ru": "Это со скидкой?",
+      "ipa": "/ɪz ˈðɪs ɑːn ˈseɪl/",
+      "ruPron": "из зи́с он сэ́йл?",
+      "speaker": "me"
+    },
+    {
+      "id": "grocery-041",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "Where is the checkout?",
+      "ru": "Где касса?",
+      "ipa": "/ˈwer ɪz ðə ˈtʃekaʊt/",
+      "ruPron": "уэ́р из зэ че́каут?",
+      "speaker": "me"
+    },
+    {
+      "id": "grocery-042",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "Can I have a bag, please?",
+      "ru": "Можно пакет, пожалуйста?",
+      "ipa": "/kən aɪ ˈhæv ə ˈbæɡ ˈpliːz/",
+      "ruPron": "кэн ай хэ́в э бэ́г, пли́з?",
+      "speaker": "me"
+    },
+    {
+      "id": "grocery-043",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "Can I pay by card?",
+      "ru": "Можно оплатить картой?",
+      "ipa": "/kən aɪ ˈpeɪ baɪ ˈkɑːrd/",
+      "ruPron": "кэн ай пэ́й бай ка́рд?",
+      "speaker": "me"
+    },
+    {
+      "id": "grocery-044",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "I'll pay in cash.",
+      "ru": "Я заплачу наличными.",
+      "ipa": "/aɪl ˈpeɪ ɪn ˈkæʃ/",
+      "ruPron": "айл пэ́й ин кэ́ш.",
+      "speaker": "me"
+    },
+    {
+      "id": "grocery-045",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "Can I have the receipt, please?",
+      "ru": "Дайте чек, пожалуйста.",
+      "ipa": "/kən aɪ ˈhæv ðə rɪˈsiːt ˈpliːz/",
+      "ruPron": "кэн ай хэ́в зэ риси́т, пли́з?",
+      "speaker": "me"
+    },
+    {
+      "id": "grocery-046",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "No, thank you.",
+      "ru": "Нет, спасибо.",
+      "ipa": "/ˈnoʊ ˈθæŋk juː/",
+      "ruPron": "но́у, сэ́нк ю.",
+      "speaker": "me"
+    },
+    {
+      "id": "grocery-047",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажут в магазине",
+      "en": "Do you need a bag?",
+      "ru": "Вам нужен пакет?",
+      "ipa": "/duː juː ˈniːd ə ˈbæɡ/",
+      "ruPron": "ду ю ни́д э бэ́г?",
+      "speaker": "them"
+    },
+    {
+      "id": "grocery-048",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажут в магазине",
+      "en": "Anything else?",
+      "ru": "Что-нибудь ещё?",
+      "ipa": "/ˈeniθɪŋ ˈels/",
+      "ruPron": "э́нисинг э́лс?",
+      "speaker": "them"
+    },
+    {
+      "id": "grocery-049",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажут в магазине",
+      "en": "Cash or card?",
+      "ru": "Наличными или картой?",
+      "ipa": "/ˈkæʃ ɔːr ˈkɑːrd/",
+      "ruPron": "кэ́ш ор ка́рд?",
+      "speaker": "them"
+    },
+    {
+      "id": "grocery-050",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажут в магазине",
+      "en": "Your total is twelve fifty.",
+      "ru": "С вас двенадцать пятьдесят.",
+      "ipa": "/jər ˈtoʊtəl ɪz ˈtwelv ˈfɪfti/",
+      "ruPron": "юр то́утл из туэ́лв фи́фти.",
+      "speaker": "them"
+    },
+    {
+      "id": "grocery-051",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Что скажут в магазине",
+      "en": "Tap or insert your card.",
+      "ru": "Приложите или вставьте карту.",
+      "ipa": "/ˈtæp ɔːr ɪnˈsɝːt jər ˈkɑːrd/",
+      "ruPron": "тэ́п ор инсёрт юр ка́рд.",
+      "speaker": "them"
+    },
+    {
+      "id": "grocery-052",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажут в магазине",
+      "en": "Enter your PIN.",
+      "ru": "Введите ПИН-код.",
+      "ipa": "/ˈentər jər ˈpɪn/",
+      "ruPron": "э́нтэр юр пи́н.",
+      "speaker": "them"
+    },
+    {
+      "id": "grocery-053",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажут в магазине",
+      "en": "Would you like the receipt?",
+      "ru": "Вам нужен чек?",
+      "ipa": "/wʊd juː ˈlaɪk ðə rɪˈsiːt/",
+      "ruPron": "вуд ю ла́йк зэ риси́т?",
+      "speaker": "them"
+    },
+    {
+      "id": "grocery-054",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Что скажут в магазине",
+      "en": "Do you have a loyalty card?",
+      "ru": "У вас есть карта магазина (скидочная)?",
+      "ipa": "/duː juː ˈhæv ə ˈlɔɪəlti ˈkɑːrd/",
+      "ruPron": "ду ю хэ́в э ло́йэлти ка́рд?",
+      "speaker": "them"
+    },
+    {
+      "id": "grocery-055",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажут в магазине",
+      "en": "It's in aisle five.",
+      "ru": "Это в пятом ряду.",
+      "ipa": "/ɪts ɪn ˈaɪl ˈfaɪv/",
+      "ruPron": "итс ин а́йл фа́йв.",
+      "speaker": "them"
+    },
+    {
+      "id": "grocery-056",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажут в магазине",
+      "en": "Sorry, we don't have any.",
+      "ru": "Извините, этого нет.",
+      "ipa": "/ˈsɑːri wi ˈdoʊnt ˈhæv ˈeni/",
+      "ruPron": "со́ри, уи до́унт хэ́в э́ни.",
+      "speaker": "them"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "grocery-d1",
+      "title": "На кассе",
+      "roles": {
+        "me": "Покупатель",
+        "them": "Кассир"
+      },
+      "lines": [
+        {
+          "role": "them",
+          "en": "Hi! Do you need a bag?",
+          "ru": "Здравствуйте! Вам нужен пакет?",
+          "ipa": "/ˈhaɪ duː juː ˈniːd ə ˈbæɡ/",
+          "ruPron": "ха́й! ду ю ни́д э бэ́г?"
+        },
+        {
+          "role": "me",
+          "en": "Yes, one bag, please.",
+          "ru": "Да, один пакет, пожалуйста.",
+          "ipa": "/ˈjes ˈwʌn ˈbæɡ ˈpliːz/",
+          "ruPron": "е́с, уа́н бэ́г, пли́з."
+        },
+        {
+          "role": "them",
+          "en": "Your total is twenty-three forty.",
+          "ru": "С вас двадцать три сорок.",
+          "ipa": "/jər ˈtoʊtəl ɪz ˈtwenti ˈθriː ˈfɔːrti/",
+          "ruPron": "юр то́утл из туэ́нти сри́ фо́рти."
+        },
+        {
+          "role": "me",
+          "en": "Can I pay by card?",
+          "ru": "Можно оплатить картой?",
+          "ipa": "/kən aɪ ˈpeɪ baɪ ˈkɑːrd/",
+          "ruPron": "кэн ай пэ́й бай ка́рд?"
+        },
+        {
+          "role": "them",
+          "en": "Sure. Tap your card here.",
+          "ru": "Конечно. Приложите карту сюда.",
+          "ipa": "/ˈʃʊr ˈtæp jər ˈkɑːrd ˈhɪr/",
+          "ruPron": "шу́р. тэ́п юр ка́рд хи́р."
+        },
+        {
+          "role": "me",
+          "en": "OK.",
+          "ru": "Хорошо.",
+          "ipa": "/oʊˈkeɪ/",
+          "ruPron": "оукэ́й."
+        },
+        {
+          "role": "them",
+          "en": "Would you like the receipt?",
+          "ru": "Вам нужен чек?",
+          "ipa": "/wʊd juː ˈlaɪk ðə rɪˈsiːt/",
+          "ruPron": "вуд ю ла́йк зэ риси́т?"
+        },
+        {
+          "role": "me",
+          "en": "Yes, please. Thank you.",
+          "ru": "Да, пожалуйста. Спасибо.",
+          "ipa": "/ˈjes ˈpliːz ˈθæŋk juː/",
+          "ruPron": "е́с, пли́з. сэ́нк ю."
+        },
+        {
+          "role": "them",
+          "en": "Have a nice day!",
+          "ru": "Хорошего дня!",
+          "ipa": "/ˈhæv ə ˈnaɪs ˈdeɪ/",
+          "ruPron": "хэ́в э на́йс дэ́й!"
+        }
+      ]
+    },
+    {
+      "id": "grocery-d2",
+      "title": "Где найти?",
+      "roles": {
+        "me": "Покупатель",
+        "them": "Сотрудник магазина"
+      },
+      "lines": [
+        {
+          "role": "me",
+          "en": "Excuse me, where can I find rice?",
+          "ru": "Извините, где найти рис?",
+          "ipa": "/ɪkˈskjuːz ˈmiː ˈwer kən aɪ ˈfaɪnd ˈraɪs/",
+          "ruPron": "икскью́з ми́, уэ́р кэн ай фа́йнд ра́йс?"
+        },
+        {
+          "role": "them",
+          "en": "It's in aisle seven, next to the pasta.",
+          "ru": "В седьмом ряду, рядом с макаронами.",
+          "ipa": "/ɪts ɪn ˈaɪl ˈsevən ˈnekst tə ðə ˈpɑːstə/",
+          "ruPron": "итс ин а́йл сэ́вн, нэ́кст ту зэ па́стэ."
+        },
+        {
+          "role": "me",
+          "en": "Thank you. And do you have fresh fish?",
+          "ru": "Спасибо. А у вас есть свежая рыба?",
+          "ipa": "/ˈθæŋk juː ənd duː juː ˈhæv ˈfreʃ ˈfɪʃ/",
+          "ruPron": "сэ́нк ю. энд ду ю хэ́в фрэ́ш фи́ш?"
+        },
+        {
+          "role": "them",
+          "en": "Sorry, we don't have fresh fish. Only frozen.",
+          "ru": "Извините, свежей рыбы нет. Только замороженная.",
+          "ipa": "/ˈsɑːri wi ˈdoʊnt ˈhæv ˈfreʃ ˈfɪʃ ˈoʊnli ˈfroʊzən/",
+          "ruPron": "со́ри, уи до́унт хэ́в фрэ́ш фи́ш. о́унли фро́узн."
+        },
+        {
+          "role": "me",
+          "en": "OK. How much is the chicken per kilo?",
+          "ru": "Хорошо. Сколько стоит килограмм курицы?",
+          "ipa": "/oʊˈkeɪ ˈhaʊ ˈmʌtʃ ɪz ðə ˈtʃɪkən pər ˈkiːloʊ/",
+          "ruPron": "оукэ́й. ха́у ма́ч из зэ чи́кн пэр ки́лоу?"
+        },
+        {
+          "role": "them",
+          "en": "It's nine ninety a kilo.",
+          "ru": "Девять девяносто за килограмм.",
+          "ipa": "/ɪts ˈnaɪn ˈnaɪnti ə ˈkiːloʊ/",
+          "ruPron": "итс на́йн на́йнти э ки́лоу."
+        },
+        {
+          "role": "me",
+          "en": "Great, thanks!",
+          "ru": "Отлично, спасибо!",
+          "ipa": "/ˈɡreɪt ˈθæŋks/",
+          "ruPron": "грэ́йт, сэ́нкс!"
+        }
+      ]
+    }
+  ]
 }

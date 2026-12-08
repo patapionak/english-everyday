@@ -1,6 +1,750 @@
 {
   "id": "transport",
   "title": "Транспорт и дорога",
-  "items": [],
-  "dialogues": []
+  "intro": "Автобус, метро, такси, билеты. Как спросить дорогу и понять ответ.",
+  "items": [
+    {
+      "id": "transport-001",
+      "type": "word",
+      "level": "A1",
+      "group": "Транспорт",
+      "en": "bus",
+      "ru": "автобус",
+      "ipa": "/ˈbʌs/",
+      "ruPron": "ба́с"
+    },
+    {
+      "id": "transport-002",
+      "type": "word",
+      "level": "A1",
+      "group": "Транспорт",
+      "en": "bus stop",
+      "ru": "автобусная остановка",
+      "ipa": "/ˈbʌs stɑːp/",
+      "ruPron": "ба́с стоп"
+    },
+    {
+      "id": "transport-003",
+      "type": "word",
+      "level": "A1",
+      "group": "Транспорт",
+      "en": "metro",
+      "ru": "метро",
+      "ipa": "/ˈmetroʊ/",
+      "ruPron": "мэ́троу",
+      "alt": [
+        {
+          "en": "subway",
+          "tag": "амер."
+        },
+        {
+          "en": "underground",
+          "tag": "брит."
+        }
+      ]
+    },
+    {
+      "id": "transport-004",
+      "type": "word",
+      "level": "A1",
+      "group": "Транспорт",
+      "en": "train",
+      "ru": "поезд",
+      "ipa": "/ˈtreɪn/",
+      "ruPron": "трэ́йн"
+    },
+    {
+      "id": "transport-005",
+      "type": "word",
+      "level": "A1",
+      "group": "Транспорт",
+      "en": "station",
+      "ru": "станция, вокзал",
+      "ipa": "/ˈsteɪʃən/",
+      "ruPron": "стэ́йшн"
+    },
+    {
+      "id": "transport-006",
+      "type": "word",
+      "level": "A1",
+      "group": "Транспорт",
+      "en": "taxi",
+      "ru": "такси",
+      "ipa": "/ˈtæksi/",
+      "ruPron": "тэ́кси",
+      "alt": [
+        {
+          "en": "cab",
+          "tag": "амер."
+        }
+      ]
+    },
+    {
+      "id": "transport-007",
+      "type": "word",
+      "level": "A1",
+      "group": "Транспорт",
+      "en": "airport",
+      "ru": "аэропорт",
+      "ipa": "/ˈerpɔːrt/",
+      "ruPron": "э́рпорт"
+    },
+    {
+      "id": "transport-008",
+      "type": "word",
+      "level": "A1",
+      "group": "Транспорт",
+      "en": "platform",
+      "ru": "платформа",
+      "ipa": "/ˈplætfɔːrm/",
+      "ruPron": "плэ́тформ"
+    },
+    {
+      "id": "transport-009",
+      "type": "word",
+      "level": "A1",
+      "group": "Транспорт",
+      "en": "driver",
+      "ru": "водитель",
+      "ipa": "/ˈdraɪvər/",
+      "ruPron": "дра́йвэр"
+    },
+    {
+      "id": "transport-010",
+      "type": "word",
+      "level": "A1",
+      "group": "Билеты",
+      "en": "ticket",
+      "ru": "билет",
+      "ipa": "/ˈtɪkɪt/",
+      "ruPron": "ти́кит"
+    },
+    {
+      "id": "transport-011",
+      "type": "word",
+      "level": "A2",
+      "group": "Билеты",
+      "en": "one-way ticket",
+      "ru": "билет в одну сторону",
+      "ipa": "/ˈwʌn weɪ ˈtɪkɪt/",
+      "ruPron": "уа́н-уэй ти́кит",
+      "alt": [
+        {
+          "en": "single",
+          "tag": "брит."
+        }
+      ]
+    },
+    {
+      "id": "transport-012",
+      "type": "word",
+      "level": "A2",
+      "group": "Билеты",
+      "en": "return ticket",
+      "ru": "билет туда и обратно",
+      "ipa": "/rɪˈtɝːn ˈtɪkɪt/",
+      "ruPron": "ритёрн ти́кит",
+      "alt": [
+        {
+          "en": "round-trip ticket",
+          "tag": "амер."
+        }
+      ]
+    },
+    {
+      "id": "transport-013",
+      "type": "word",
+      "level": "A2",
+      "group": "Билеты",
+      "en": "timetable",
+      "ru": "расписание",
+      "ipa": "/ˈtaɪmteɪbəl/",
+      "ruPron": "та́ймтэйбл",
+      "alt": [
+        {
+          "en": "schedule",
+          "tag": "амер."
+        }
+      ]
+    },
+    {
+      "id": "transport-014",
+      "type": "word",
+      "level": "A1",
+      "group": "Дорога и направления",
+      "en": "map",
+      "ru": "карта",
+      "ipa": "/ˈmæp/",
+      "ruPron": "мэ́п"
+    },
+    {
+      "id": "transport-015",
+      "type": "word",
+      "level": "A1",
+      "group": "Дорога и направления",
+      "en": "street",
+      "ru": "улица",
+      "ipa": "/ˈstriːt/",
+      "ruPron": "стри́т"
+    },
+    {
+      "id": "transport-016",
+      "type": "word",
+      "level": "A1",
+      "group": "Дорога и направления",
+      "en": "corner",
+      "ru": "угол",
+      "ipa": "/ˈkɔːrnər/",
+      "ruPron": "ко́рнэр"
+    },
+    {
+      "id": "transport-017",
+      "type": "word",
+      "level": "A1",
+      "group": "Дорога и направления",
+      "en": "traffic lights",
+      "ru": "светофор",
+      "ipa": "/ˈtræfɪk laɪts/",
+      "ruPron": "трэ́фик лайтс"
+    },
+    {
+      "id": "transport-018",
+      "type": "word",
+      "level": "A1",
+      "group": "Дорога и направления",
+      "en": "left",
+      "ru": "налево, слева",
+      "ipa": "/ˈleft/",
+      "ruPron": "лэ́фт"
+    },
+    {
+      "id": "transport-019",
+      "type": "word",
+      "level": "A1",
+      "group": "Дорога и направления",
+      "en": "right",
+      "ru": "направо, справа",
+      "ipa": "/ˈraɪt/",
+      "ruPron": "ра́йт"
+    },
+    {
+      "id": "transport-020",
+      "type": "word",
+      "level": "A1",
+      "group": "Дорога и направления",
+      "en": "straight ahead",
+      "ru": "прямо",
+      "ipa": "/ˈstreɪt əˈhed/",
+      "ruPron": "стрэ́йт эхэ́д"
+    },
+    {
+      "id": "transport-021",
+      "type": "word",
+      "level": "A1",
+      "group": "Дорога и направления",
+      "en": "near",
+      "ru": "близко, рядом",
+      "ipa": "/ˈnɪr/",
+      "ruPron": "ни́р"
+    },
+    {
+      "id": "transport-022",
+      "type": "word",
+      "level": "A1",
+      "group": "Дорога и направления",
+      "en": "far",
+      "ru": "далеко",
+      "ipa": "/ˈfɑːr/",
+      "ruPron": "фа́р"
+    },
+    {
+      "id": "transport-023",
+      "type": "word",
+      "level": "A1",
+      "group": "Дорога и направления",
+      "en": "entrance",
+      "ru": "вход",
+      "ipa": "/ˈentrəns/",
+      "ruPron": "э́нтрэнс"
+    },
+    {
+      "id": "transport-024",
+      "type": "word",
+      "level": "A1",
+      "group": "Дорога и направления",
+      "en": "exit",
+      "ru": "выход",
+      "ipa": "/ˈeɡzɪt/",
+      "ruPron": "э́гзит"
+    },
+    {
+      "id": "transport-025",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "Where is the bus stop?",
+      "ru": "Где автобусная остановка?",
+      "ipa": "/ˈwer ɪz ðə ˈbʌs stɑːp/",
+      "ruPron": "уэ́р из зэ ба́с стоп?",
+      "speaker": "me"
+    },
+    {
+      "id": "transport-026",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "Where is the nearest metro station?",
+      "ru": "Где ближайшая станция метро?",
+      "ipa": "/ˈwer ɪz ðə ˈnɪrɪst ˈmetroʊ ˈsteɪʃən/",
+      "ruPron": "уэ́р из зэ ни́рист мэ́троу стэ́йшн?",
+      "speaker": "me"
+    },
+    {
+      "id": "transport-027",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "How do I get to the airport?",
+      "ru": "Как добраться до аэропорта?",
+      "ipa": "/ˈhaʊ də aɪ ˈɡet tə ði ˈerpɔːrt/",
+      "ruPron": "ха́у ду ай гэ́т ту зи э́рпорт?",
+      "speaker": "me"
+    },
+    {
+      "id": "transport-028",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "Does this bus go to the center?",
+      "ru": "Этот автобус идёт в центр?",
+      "ipa": "/dʌz ˈðɪs ˈbʌs ˈɡoʊ tə ðə ˈsentər/",
+      "ruPron": "даз зи́с ба́с го́у ту зэ сэ́нтэр?",
+      "speaker": "me",
+      "note": "Британское написание: centre."
+    },
+    {
+      "id": "transport-029",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "Where can I buy a ticket?",
+      "ru": "Где можно купить билет?",
+      "ipa": "/ˈwer kən aɪ ˈbaɪ ə ˈtɪkɪt/",
+      "ruPron": "уэ́р кэн ай ба́й э ти́кит?",
+      "speaker": "me"
+    },
+    {
+      "id": "transport-030",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "How much is a ticket?",
+      "ru": "Сколько стоит билет?",
+      "ipa": "/ˈhaʊ ˈmʌtʃ ɪz ə ˈtɪkɪt/",
+      "ruPron": "ха́у ма́ч из э ти́кит?",
+      "speaker": "me"
+    },
+    {
+      "id": "transport-031",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "One ticket to the airport, please.",
+      "ru": "Один билет до аэропорта, пожалуйста.",
+      "ipa": "/ˈwʌn ˈtɪkɪt tə ði ˈerpɔːrt ˈpliːz/",
+      "ruPron": "уа́н ти́кит ту зи э́рпорт, пли́з.",
+      "speaker": "me"
+    },
+    {
+      "id": "transport-032",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "Which platform?",
+      "ru": "Какая платформа?",
+      "ipa": "/ˈwɪtʃ ˈplætfɔːrm/",
+      "ruPron": "уи́ч плэ́тформ?",
+      "speaker": "me"
+    },
+    {
+      "id": "transport-033",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "Is it far?",
+      "ru": "Это далеко?",
+      "ipa": "/ɪz ɪt ˈfɑːr/",
+      "ruPron": "из ит фа́р?",
+      "speaker": "me"
+    },
+    {
+      "id": "transport-034",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "Can you show me on the map?",
+      "ru": "Можете показать на карте?",
+      "ipa": "/kən juː ˈʃoʊ miː ɑːn ðə ˈmæp/",
+      "ruPron": "кэн ю шо́у ми он зэ мэ́п?",
+      "speaker": "me"
+    },
+    {
+      "id": "transport-035",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Я спрашиваю",
+      "en": "Please tell me when to get off.",
+      "ru": "Скажите, пожалуйста, когда выходить.",
+      "ipa": "/ˈpliːz ˈtel miː ˈwen tə ɡet ˈɔːf/",
+      "ruPron": "пли́з тэ́л ми уэ́н ту гэт о́ф.",
+      "speaker": "me"
+    },
+    {
+      "id": "transport-036",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "I'm lost.",
+      "ru": "Я заблудился (заблудилась).",
+      "ipa": "/aɪm ˈlɔːst/",
+      "ruPron": "айм ло́ст.",
+      "speaker": "me"
+    },
+    {
+      "id": "transport-037",
+      "type": "phrase",
+      "level": "A1",
+      "group": "В такси",
+      "en": "To this address, please.",
+      "ru": "По этому адресу, пожалуйста.",
+      "ipa": "/tə ˈðɪs ˈædres ˈpliːz/",
+      "ruPron": "ту зи́с э́дрэс, пли́з.",
+      "speaker": "me"
+    },
+    {
+      "id": "transport-038",
+      "type": "phrase",
+      "level": "A1",
+      "group": "В такси",
+      "en": "Can you stop here, please?",
+      "ru": "Остановите здесь, пожалуйста.",
+      "ipa": "/kən juː ˈstɑːp ˈhɪr ˈpliːz/",
+      "ruPron": "кэн ю сто́п хи́р, пли́з?",
+      "speaker": "me"
+    },
+    {
+      "id": "transport-039",
+      "type": "phrase",
+      "level": "A1",
+      "group": "В такси",
+      "en": "How much will it be?",
+      "ru": "Сколько это будет стоить?",
+      "ipa": "/ˈhaʊ ˈmʌtʃ wɪl ɪt ˈbiː/",
+      "ruPron": "ха́у ма́ч уил ит би́?",
+      "speaker": "me"
+    },
+    {
+      "id": "transport-040",
+      "type": "phrase",
+      "level": "A1",
+      "group": "В такси",
+      "en": "Where to?",
+      "ru": "Куда едем?",
+      "ipa": "/ˈwer ˈtuː/",
+      "ruPron": "уэ́р ту́?",
+      "speaker": "them"
+    },
+    {
+      "id": "transport-041",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что мне ответят",
+      "en": "Go straight ahead.",
+      "ru": "Идите прямо.",
+      "ipa": "/ˈɡoʊ ˈstreɪt əˈhed/",
+      "ruPron": "го́у стрэ́йт эхэ́д.",
+      "speaker": "them"
+    },
+    {
+      "id": "transport-042",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что мне ответят",
+      "en": "Turn left at the corner.",
+      "ru": "На углу поверните налево.",
+      "ipa": "/ˈtɝːn ˈleft ət ðə ˈkɔːrnər/",
+      "ruPron": "тёрн лэ́фт эт зэ ко́рнэр.",
+      "speaker": "them"
+    },
+    {
+      "id": "transport-043",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что мне ответят",
+      "en": "Turn right at the traffic lights.",
+      "ru": "На светофоре поверните направо.",
+      "ipa": "/ˈtɝːn ˈraɪt ət ðə ˈtræfɪk laɪts/",
+      "ruPron": "тёрн ра́йт эт зэ трэ́фик лайтс.",
+      "speaker": "them"
+    },
+    {
+      "id": "transport-044",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что мне ответят",
+      "en": "It's on the left.",
+      "ru": "Это слева.",
+      "ipa": "/ɪts ɑːn ðə ˈleft/",
+      "ruPron": "итс он зэ лэ́фт.",
+      "speaker": "them"
+    },
+    {
+      "id": "transport-045",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что мне ответят",
+      "en": "It's about ten minutes on foot.",
+      "ru": "Это минут десять пешком.",
+      "ipa": "/ɪts əˈbaʊt ˈten ˈmɪnɪts ɑːn ˈfʊt/",
+      "ruPron": "итс эба́ут тэ́н ми́нитс он фу́т.",
+      "speaker": "them"
+    },
+    {
+      "id": "transport-046",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что мне ответят",
+      "en": "Take the number five bus.",
+      "ru": "Садитесь на автобус номер пять.",
+      "ipa": "/ˈteɪk ðə ˈnʌmbər ˈfaɪv ˈbʌs/",
+      "ruPron": "тэ́йк зэ на́мбэр фа́йв ба́с.",
+      "speaker": "them"
+    },
+    {
+      "id": "transport-047",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Что мне ответят",
+      "en": "Change at Central Station.",
+      "ru": "Сделайте пересадку на Центральной станции.",
+      "ipa": "/ˈtʃeɪndʒ ət ˈsentrəl ˈsteɪʃən/",
+      "ruPron": "че́йндж эт сэ́нтрэл стэ́йшн.",
+      "speaker": "them"
+    },
+    {
+      "id": "transport-048",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что мне ответят",
+      "en": "The next stop is Park Street.",
+      "ru": "Следующая остановка — Парк-стрит.",
+      "ipa": "/ðə ˈnekst ˈstɑːp ɪz ˈpɑːrk ˈstriːt/",
+      "ruPron": "зэ нэ́кст сто́п из па́рк стри́т.",
+      "speaker": "them"
+    },
+    {
+      "id": "transport-049",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Что мне ответят",
+      "en": "The train is delayed.",
+      "ru": "Поезд задерживается.",
+      "ipa": "/ðə ˈtreɪn ɪz dɪˈleɪd/",
+      "ruPron": "зэ трэ́йн из дилэ́йд.",
+      "speaker": "them"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "transport-d1",
+      "title": "Как пройти к вокзалу?",
+      "roles": {
+        "me": "Вы",
+        "them": "Прохожий"
+      },
+      "lines": [
+        {
+          "role": "me",
+          "en": "Excuse me, how do I get to the train station?",
+          "ru": "Извините, как пройти к вокзалу?",
+          "ipa": "/ɪkˈskjuːz ˈmiː ˈhaʊ də aɪ ˈɡet tə ðə ˈtreɪn ˈsteɪʃən/",
+          "ruPron": "икскью́з ми́, ха́у ду ай гэ́т ту зэ трэ́йн стэ́йшн?"
+        },
+        {
+          "role": "them",
+          "en": "Go straight ahead, then turn left at the traffic lights.",
+          "ru": "Идите прямо, потом на светофоре поверните налево.",
+          "ipa": "/ˈɡoʊ ˈstreɪt əˈhed ˈðen ˈtɝːn ˈleft ət ðə ˈtræfɪk laɪts/",
+          "ruPron": "го́у стрэ́йт эхэ́д, зэ́н тёрн лэ́фт эт зэ трэ́фик лайтс."
+        },
+        {
+          "role": "me",
+          "en": "Sorry, can you speak slower, please?",
+          "ru": "Извините, можно помедленнее?",
+          "ipa": "/ˈsɑːri kən juː ˈspiːk ˈsloʊər ˈpliːz/",
+          "ruPron": "со́ри, кэн ю спи́к сло́уэр, пли́з?"
+        },
+        {
+          "role": "them",
+          "en": "Sure. Straight ahead. Then left.",
+          "ru": "Конечно. Прямо. Потом налево.",
+          "ipa": "/ˈʃʊr ˈstreɪt əˈhed ˈðen ˈleft/",
+          "ruPron": "шу́р. стрэ́йт эхэ́д. зэ́н лэ́фт."
+        },
+        {
+          "role": "me",
+          "en": "Is it far?",
+          "ru": "Это далеко?",
+          "ipa": "/ɪz ɪt ˈfɑːr/",
+          "ruPron": "из ит фа́р?"
+        },
+        {
+          "role": "them",
+          "en": "No, about five minutes on foot.",
+          "ru": "Нет, минут пять пешком.",
+          "ipa": "/ˈnoʊ əˈbaʊt ˈfaɪv ˈmɪnɪts ɑːn ˈfʊt/",
+          "ruPron": "но́у, эба́ут фа́йв ми́нитс он фу́т."
+        },
+        {
+          "role": "me",
+          "en": "Thank you very much!",
+          "ru": "Большое спасибо!",
+          "ipa": "/ˈθæŋk juː ˈveri ˈmʌtʃ/",
+          "ruPron": "сэ́нк ю вэ́ри ма́ч!"
+        },
+        {
+          "role": "them",
+          "en": "You're welcome.",
+          "ru": "Не за что.",
+          "ipa": "/jʊr ˈwelkəm/",
+          "ruPron": "юр уэ́лкэм."
+        }
+      ]
+    },
+    {
+      "id": "transport-d2",
+      "title": "В автобусе",
+      "roles": {
+        "me": "Пассажир",
+        "them": "Водитель"
+      },
+      "lines": [
+        {
+          "role": "me",
+          "en": "Hi. Does this bus go to the airport?",
+          "ru": "Здравствуйте. Этот автобус идёт в аэропорт?",
+          "ipa": "/ˈhaɪ dʌz ˈðɪs ˈbʌs ˈɡoʊ tə ði ˈerpɔːrt/",
+          "ruPron": "ха́й. даз зи́с ба́с го́у ту зи э́рпорт?"
+        },
+        {
+          "role": "them",
+          "en": "No, you need the number twelve.",
+          "ru": "Нет, вам нужен двенадцатый.",
+          "ipa": "/ˈnoʊ juː ˈniːd ðə ˈnʌmbər ˈtwelv/",
+          "ruPron": "но́у, ю ни́д зэ на́мбэр туэ́лв."
+        },
+        {
+          "role": "me",
+          "en": "Where does it stop?",
+          "ru": "Где он останавливается?",
+          "ipa": "/ˈwer dəz ɪt ˈstɑːp/",
+          "ruPron": "уэ́р даз ит сто́п?"
+        },
+        {
+          "role": "them",
+          "en": "Across the street.",
+          "ru": "На другой стороне улицы.",
+          "ipa": "/əˈkrɔːs ðə ˈstriːt/",
+          "ruPron": "экро́с зэ стри́т."
+        },
+        {
+          "role": "me",
+          "en": "How much is a ticket?",
+          "ru": "Сколько стоит билет?",
+          "ipa": "/ˈhaʊ ˈmʌtʃ ɪz ə ˈtɪkɪt/",
+          "ruPron": "ха́у ма́ч из э ти́кит?"
+        },
+        {
+          "role": "them",
+          "en": "Three dollars. You can pay by card.",
+          "ru": "Три доллара. Можно оплатить картой.",
+          "ipa": "/ˈθriː ˈdɑːlərz juː kən ˈpeɪ baɪ ˈkɑːrd/",
+          "ruPron": "сри́ до́лэрз. ю кэн пэ́й бай ка́рд."
+        },
+        {
+          "role": "me",
+          "en": "Thanks a lot!",
+          "ru": "Большое спасибо!",
+          "ipa": "/ˈθæŋks ə ˈlɑːt/",
+          "ruPron": "сэ́нкс э ло́т!"
+        }
+      ]
+    },
+    {
+      "id": "transport-d3",
+      "title": "В такси",
+      "roles": {
+        "me": "Пассажир",
+        "them": "Таксист"
+      },
+      "lines": [
+        {
+          "role": "them",
+          "en": "Hi. Where to?",
+          "ru": "Здравствуйте. Куда едем?",
+          "ipa": "/ˈhaɪ ˈwer ˈtuː/",
+          "ruPron": "ха́й. уэ́р ту́?"
+        },
+        {
+          "role": "me",
+          "en": "To this address, please.",
+          "ru": "По этому адресу, пожалуйста.",
+          "ipa": "/tə ˈðɪs ˈædres ˈpliːz/",
+          "ruPron": "ту зи́с э́дрэс, пли́з."
+        },
+        {
+          "role": "them",
+          "en": "OK. It's about twenty minutes.",
+          "ru": "Хорошо. Ехать минут двадцать.",
+          "ipa": "/oʊˈkeɪ ɪts əˈbaʊt ˈtwenti ˈmɪnɪts/",
+          "ruPron": "оукэ́й. итс эба́ут туэ́нти ми́нитс."
+        },
+        {
+          "role": "me",
+          "en": "How much will it be?",
+          "ru": "Сколько это будет стоить?",
+          "ipa": "/ˈhaʊ ˈmʌtʃ wɪl ɪt ˈbiː/",
+          "ruPron": "ха́у ма́ч уил ит би́?"
+        },
+        {
+          "role": "them",
+          "en": "Around thirty euros.",
+          "ru": "Около тридцати евро.",
+          "ipa": "/əˈraʊnd ˈθɝːti ˈjʊroʊz/",
+          "ruPron": "эра́унд сёрти ю́роуз."
+        },
+        {
+          "role": "me",
+          "en": "OK. Can I pay by card?",
+          "ru": "Хорошо. Можно картой?",
+          "ipa": "/oʊˈkeɪ kən aɪ ˈpeɪ baɪ ˈkɑːrd/",
+          "ruPron": "оукэ́й. кэн ай пэ́й бай ка́рд?"
+        },
+        {
+          "role": "them",
+          "en": "Yes, of course.",
+          "ru": "Да, конечно.",
+          "ipa": "/ˈjes əv ˈkɔːrs/",
+          "ruPron": "е́с, эв ко́рс."
+        },
+        {
+          "role": "me",
+          "en": "Can you stop here, please?",
+          "ru": "Остановите здесь, пожалуйста.",
+          "ipa": "/kən juː ˈstɑːp ˈhɪr ˈpliːz/",
+          "ruPron": "кэн ю сто́п хи́р, пли́з?"
+        }
+      ]
+    }
+  ]
 }

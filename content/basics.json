@@ -1,6 +1,780 @@
 {
   "id": "basics",
   "title": "Базовые фразы и общение",
-  "items": [],
-  "dialogues": []
+  "intro": "Приветствие, вежливость, «я не понимаю», знакомство, числа, цены, время и дни недели.",
+  "items": [
+    {
+      "id": "basics-001",
+      "type": "word",
+      "level": "A1",
+      "group": "Приветствие и вежливость",
+      "en": "hello",
+      "ru": "привет, здравствуйте",
+      "ipa": "/həˈloʊ/",
+      "ruPron": "хэло́у"
+    },
+    {
+      "id": "basics-002",
+      "type": "word",
+      "level": "A1",
+      "group": "Приветствие и вежливость",
+      "en": "hi",
+      "ru": "привет",
+      "ipa": "/ˈhaɪ/",
+      "ruPron": "ха́й"
+    },
+    {
+      "id": "basics-003",
+      "type": "word",
+      "level": "A1",
+      "group": "Приветствие и вежливость",
+      "en": "bye",
+      "ru": "пока, до свидания",
+      "ipa": "/ˈbaɪ/",
+      "ruPron": "ба́й",
+      "alt": [
+        {
+          "en": "goodbye"
+        }
+      ]
+    },
+    {
+      "id": "basics-004",
+      "type": "word",
+      "level": "A1",
+      "group": "Приветствие и вежливость",
+      "en": "please",
+      "ru": "пожалуйста (в просьбе)",
+      "ipa": "/ˈpliːz/",
+      "ruPron": "пли́з"
+    },
+    {
+      "id": "basics-005",
+      "type": "word",
+      "level": "A1",
+      "group": "Приветствие и вежливость",
+      "en": "sorry",
+      "ru": "извините, простите",
+      "ipa": "/ˈsɑːri/",
+      "ruPron": "со́ри"
+    },
+    {
+      "id": "basics-006",
+      "type": "word",
+      "level": "A1",
+      "group": "Приветствие и вежливость",
+      "en": "yes",
+      "ru": "да",
+      "ipa": "/ˈjes/",
+      "ruPron": "е́с"
+    },
+    {
+      "id": "basics-007",
+      "type": "word",
+      "level": "A1",
+      "group": "Приветствие и вежливость",
+      "en": "no",
+      "ru": "нет",
+      "ipa": "/ˈnoʊ/",
+      "ruPron": "но́у"
+    },
+    {
+      "id": "basics-008",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Приветствие и вежливость",
+      "en": "Good morning.",
+      "ru": "Доброе утро.",
+      "ipa": "/ɡʊd ˈmɔːrnɪŋ/",
+      "ruPron": "гуд мо́рнинг.",
+      "speaker": "me"
+    },
+    {
+      "id": "basics-009",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Приветствие и вежливость",
+      "en": "How are you?",
+      "ru": "Как дела?",
+      "ipa": "/ˈhaʊ ɑːr ˈjuː/",
+      "ruPron": "ха́у ар ю́?",
+      "speaker": "me"
+    },
+    {
+      "id": "basics-010",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Приветствие и вежливость",
+      "en": "I'm fine, thank you.",
+      "ru": "Хорошо, спасибо.",
+      "ipa": "/aɪm ˈfaɪn ˈθæŋk juː/",
+      "ruPron": "айм фа́йн, сэ́нк ю.",
+      "speaker": "me"
+    },
+    {
+      "id": "basics-011",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Приветствие и вежливость",
+      "en": "Thank you.",
+      "ru": "Спасибо.",
+      "ipa": "/ˈθæŋk juː/",
+      "ruPron": "сэ́нк ю.",
+      "speaker": "me",
+      "alt": [
+        {
+          "en": "Thanks."
+        }
+      ]
+    },
+    {
+      "id": "basics-012",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Приветствие и вежливость",
+      "en": "Thank you very much.",
+      "ru": "Большое спасибо.",
+      "ipa": "/ˈθæŋk juː ˈveri ˈmʌtʃ/",
+      "ruPron": "сэ́нк ю вэ́ри ма́ч.",
+      "speaker": "me"
+    },
+    {
+      "id": "basics-013",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Приветствие и вежливость",
+      "en": "You're welcome.",
+      "ru": "Пожалуйста (в ответ на «спасибо»).",
+      "ipa": "/jʊr ˈwelkəm/",
+      "ruPron": "юр уэ́лкэм.",
+      "speaker": "them"
+    },
+    {
+      "id": "basics-014",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Приветствие и вежливость",
+      "en": "Excuse me.",
+      "ru": "Извините (чтобы обратиться или пройти).",
+      "ipa": "/ɪkˈskjuːz ˈmiː/",
+      "ruPron": "икскью́з ми́.",
+      "speaker": "me"
+    },
+    {
+      "id": "basics-015",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Приветствие и вежливость",
+      "en": "Have a nice day!",
+      "ru": "Хорошего дня!",
+      "ipa": "/ˈhæv ə ˈnaɪs ˈdeɪ/",
+      "ruPron": "хэ́в э на́йс дэ́й!",
+      "speaker": "them"
+    },
+    {
+      "id": "basics-016",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Если не понимаю",
+      "en": "I don't understand.",
+      "ru": "Я не понимаю.",
+      "ipa": "/aɪ ˈdoʊnt ʌndərˈstænd/",
+      "ruPron": "ай до́унт андэрстэ́нд.",
+      "speaker": "me"
+    },
+    {
+      "id": "basics-017",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Если не понимаю",
+      "en": "Can you speak slower, please?",
+      "ru": "Говорите медленнее, пожалуйста.",
+      "ipa": "/kən juː ˈspiːk ˈsloʊər ˈpliːz/",
+      "ruPron": "кэн ю спи́к сло́уэр, пли́з?",
+      "speaker": "me"
+    },
+    {
+      "id": "basics-018",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Если не понимаю",
+      "en": "Can you repeat that, please?",
+      "ru": "Повторите, пожалуйста.",
+      "ipa": "/kən juː rɪˈpiːt ˈðæt ˈpliːz/",
+      "ruPron": "кэн ю рипи́т зэ́т, пли́з?",
+      "speaker": "me"
+    },
+    {
+      "id": "basics-019",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Если не понимаю",
+      "en": "Can you write it down?",
+      "ru": "Можете написать?",
+      "ipa": "/kən juː ˈraɪt ɪt ˈdaʊn/",
+      "ruPron": "кэн ю ра́йт ит да́ун?",
+      "speaker": "me"
+    },
+    {
+      "id": "basics-020",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Если не понимаю",
+      "en": "I speak a little English.",
+      "ru": "Я немного говорю по-английски.",
+      "ipa": "/aɪ ˈspiːk ə ˈlɪtəl ˈɪŋɡlɪʃ/",
+      "ruPron": "ай спи́к э ли́тл и́нглиш.",
+      "speaker": "me"
+    },
+    {
+      "id": "basics-021",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Если не понимаю",
+      "en": "What does this mean?",
+      "ru": "Что это значит?",
+      "ipa": "/ˈwʌt dəz ˈðɪs ˈmiːn/",
+      "ruPron": "уа́т даз зи́с ми́н?",
+      "speaker": "me"
+    },
+    {
+      "id": "basics-022",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Если не понимаю",
+      "en": "How do you say this in English?",
+      "ru": "Как это сказать по-английски?",
+      "ipa": "/ˈhaʊ də juː ˈseɪ ˈðɪs ɪn ˈɪŋɡlɪʃ/",
+      "ruPron": "ха́у ду ю сэ́й зи́с ин и́нглиш?",
+      "speaker": "me"
+    },
+    {
+      "id": "basics-023",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Если не понимаю",
+      "en": "Do you speak Russian?",
+      "ru": "Вы говорите по-русски?",
+      "ipa": "/duː juː ˈspiːk ˈrʌʃən/",
+      "ruPron": "ду ю спи́к ра́шн?",
+      "speaker": "me"
+    },
+    {
+      "id": "basics-024",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Знакомство",
+      "en": "My name is Anna.",
+      "ru": "Меня зовут Анна.",
+      "ipa": "/maɪ ˈneɪm ɪz ˈænə/",
+      "ruPron": "май нэ́йм из э́нэ.",
+      "speaker": "me",
+      "note": "Подставьте своё имя."
+    },
+    {
+      "id": "basics-025",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Знакомство",
+      "en": "What's your name?",
+      "ru": "Как вас зовут?",
+      "ipa": "/ˈwʌts jər ˈneɪm/",
+      "ruPron": "уа́тс юр нэ́йм?",
+      "speaker": "them"
+    },
+    {
+      "id": "basics-026",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Знакомство",
+      "en": "Nice to meet you.",
+      "ru": "Приятно познакомиться.",
+      "ipa": "/ˈnaɪs tə ˈmiːt juː/",
+      "ruPron": "на́йс ту ми́т ю.",
+      "speaker": "me"
+    },
+    {
+      "id": "basics-027",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Знакомство",
+      "en": "I'm from Russia.",
+      "ru": "Я из России.",
+      "ipa": "/aɪm frəm ˈrʌʃə/",
+      "ruPron": "айм фрэм ра́шэ.",
+      "speaker": "me",
+      "note": "Подставьте свою страну."
+    },
+    {
+      "id": "basics-028",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Знакомство",
+      "en": "Where are you from?",
+      "ru": "Откуда вы?",
+      "ipa": "/ˈwer ɑːr juː ˈfrʌm/",
+      "ruPron": "уэ́р ар ю фра́м?",
+      "speaker": "them"
+    },
+    {
+      "id": "basics-029",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Знакомство",
+      "en": "I live here.",
+      "ru": "Я здесь живу.",
+      "ipa": "/aɪ ˈlɪv ˈhɪr/",
+      "ruPron": "ай ли́в хи́р.",
+      "speaker": "me"
+    },
+    {
+      "id": "basics-030",
+      "type": "word",
+      "level": "A1",
+      "group": "Числа",
+      "en": "one",
+      "ru": "один",
+      "ipa": "/ˈwʌn/",
+      "ruPron": "уа́н"
+    },
+    {
+      "id": "basics-031",
+      "type": "word",
+      "level": "A1",
+      "group": "Числа",
+      "en": "two",
+      "ru": "два",
+      "ipa": "/ˈtuː/",
+      "ruPron": "ту́"
+    },
+    {
+      "id": "basics-032",
+      "type": "word",
+      "level": "A1",
+      "group": "Числа",
+      "en": "three",
+      "ru": "три",
+      "ipa": "/ˈθriː/",
+      "ruPron": "сри́"
+    },
+    {
+      "id": "basics-033",
+      "type": "word",
+      "level": "A1",
+      "group": "Числа",
+      "en": "four",
+      "ru": "четыре",
+      "ipa": "/ˈfɔːr/",
+      "ruPron": "фо́р"
+    },
+    {
+      "id": "basics-034",
+      "type": "word",
+      "level": "A1",
+      "group": "Числа",
+      "en": "five",
+      "ru": "пять",
+      "ipa": "/ˈfaɪv/",
+      "ruPron": "фа́йв"
+    },
+    {
+      "id": "basics-035",
+      "type": "word",
+      "level": "A1",
+      "group": "Числа",
+      "en": "six",
+      "ru": "шесть",
+      "ipa": "/ˈsɪks/",
+      "ruPron": "си́кс"
+    },
+    {
+      "id": "basics-036",
+      "type": "word",
+      "level": "A1",
+      "group": "Числа",
+      "en": "seven",
+      "ru": "семь",
+      "ipa": "/ˈsevən/",
+      "ruPron": "сэ́вн"
+    },
+    {
+      "id": "basics-037",
+      "type": "word",
+      "level": "A1",
+      "group": "Числа",
+      "en": "eight",
+      "ru": "восемь",
+      "ipa": "/ˈeɪt/",
+      "ruPron": "э́йт"
+    },
+    {
+      "id": "basics-038",
+      "type": "word",
+      "level": "A1",
+      "group": "Числа",
+      "en": "nine",
+      "ru": "девять",
+      "ipa": "/ˈnaɪn/",
+      "ruPron": "на́йн"
+    },
+    {
+      "id": "basics-039",
+      "type": "word",
+      "level": "A1",
+      "group": "Числа",
+      "en": "ten",
+      "ru": "десять",
+      "ipa": "/ˈten/",
+      "ruPron": "тэ́н"
+    },
+    {
+      "id": "basics-040",
+      "type": "word",
+      "level": "A1",
+      "group": "Числа",
+      "en": "fifteen",
+      "ru": "пятнадцать",
+      "ipa": "/fɪfˈtiːn/",
+      "ruPron": "фифти́н",
+      "note": "Не путайте: fifteen (15) — ударение в конце, fifty (50) — в начале."
+    },
+    {
+      "id": "basics-041",
+      "type": "word",
+      "level": "A1",
+      "group": "Числа",
+      "en": "twenty",
+      "ru": "двадцать",
+      "ipa": "/ˈtwenti/",
+      "ruPron": "туэ́нти"
+    },
+    {
+      "id": "basics-042",
+      "type": "word",
+      "level": "A1",
+      "group": "Числа",
+      "en": "fifty",
+      "ru": "пятьдесят",
+      "ipa": "/ˈfɪfti/",
+      "ruPron": "фи́фти"
+    },
+    {
+      "id": "basics-043",
+      "type": "word",
+      "level": "A1",
+      "group": "Числа",
+      "en": "hundred",
+      "ru": "сто",
+      "ipa": "/ˈhʌndrəd/",
+      "ruPron": "ха́ндрэд"
+    },
+    {
+      "id": "basics-044",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Цены и время",
+      "en": "How much is this?",
+      "ru": "Сколько это стоит?",
+      "ipa": "/ˈhaʊ ˈmʌtʃ ɪz ˈðɪs/",
+      "ruPron": "ха́у ма́ч из зи́с?",
+      "speaker": "me"
+    },
+    {
+      "id": "basics-045",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Цены и время",
+      "en": "It's twenty euros.",
+      "ru": "Это стоит двадцать евро.",
+      "ipa": "/ɪts ˈtwenti ˈjʊroʊz/",
+      "ruPron": "итс туэ́нти ю́роуз.",
+      "speaker": "them",
+      "note": "dollars /ˈdɑːlərz/ — доллары, pounds /paʊndz/ — фунты."
+    },
+    {
+      "id": "basics-046",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Цены и время",
+      "en": "What time is it?",
+      "ru": "Который час?",
+      "ipa": "/ˈwʌt ˈtaɪm ɪz ɪt/",
+      "ruPron": "уа́т та́йм из ит?",
+      "speaker": "me"
+    },
+    {
+      "id": "basics-047",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Цены и время",
+      "en": "It's three o'clock.",
+      "ru": "Сейчас три часа.",
+      "ipa": "/ɪts ˈθriː əˈklɑːk/",
+      "ruPron": "итс сри́ экло́к.",
+      "speaker": "them"
+    },
+    {
+      "id": "basics-048",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Цены и время",
+      "en": "It's six thirty.",
+      "ru": "Сейчас шесть тридцать.",
+      "ipa": "/ɪts ˈsɪks ˈθɝːti/",
+      "ruPron": "итс си́кс сёрти.",
+      "speaker": "them",
+      "alt": [
+        {
+          "en": "half past six",
+          "tag": "брит."
+        }
+      ]
+    },
+    {
+      "id": "basics-049",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Цены и время",
+      "en": "What day is it today?",
+      "ru": "Какой сегодня день?",
+      "ipa": "/ˈwʌt ˈdeɪ ɪz ɪt təˈdeɪ/",
+      "ruPron": "уа́т дэ́й из ит тэдэ́й?",
+      "speaker": "me"
+    },
+    {
+      "id": "basics-050",
+      "type": "word",
+      "level": "A1",
+      "group": "Дни",
+      "en": "today",
+      "ru": "сегодня",
+      "ipa": "/təˈdeɪ/",
+      "ruPron": "тэдэ́й"
+    },
+    {
+      "id": "basics-051",
+      "type": "word",
+      "level": "A1",
+      "group": "Дни",
+      "en": "tomorrow",
+      "ru": "завтра",
+      "ipa": "/təˈmɑːroʊ/",
+      "ruPron": "тэмо́роу"
+    },
+    {
+      "id": "basics-052",
+      "type": "word",
+      "level": "A1",
+      "group": "Дни",
+      "en": "yesterday",
+      "ru": "вчера",
+      "ipa": "/ˈjestərdeɪ/",
+      "ruPron": "е́стэрдэй"
+    },
+    {
+      "id": "basics-053",
+      "type": "word",
+      "level": "A1",
+      "group": "Дни",
+      "en": "Monday",
+      "ru": "понедельник",
+      "ipa": "/ˈmʌndeɪ/",
+      "ruPron": "ма́ндэй"
+    },
+    {
+      "id": "basics-054",
+      "type": "word",
+      "level": "A1",
+      "group": "Дни",
+      "en": "Tuesday",
+      "ru": "вторник",
+      "ipa": "/ˈtuːzdeɪ/",
+      "ruPron": "ту́здэй"
+    },
+    {
+      "id": "basics-055",
+      "type": "word",
+      "level": "A1",
+      "group": "Дни",
+      "en": "Wednesday",
+      "ru": "среда",
+      "ipa": "/ˈwenzdeɪ/",
+      "ruPron": "уэ́нздэй",
+      "note": "Буква d не произносится."
+    },
+    {
+      "id": "basics-056",
+      "type": "word",
+      "level": "A1",
+      "group": "Дни",
+      "en": "Thursday",
+      "ru": "четверг",
+      "ipa": "/ˈθɝːzdeɪ/",
+      "ruPron": "сёрздэй"
+    },
+    {
+      "id": "basics-057",
+      "type": "word",
+      "level": "A1",
+      "group": "Дни",
+      "en": "Friday",
+      "ru": "пятница",
+      "ipa": "/ˈfraɪdeɪ/",
+      "ruPron": "фра́йдэй"
+    },
+    {
+      "id": "basics-058",
+      "type": "word",
+      "level": "A1",
+      "group": "Дни",
+      "en": "Saturday",
+      "ru": "суббота",
+      "ipa": "/ˈsætərdeɪ/",
+      "ruPron": "сэ́тэрдэй"
+    },
+    {
+      "id": "basics-059",
+      "type": "word",
+      "level": "A1",
+      "group": "Дни",
+      "en": "Sunday",
+      "ru": "воскресенье",
+      "ipa": "/ˈsʌndeɪ/",
+      "ruPron": "са́ндэй"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "basics-d1",
+      "title": "Знакомство с соседом",
+      "roles": {
+        "me": "Вы",
+        "them": "Сосед"
+      },
+      "lines": [
+        {
+          "role": "them",
+          "en": "Hi! I'm Tom. I live next door.",
+          "ru": "Привет! Я Том. Я живу по соседству.",
+          "ipa": "/ˈhaɪ aɪm ˈtɑːm aɪ ˈlɪv ˈnekst ˈdɔːr/",
+          "ruPron": "ха́й! айм то́м. ай ли́в нэ́кст до́р."
+        },
+        {
+          "role": "me",
+          "en": "Hi, Tom. Nice to meet you. My name is Anna.",
+          "ru": "Привет, Том. Приятно познакомиться. Меня зовут Анна.",
+          "ipa": "/ˈhaɪ ˈtɑːm ˈnaɪs tə ˈmiːt juː maɪ ˈneɪm ɪz ˈænə/",
+          "ruPron": "ха́й, то́м. на́йс ту ми́т ю. май нэ́йм из э́нэ."
+        },
+        {
+          "role": "them",
+          "en": "Nice to meet you too. Where are you from?",
+          "ru": "Мне тоже приятно. Откуда вы?",
+          "ipa": "/ˈnaɪs tə ˈmiːt juː ˈtuː ˈwer ɑːr juː ˈfrʌm/",
+          "ruPron": "на́йс ту ми́т ю ту́. уэ́р ар ю фра́м?"
+        },
+        {
+          "role": "me",
+          "en": "I'm from Russia.",
+          "ru": "Я из России.",
+          "ipa": "/aɪm frəm ˈrʌʃə/",
+          "ruPron": "айм фрэм ра́шэ."
+        },
+        {
+          "role": "them",
+          "en": "Welcome! Do you speak English?",
+          "ru": "Добро пожаловать! Вы говорите по-английски?",
+          "ipa": "/ˈwelkəm duː juː ˈspiːk ˈɪŋɡlɪʃ/",
+          "ruPron": "уэ́лкэм! ду ю спи́к и́нглиш?"
+        },
+        {
+          "role": "me",
+          "en": "A little. Can you speak slower, please?",
+          "ru": "Немного. Говорите медленнее, пожалуйста.",
+          "ipa": "/ə ˈlɪtəl kən juː ˈspiːk ˈsloʊər ˈpliːz/",
+          "ruPron": "э ли́тл. кэн ю спи́к сло́уэр, пли́з?"
+        },
+        {
+          "role": "them",
+          "en": "Sure. Do you like it here?",
+          "ru": "Конечно. Вам здесь нравится?",
+          "ipa": "/ˈʃʊr duː juː ˈlaɪk ɪt ˈhɪr/",
+          "ruPron": "шу́р. ду ю ла́йк ит хи́р?"
+        },
+        {
+          "role": "me",
+          "en": "Yes, very much.",
+          "ru": "Да, очень.",
+          "ipa": "/ˈjes ˈveri ˈmʌtʃ/",
+          "ruPron": "е́с, вэ́ри ма́ч."
+        }
+      ]
+    },
+    {
+      "id": "basics-d2",
+      "title": "Сколько стоит?",
+      "roles": {
+        "me": "Покупатель",
+        "them": "Продавец"
+      },
+      "lines": [
+        {
+          "role": "me",
+          "en": "Excuse me, how much is this?",
+          "ru": "Извините, сколько это стоит?",
+          "ipa": "/ɪkˈskjuːz ˈmiː ˈhaʊ ˈmʌtʃ ɪz ˈðɪs/",
+          "ruPron": "икскью́з ми́, ха́у ма́ч из зи́с?"
+        },
+        {
+          "role": "them",
+          "en": "It's fifteen.",
+          "ru": "Пятнадцать.",
+          "ipa": "/ɪts fɪfˈtiːn/",
+          "ruPron": "итс фифти́н."
+        },
+        {
+          "role": "me",
+          "en": "Sorry, I don't understand. Fifty?",
+          "ru": "Извините, не понимаю. Пятьдесят?",
+          "ipa": "/ˈsɑːri aɪ ˈdoʊnt ʌndərˈstænd ˈfɪfti/",
+          "ruPron": "со́ри, ай до́унт андэрстэ́нд. фи́фти?"
+        },
+        {
+          "role": "them",
+          "en": "No, fifteen. One, five.",
+          "ru": "Нет, пятнадцать. Один, пять.",
+          "ipa": "/ˈnoʊ fɪfˈtiːn ˈwʌn ˈfaɪv/",
+          "ruPron": "но́у, фифти́н. уа́н, фа́йв."
+        },
+        {
+          "role": "me",
+          "en": "Can you write it down, please?",
+          "ru": "Можете написать, пожалуйста?",
+          "ipa": "/kən juː ˈraɪt ɪt ˈdaʊn ˈpliːz/",
+          "ruPron": "кэн ю ра́йт ит да́ун, пли́з?"
+        },
+        {
+          "role": "them",
+          "en": "Sure. Here.",
+          "ru": "Конечно. Вот.",
+          "ipa": "/ˈʃʊr ˈhɪr/",
+          "ruPron": "шу́р. хи́р."
+        },
+        {
+          "role": "me",
+          "en": "Thank you. I'll take it.",
+          "ru": "Спасибо. Я возьму.",
+          "ipa": "/ˈθæŋk juː aɪl ˈteɪk ɪt/",
+          "ruPron": "сэ́нк ю. айл тэ́йк ит."
+        },
+        {
+          "role": "them",
+          "en": "Thank you. Have a nice day!",
+          "ru": "Спасибо. Хорошего дня!",
+          "ipa": "/ˈθæŋk juː ˈhæv ə ˈnaɪs ˈdeɪ/",
+          "ruPron": "сэ́нк ю. хэ́в э на́йс дэ́й!"
+        }
+      ]
+    }
+  ]
 }
