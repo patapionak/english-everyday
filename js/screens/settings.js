@@ -96,7 +96,15 @@ export default async function settingsScreen(el, _p, ctx) {
         ['light', 'Светлая'], ['dark', 'Тёмная']], s.theme, (v) => {
         setSetting('theme', v);
         applyTheme();
-      }), true)),
+      }), true),
+      row('Размер шрифта', segmented([['m', 'Обычный'],
+        ['l', 'Крупный'], ['xl', 'Очень крупный']],
+      s.fontSize, (v) => {
+        setSetting('fontSize', v);
+        applyTheme();
+      }), true),
+      h('div.setting', h('span.sample',
+        'Пример: ', h('b', 'pharmacy'), ' — аптека'))),
 
     h('h2', 'О приложении'),
     h('p.hint', `Версия ${APP_VERSION}. Приложение работает без ` +

@@ -153,4 +153,8 @@ export function applyTheme() {
   const root = document.documentElement;
   if (t === 'auto') root.removeAttribute('data-theme');
   else root.setAttribute('data-theme', t);
+  const scale = FONT_SCALE[settings().fontSize] || 1;
+  root.style.setProperty('--fs', String(scale));
 }
+
+export const FONT_SCALE = { m: 1, l: 1.15, xl: 1.3 };

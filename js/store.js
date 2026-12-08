@@ -8,6 +8,7 @@ const DEFAULT_SETTINGS = {
   showIpa: true,
   showRuPron: true,
   theme: 'auto',      // 'auto' | 'light' | 'dark'
+  fontSize: 'm',      // 'm' | 'l' | 'xl'
   listRu: true,       // topic list: show translation
   listPron: true,     // topic list: show transcription
   dlgRu: true,        // dialogues: show translation
