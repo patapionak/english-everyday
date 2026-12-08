@@ -493,7 +493,7 @@ h3 {
 
 .card-face .front { font-size: var(--learn-card); font-weight: 700; line-height: 1.3; }
 .card-face .answer { font-size: var(--learn-card); line-height: 1.3; }
-.card-face .pron { font-size: var(--learn-card); line-height: 1.3; }
+.card-face .card-rp { color: var(--text); }
 .card-face .hint { font-size: calc(19px * var(--fs)); }
 .card-face hr {
   width: 60%;

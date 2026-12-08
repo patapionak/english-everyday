@@ -7,7 +7,7 @@
 // background, so content edits reach users on the next launch
 // without changing VERSION.
 
-const VERSION = 3;
+const VERSION = 4;
 const CACHE = 'eel-v' + VERSION;
 
 const FILES = [

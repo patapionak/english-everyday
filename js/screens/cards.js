@@ -1,7 +1,7 @@
 // Карточки: spaced-repetition sessions.
 
 import {
-  h, add, segmented, pron, altText, cardsWord
+  h, add, segmented, altText, cardsWord
 } from '../ui.js';
 import { loadTopic, itemsById } from '../data.js';
 import { settings, setSetting, getCard, setCard } from '../store.js';
@@ -9,6 +9,11 @@ import {
   grade, cardKey, buildSession, dueEntries, isDue, SESSION_SIZE
 } from '../srs.js';
 import { speak, speakButton } from '../speech.js';
+
+// Russian-letter transcription only (no IPA on flashcards),
+// same size as the Russian translation.
+const ruPron = (item) =>
+  h('div.answer.card-rp', { text: '«' + item.ruPron + '»' });
 
 export default async function cards(el, [scope], ctx) {
   const isDueScope = scope === 'due';
@@ -106,13 +111,13 @@ export default async function cards(el, [scope], ctx) {
           if (item.alt && item.alt.length) {
             face.append(h('div.hint', { text: altText(item).slice(3) }));
           }
-          face.append(pron(item, 'all'));
+          face.append(ruPron(item));
         } else {
           add(face,
             h('div.front', { text: item.en }),
             item.alt && item.alt.length
               ? h('div.hint', { text: altText(item).slice(3) }) : null,
-            pron(item, 'all'),
+            ruPron(item),
             speakButton(item.en));
           speak(item.en);
         }
