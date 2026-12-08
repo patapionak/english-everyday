@@ -24,21 +24,34 @@ the parts that can be checked automatically (see the end).
 
 - Stress is marked with an **acute accent** (combining U+0301)
   on the stressed vowel: «фа́рмэси».
-- **One-syllable words get no mark**: «бил», «плиз».
 - **Every word of two or more syllables gets exactly one
   mark**: «до́ктэр», «прискри́пшн».
-- **ё is always stressed** and needs no extra accent. Write ё
-  only in a stressed syllable; unstressed, use э.
-- **Compounds and fixed two-word units** that are pronounced
-  like one word (bus stop, thank you, ice cream, credit card,
-  post office) get **one** mark, on the stressed part, even if
-  both parts are one syllable: «ба́с стоп», «сэ́нк ю»,
-  «а́йс крим». The IPA marks the same syllable.
-- IPA follows the same logic: `ˈ` before the stressed syllable
-  of every multi-syllable word and of compounds; no mark on
-  one-syllable words in a phrase.
+- **In phrases, every main (content) word is marked, even if
+  it has one syllable**: nouns, main verbs, adjectives,
+  adverbs, numbers, question words (where, how, what), «not»
+  and «no», and «please», «yes», «hi»:
+  «кэн ай хэ́в зэ би́л, пли́з?».
+- **Small (function) words stay unmarked** when they have one
+  syllable: a, an, the, I, you, he, it, we, they, my, your,
+  is, are, am, do, does, can, will, have (helper), to, for,
+  of, in, on, at, and, or, but, some, this, that.
+- A single word on its own (a vocabulary item) is always
+  marked, even if it has one syllable: «би́л», «ба́с».
+- **Compounds** said like one word (bus stop, ice cream,
+  credit card, post office) get **one** mark, on the stressed
+  part: «ба́с стоп», «а́йс крим».
+- **ё is always stressed** and counts as the mark; write no
+  extra accent on it. Write ё only in a stressed syllable;
+  unstressed, use э.
+- **IPA uses the same rule**: `ˈ` before the stressed syllable
+  of every marked word. So the number of `ˈ` in `ipa` equals
+  the number of stress marks in `ruPron`; the validation
+  script checks this.
 
 ## 3. Vowels (General American)
+
+In the tables of sections 3–5, stress marks on one-syllable
+examples are left out to keep them easy to scan.
 
 | Sound | IPA | Russian | Examples |
 |---|---|---|---|
@@ -140,20 +153,26 @@ Contractions are written as spoken: I'm «айм», don't
 |---|---|---|---|
 | Thank you | /ˈθæŋk juː/ | сэ́нк ю | Спасибо |
 | pharmacy | /ˈfɑːrməsi/ | фа́рмэси | аптека |
-| Where is the bus stop? | /wer ɪz ðə ˈbʌs stɑːp/ | уэр из зэ ба́с стоп? | Где автобусная остановка? |
-| Can I have the bill, please? | /kən aɪ hæv ðə bɪl pliːz/ | кэн ай хэв зэ бил, плиз? | Можно счёт, пожалуйста? |
-| Do I need a prescription? | /duː aɪ niːd ə prɪˈskrɪpʃən/ | ду ай нид э прискри́пшн? | Мне нужен рецепт? |
+| bill | /ˈbɪl/ | би́л | счёт |
+| Where is the bus stop? | /ˈwer ɪz ðə ˈbʌs stɑːp/ | уэ́р из зэ ба́с стоп? | Где автобусная остановка? |
+| Can I have the bill, please? | /kən aɪ ˈhæv ðə ˈbɪl ˈpliːz/ | кэн ай хэ́в зэ би́л, пли́з? | Можно счёт, пожалуйста? |
+| Do I need a prescription? | /duː aɪ ˈniːd ə prɪˈskrɪpʃən/ | ду ай ни́д э прискри́пшн? | Мне нужен рецепт? |
 | headache | /ˈhedeɪk/ | хэ́дэйк | головная боль |
 
 ## 7. What the validation script checks
 
-- `ruPron` contains only Cyrillic letters, spaces,
-  the combining acute, and `? ! , . -`.
+- `ruPron` contains only Cyrillic letters, spaces, the
+  combining acute, and `? ! , . -`.
+- `ipa` starts and ends with `/`.
 - Every word with **two or more vowel groups** (a run of
   vowel letters counts as one group, so «уэр», «ноу» are one)
   has exactly one acute accent or one ё.
 - No word has more than one stress mark.
-- An accent on a one-syllable word is allowed (compounds such
-  as «ба́с стоп»), but the script lists every such case as a
-  warning so it can be reviewed by eye.
-- `ipa` starts and ends with `/`.
+- A single-word item is marked.
+- The common function words above (зэ, э, ай, ю, из, кэн, ту
+  …) carry no mark.
+- The number of `ˈ` in `ipa` equals the number of stress marks
+  in `ruPron`.
+
+The script cannot tell a content word from a function word
+in general, so that part is also checked by eye in stage 5.

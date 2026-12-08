@@ -133,8 +133,8 @@ stays clean for audio, flashcards and quizzes.
   "lines": [
     { "role": "them", "en": "Hi, can I help you?",
       "ru": "Здравствуйте, чем могу помочь?",
-      "ipa": "/haɪ kən aɪ ˈhelp juː/",
-      "ruPron": "хай, кэн ай хэ́лп ю?" }
+      "ipa": "/ˈhaɪ kən aɪ ˈhelp juː/",
+      "ruPron": "ха́й, кэн ай хэ́лп ю?" }
   ]
 }
 ```
