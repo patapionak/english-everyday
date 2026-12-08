@@ -14,6 +14,12 @@
       "file": "grocery.json"
     },
     {
+      "id": "food",
+      "title": "Виды продуктов",
+      "icon": "🥦",
+      "file": "food.json"
+    },
+    {
       "id": "pharmacy",
       "title": "Аптека",
       "icon": "💊",
@@ -32,10 +38,22 @@
       "file": "transport.json"
     },
     {
+      "id": "travel",
+      "title": "Гостиница и путешествия",
+      "icon": "🧳",
+      "file": "travel.json"
+    },
+    {
       "id": "home-services",
       "title": "Жильё и услуги",
       "icon": "🏠",
       "file": "home-services.json"
+    },
+    {
+      "id": "children",
+      "title": "Дети: одежда, игрушки, гаджеты",
+      "icon": "🧸",
+      "file": "children.json"
     },
     {
       "id": "doctor",

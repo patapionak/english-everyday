@@ -1,0 +1,757 @@
+{
+  "id": "children",
+  "title": "Дети: одежда, игрушки, гаджеты",
+  "intro": "Детский сад и школа, вещи для малыша, детская одежда, игрушки и гаджеты.",
+  "items": [
+    {
+      "id": "children-001",
+      "type": "word",
+      "level": "A1",
+      "group": "Семья и дети",
+      "en": "baby",
+      "ru": "малыш, младенец",
+      "ipa": "/ˈbeɪbi/",
+      "ruPron": "бэ́йби"
+    },
+    {
+      "id": "children-002",
+      "type": "word",
+      "level": "A1",
+      "group": "Семья и дети",
+      "en": "child",
+      "ru": "ребёнок",
+      "ipa": "/ˈtʃaɪld/",
+      "ruPron": "ча́йлд",
+      "note": "Дети — children /ˈtʃɪldrən/."
+    },
+    {
+      "id": "children-003",
+      "type": "word",
+      "level": "A1",
+      "group": "Семья и дети",
+      "en": "son",
+      "ru": "сын",
+      "ipa": "/ˈsʌn/",
+      "ruPron": "са́н"
+    },
+    {
+      "id": "children-004",
+      "type": "word",
+      "level": "A1",
+      "group": "Семья и дети",
+      "en": "daughter",
+      "ru": "дочь",
+      "ipa": "/ˈdɔːtər/",
+      "ruPron": "до́тэр"
+    },
+    {
+      "id": "children-005",
+      "type": "word",
+      "level": "A1",
+      "group": "Семья и дети",
+      "en": "school",
+      "ru": "школа",
+      "ipa": "/ˈskuːl/",
+      "ruPron": "ску́л"
+    },
+    {
+      "id": "children-006",
+      "type": "word",
+      "level": "A1",
+      "group": "Семья и дети",
+      "en": "kindergarten",
+      "ru": "детский сад",
+      "ipa": "/ˈkɪndərɡɑːrtən/",
+      "ruPron": "ки́ндэргартн",
+      "note": "Для малышей: daycare (амер.), nursery (брит.)."
+    },
+    {
+      "id": "children-007",
+      "type": "word",
+      "level": "A1",
+      "group": "Семья и дети",
+      "en": "teacher",
+      "ru": "учитель, воспитатель",
+      "ipa": "/ˈtiːtʃər/",
+      "ruPron": "ти́чэр"
+    },
+    {
+      "id": "children-008",
+      "type": "word",
+      "level": "A1",
+      "group": "Семья и дети",
+      "en": "playground",
+      "ru": "детская площадка",
+      "ipa": "/ˈpleɪɡraʊnd/",
+      "ruPron": "плэ́йграунд"
+    },
+    {
+      "id": "children-009",
+      "type": "word",
+      "level": "A1",
+      "group": "Для малыша",
+      "en": "diaper",
+      "ru": "подгузник",
+      "ipa": "/ˈdaɪpər/",
+      "ruPron": "да́йпэр",
+      "alt": [
+        {
+          "en": "nappy",
+          "tag": "брит."
+        }
+      ]
+    },
+    {
+      "id": "children-010",
+      "type": "word",
+      "level": "A1",
+      "group": "Для малыша",
+      "en": "stroller",
+      "ru": "коляска",
+      "ipa": "/ˈstroʊlər/",
+      "ruPron": "стро́улэр",
+      "alt": [
+        {
+          "en": "pushchair",
+          "tag": "брит."
+        }
+      ]
+    },
+    {
+      "id": "children-011",
+      "type": "word",
+      "level": "A1",
+      "group": "Для малыша",
+      "en": "car seat",
+      "ru": "автокресло",
+      "ipa": "/ˈkɑːr siːt/",
+      "ruPron": "ка́р сит"
+    },
+    {
+      "id": "children-012",
+      "type": "word",
+      "level": "A1",
+      "group": "Для малыша",
+      "en": "baby bottle",
+      "ru": "детская бутылочка",
+      "ipa": "/ˈbeɪbi ˌbɑːtəl/",
+      "ruPron": "бэ́йби бо́тл"
+    },
+    {
+      "id": "children-013",
+      "type": "word",
+      "level": "A2",
+      "group": "Для малыша",
+      "en": "pacifier",
+      "ru": "соска-пустышка",
+      "ipa": "/ˈpæsɪfaɪər/",
+      "ruPron": "пэ́сифайэр",
+      "alt": [
+        {
+          "en": "dummy",
+          "tag": "брит."
+        }
+      ]
+    },
+    {
+      "id": "children-014",
+      "type": "word",
+      "level": "A1",
+      "group": "Для малыша",
+      "en": "wipes",
+      "ru": "влажные салфетки",
+      "ipa": "/ˈwaɪps/",
+      "ruPron": "уа́йпс"
+    },
+    {
+      "id": "children-015",
+      "type": "word",
+      "level": "A2",
+      "group": "Для малыша",
+      "en": "formula",
+      "ru": "детская смесь",
+      "ipa": "/ˈfɔːrmjələ/",
+      "ruPron": "фо́рмьюлэ"
+    },
+    {
+      "id": "children-016",
+      "type": "word",
+      "level": "A1",
+      "group": "Одежда",
+      "en": "clothes",
+      "ru": "одежда",
+      "ipa": "/ˈkloʊz/",
+      "ruPron": "кло́уз"
+    },
+    {
+      "id": "children-017",
+      "type": "word",
+      "level": "A1",
+      "group": "Одежда",
+      "en": "jacket",
+      "ru": "куртка",
+      "ipa": "/ˈdʒækɪt/",
+      "ruPron": "джэ́кит"
+    },
+    {
+      "id": "children-018",
+      "type": "word",
+      "level": "A1",
+      "group": "Одежда",
+      "en": "T-shirt",
+      "ru": "футболка",
+      "ipa": "/ˈtiː ʃɝːt/",
+      "ruPron": "ти́-шэрт"
+    },
+    {
+      "id": "children-019",
+      "type": "word",
+      "level": "A1",
+      "group": "Одежда",
+      "en": "pants",
+      "ru": "брюки, штаны",
+      "ipa": "/ˈpænts/",
+      "ruPron": "пэ́нтс",
+      "alt": [
+        {
+          "en": "trousers",
+          "tag": "брит."
+        }
+      ],
+      "note": "В Великобритании pants — это трусы."
+    },
+    {
+      "id": "children-020",
+      "type": "word",
+      "level": "A1",
+      "group": "Одежда",
+      "en": "dress",
+      "ru": "платье",
+      "ipa": "/ˈdres/",
+      "ruPron": "дрэ́с"
+    },
+    {
+      "id": "children-021",
+      "type": "word",
+      "level": "A1",
+      "group": "Одежда",
+      "en": "shoes",
+      "ru": "обувь, туфли",
+      "ipa": "/ˈʃuːz/",
+      "ruPron": "шу́з"
+    },
+    {
+      "id": "children-022",
+      "type": "word",
+      "level": "A1",
+      "group": "Одежда",
+      "en": "boots",
+      "ru": "ботинки, сапоги",
+      "ipa": "/ˈbuːts/",
+      "ruPron": "бу́тс"
+    },
+    {
+      "id": "children-023",
+      "type": "word",
+      "level": "A1",
+      "group": "Одежда",
+      "en": "hat",
+      "ru": "шапка, шляпа",
+      "ipa": "/ˈhæt/",
+      "ruPron": "хэ́т"
+    },
+    {
+      "id": "children-024",
+      "type": "word",
+      "level": "A1",
+      "group": "Одежда",
+      "en": "socks",
+      "ru": "носки",
+      "ipa": "/ˈsɑːks/",
+      "ruPron": "со́кс"
+    },
+    {
+      "id": "children-025",
+      "type": "word",
+      "level": "A1",
+      "group": "Одежда",
+      "en": "pajamas",
+      "ru": "пижама",
+      "ipa": "/pəˈdʒɑːməz/",
+      "ruPron": "пэджа́мэз",
+      "alt": [
+        {
+          "en": "pyjamas",
+          "tag": "брит. написание"
+        }
+      ]
+    },
+    {
+      "id": "children-026",
+      "type": "word",
+      "level": "A1",
+      "group": "Одежда",
+      "en": "size",
+      "ru": "размер",
+      "ipa": "/ˈsaɪz/",
+      "ruPron": "са́йз"
+    },
+    {
+      "id": "children-027",
+      "type": "word",
+      "level": "A1",
+      "group": "Игрушки и игры",
+      "en": "toy",
+      "ru": "игрушка",
+      "ipa": "/ˈtɔɪ/",
+      "ruPron": "то́й"
+    },
+    {
+      "id": "children-028",
+      "type": "word",
+      "level": "A1",
+      "group": "Игрушки и игры",
+      "en": "doll",
+      "ru": "кукла",
+      "ipa": "/ˈdɑːl/",
+      "ruPron": "до́л"
+    },
+    {
+      "id": "children-029",
+      "type": "word",
+      "level": "A1",
+      "group": "Игрушки и игры",
+      "en": "ball",
+      "ru": "мяч",
+      "ipa": "/ˈbɔːl/",
+      "ruPron": "бо́л"
+    },
+    {
+      "id": "children-030",
+      "type": "word",
+      "level": "A1",
+      "group": "Игрушки и игры",
+      "en": "teddy bear",
+      "ru": "плюшевый мишка",
+      "ipa": "/ˈtedi ber/",
+      "ruPron": "тэ́ди бэр"
+    },
+    {
+      "id": "children-031",
+      "type": "word",
+      "level": "A1",
+      "group": "Игрушки и игры",
+      "en": "blocks",
+      "ru": "кубики",
+      "ipa": "/ˈblɑːks/",
+      "ruPron": "бло́кс"
+    },
+    {
+      "id": "children-032",
+      "type": "word",
+      "level": "A1",
+      "group": "Игрушки и игры",
+      "en": "puzzle",
+      "ru": "пазл, головоломка",
+      "ipa": "/ˈpʌzəl/",
+      "ruPron": "па́зл"
+    },
+    {
+      "id": "children-033",
+      "type": "word",
+      "level": "A2",
+      "group": "Игрушки и игры",
+      "en": "board game",
+      "ru": "настольная игра",
+      "ipa": "/ˈbɔːrd ɡeɪm/",
+      "ruPron": "бо́рд гэйм"
+    },
+    {
+      "id": "children-034",
+      "type": "word",
+      "level": "A1",
+      "group": "Игрушки и игры",
+      "en": "bike",
+      "ru": "велосипед",
+      "ipa": "/ˈbaɪk/",
+      "ruPron": "ба́йк"
+    },
+    {
+      "id": "children-035",
+      "type": "word",
+      "level": "A1",
+      "group": "Гаджеты",
+      "en": "tablet",
+      "ru": "планшет",
+      "ipa": "/ˈtæblət/",
+      "ruPron": "тэ́блэт",
+      "note": "Также значит «таблетка»."
+    },
+    {
+      "id": "children-036",
+      "type": "word",
+      "level": "A1",
+      "group": "Гаджеты",
+      "en": "phone",
+      "ru": "телефон",
+      "ipa": "/ˈfoʊn/",
+      "ruPron": "фо́ун"
+    },
+    {
+      "id": "children-037",
+      "type": "word",
+      "level": "A1",
+      "group": "Гаджеты",
+      "en": "headphones",
+      "ru": "наушники",
+      "ipa": "/ˈhedfoʊnz/",
+      "ruPron": "хэ́дфоунз"
+    },
+    {
+      "id": "children-038",
+      "type": "word",
+      "level": "A1",
+      "group": "Гаджеты",
+      "en": "charger",
+      "ru": "зарядное устройство",
+      "ipa": "/ˈtʃɑːrdʒər/",
+      "ruPron": "ча́рджэр"
+    },
+    {
+      "id": "children-039",
+      "type": "word",
+      "level": "A2",
+      "group": "Гаджеты",
+      "en": "screen time",
+      "ru": "время у экрана",
+      "ipa": "/ˈskriːn taɪm/",
+      "ruPron": "скри́н тайм"
+    },
+    {
+      "id": "children-040",
+      "type": "phrase",
+      "level": "A1",
+      "group": "В магазине",
+      "en": "I'm looking for a jacket for my son.",
+      "ru": "Я ищу куртку для сына.",
+      "ipa": "/aɪm ˈlʊkɪŋ fər ə ˈdʒækɪt fər maɪ ˈsʌn/",
+      "ruPron": "айм лу́кинг фор э джэ́кит фор май са́н.",
+      "speaker": "me"
+    },
+    {
+      "id": "children-041",
+      "type": "phrase",
+      "level": "A1",
+      "group": "В магазине",
+      "en": "He is five years old.",
+      "ru": "Ему пять лет.",
+      "ipa": "/hi ɪz ˈfaɪv ˈjɪrz ˈoʊld/",
+      "ruPron": "хи из фа́йв йи́рз о́улд.",
+      "speaker": "me"
+    },
+    {
+      "id": "children-042",
+      "type": "phrase",
+      "level": "A1",
+      "group": "В магазине",
+      "en": "Do you have it in a bigger size?",
+      "ru": "Есть размер побольше?",
+      "ipa": "/duː juː ˈhæv ɪt ɪn ə ˈbɪɡər ˈsaɪz/",
+      "ruPron": "ду ю хэ́в ит ин э би́гэр са́йз?",
+      "speaker": "me"
+    },
+    {
+      "id": "children-043",
+      "type": "phrase",
+      "level": "A1",
+      "group": "В магазине",
+      "en": "Can he try it on?",
+      "ru": "Можно ему примерить?",
+      "ipa": "/kən hi ˈtraɪ ɪt ˈɑːn/",
+      "ruPron": "кэн хи тра́й ит о́н?",
+      "speaker": "me"
+    },
+    {
+      "id": "children-044",
+      "type": "phrase",
+      "level": "A1",
+      "group": "В магазине",
+      "en": "What age is this toy for?",
+      "ru": "Для какого возраста эта игрушка?",
+      "ipa": "/ˈwʌt ˈeɪdʒ ɪz ˈðɪs ˈtɔɪ fɔːr/",
+      "ruPron": "уа́т э́йдж из зи́с то́й фор?",
+      "speaker": "me"
+    },
+    {
+      "id": "children-045",
+      "type": "phrase",
+      "level": "A1",
+      "group": "В магазине",
+      "en": "Is it safe for a baby?",
+      "ru": "Это безопасно для малыша?",
+      "ipa": "/ɪz ɪt ˈseɪf fər ə ˈbeɪbi/",
+      "ruPron": "из ит сэ́йф фор э бэ́йби?",
+      "speaker": "me"
+    },
+    {
+      "id": "children-046",
+      "type": "phrase",
+      "level": "A2",
+      "group": "В магазине",
+      "en": "Where can I change the baby?",
+      "ru": "Где можно переодеть малыша?",
+      "ipa": "/ˈwer kən aɪ ˈtʃeɪndʒ ðə ˈbeɪbi/",
+      "ruPron": "уэ́р кэн ай че́йндж зэ бэ́йби?",
+      "speaker": "me",
+      "note": "Ищите табличку baby changing room."
+    },
+    {
+      "id": "children-047",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Детский сад и школа",
+      "en": "I'd like to register my daughter for school.",
+      "ru": "Я хочу записать дочь в школу.",
+      "ipa": "/aɪd ˈlaɪk tə ˈredʒɪstər maɪ ˈdɔːtər fər ˈskuːl/",
+      "ruPron": "айд ла́йк ту рэ́джистэр май до́тэр фор ску́л.",
+      "speaker": "me"
+    },
+    {
+      "id": "children-048",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Детский сад и школа",
+      "en": "What time does school start?",
+      "ru": "Во сколько начинаются уроки?",
+      "ipa": "/ˈwʌt ˈtaɪm dəz ˈskuːl ˈstɑːrt/",
+      "ruPron": "уа́т та́йм даз ску́л ста́рт?",
+      "speaker": "me"
+    },
+    {
+      "id": "children-049",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Детский сад и школа",
+      "en": "I'll pick him up at four.",
+      "ru": "Я заберу его в четыре.",
+      "ipa": "/aɪl ˈpɪk ɪm ˈʌp ət ˈfɔːr/",
+      "ruPron": "айл пи́к им а́п эт фо́р.",
+      "speaker": "me"
+    },
+    {
+      "id": "children-050",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Детский сад и школа",
+      "en": "My child is sick today.",
+      "ru": "Мой ребёнок сегодня болеет.",
+      "ipa": "/maɪ ˈtʃaɪld ɪz ˈsɪk təˈdeɪ/",
+      "ruPron": "май ча́йлд из си́к тэдэ́й.",
+      "speaker": "me"
+    },
+    {
+      "id": "children-051",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Говорю ребёнку",
+      "en": "Time for bed!",
+      "ru": "Пора спать!",
+      "ipa": "/ˈtaɪm fər ˈbed/",
+      "ruPron": "та́йм фор бэ́д!",
+      "speaker": "me"
+    },
+    {
+      "id": "children-052",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Говорю ребёнку",
+      "en": "Put your shoes on.",
+      "ru": "Надень обувь.",
+      "ipa": "/ˈpʊt jər ˈʃuːz ˈɑːn/",
+      "ruPron": "пу́т юр шу́з о́н.",
+      "speaker": "me"
+    },
+    {
+      "id": "children-053",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Говорю ребёнку",
+      "en": "That's enough screen time.",
+      "ru": "Хватит сидеть в телефоне.",
+      "ipa": "/ðæts ɪˈnʌf ˈskriːn taɪm/",
+      "ruPron": "зэтс ина́ф скри́н тайм.",
+      "speaker": "me"
+    },
+    {
+      "id": "children-054",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что мне скажут",
+      "en": "How old is he?",
+      "ru": "Сколько ему лет?",
+      "ipa": "/ˈhaʊ ˈoʊld ɪz hi/",
+      "ruPron": "ха́у о́улд из хи?",
+      "speaker": "them"
+    },
+    {
+      "id": "children-055",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что мне скажут",
+      "en": "What size does she wear?",
+      "ru": "Какой размер она носит?",
+      "ipa": "/ˈwʌt ˈsaɪz dəz ʃi ˈwer/",
+      "ruPron": "уа́т са́йз даз ши уэ́р?",
+      "speaker": "them"
+    },
+    {
+      "id": "children-056",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что мне скажут",
+      "en": "The fitting room is over there.",
+      "ru": "Примерочная вон там.",
+      "ipa": "/ðə ˈfɪtɪŋ ruːm ɪz ˈoʊvər ˈðer/",
+      "ruPron": "зэ фи́тинг рум из о́увэр зэ́р.",
+      "speaker": "them"
+    },
+    {
+      "id": "children-057",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Что мне скажут",
+      "en": "Pick-up time is at three thirty.",
+      "ru": "Забирать детей нужно в три тридцать.",
+      "ipa": "/ˈpɪk ʌp ˈtaɪm ɪz ət ˈθriː ˈθɝːti/",
+      "ruPron": "пи́к-ап та́йм из эт сри́ сёрти.",
+      "speaker": "them"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "children-d1",
+      "title": "Покупаем куртку",
+      "roles": {
+        "me": "Родитель",
+        "them": "Продавец"
+      },
+      "lines": [
+        {
+          "role": "them",
+          "en": "Hi! Can I help you?",
+          "ru": "Здравствуйте! Чем могу помочь?",
+          "ipa": "/ˈhaɪ kən aɪ ˈhelp juː/",
+          "ruPron": "ха́й! кэн ай хэ́лп ю?"
+        },
+        {
+          "role": "me",
+          "en": "Yes, I'm looking for a winter jacket for my son.",
+          "ru": "Да, я ищу зимнюю куртку для сына.",
+          "ipa": "/ˈjes aɪm ˈlʊkɪŋ fər ə ˈwɪntər ˈdʒækɪt fər maɪ ˈsʌn/",
+          "ruPron": "е́с, айм лу́кинг фор э уи́нтэр джэ́кит фор май са́н."
+        },
+        {
+          "role": "them",
+          "en": "How old is he?",
+          "ru": "Сколько ему лет?",
+          "ipa": "/ˈhaʊ ˈoʊld ɪz hi/",
+          "ruPron": "ха́у о́улд из хи?"
+        },
+        {
+          "role": "me",
+          "en": "He's six.",
+          "ru": "Шесть.",
+          "ipa": "/hiz ˈsɪks/",
+          "ruPron": "хиз си́кс."
+        },
+        {
+          "role": "them",
+          "en": "This one is for six to seven years.",
+          "ru": "Эта на шесть-семь лет.",
+          "ipa": "/ˈðɪs ˈwʌn ɪz fər ˈsɪks tə ˈsevən ˈjɪrz/",
+          "ruPron": "зи́с уа́н из фор си́кс ту сэ́вн йи́рз."
+        },
+        {
+          "role": "me",
+          "en": "Can he try it on?",
+          "ru": "Можно ему примерить?",
+          "ipa": "/kən hi ˈtraɪ ɪt ˈɑːn/",
+          "ruPron": "кэн хи тра́й ит о́н?"
+        },
+        {
+          "role": "them",
+          "en": "Of course. The fitting room is over there.",
+          "ru": "Конечно. Примерочная вон там.",
+          "ipa": "/əv ˈkɔːrs ðə ˈfɪtɪŋ ruːm ɪz ˈoʊvər ˈðer/",
+          "ruPron": "эв ко́рс. зэ фи́тинг рум из о́увэр зэ́р."
+        },
+        {
+          "role": "me",
+          "en": "It's a bit small. Do you have a bigger size?",
+          "ru": "Маловата. Есть размер побольше?",
+          "ipa": "/ɪts ə ˈbɪt ˈsmɔːl duː juː ˈhæv ə ˈbɪɡər ˈsaɪz/",
+          "ruPron": "итс э би́т смо́л. ду ю хэ́в э би́гэр са́йз?"
+        }
+      ]
+    },
+    {
+      "id": "children-d2",
+      "title": "Первый день в детском саду",
+      "roles": {
+        "me": "Родитель",
+        "them": "Воспитатель"
+      },
+      "lines": [
+        {
+          "role": "me",
+          "en": "Good morning! This is Misha. It's his first day.",
+          "ru": "Доброе утро! Это Миша. Сегодня его первый день.",
+          "ipa": "/ɡʊd ˈmɔːrnɪŋ ˈðɪs ɪz ˈmiːʃə ɪts hɪz ˈfɝːst ˈdeɪ/",
+          "ruPron": "гуд мо́рнинг! зи́с из ми́шэ. итс хиз фёрст дэ́й."
+        },
+        {
+          "role": "them",
+          "en": "Welcome, Misha! Does he have any allergies?",
+          "ru": "Добро пожаловать, Миша! У него есть аллергия?",
+          "ipa": "/ˈwelkəm ˈmiːʃə dʌz hi ˈhæv ˈeni ˈælərdʒiz/",
+          "ruPron": "уэ́лкэм, ми́шэ! даз хи хэ́в э́ни э́лэрджиз?"
+        },
+        {
+          "role": "me",
+          "en": "No, but he doesn't eat pork.",
+          "ru": "Нет, но он не ест свинину.",
+          "ipa": "/ˈnoʊ bət hi ˈdʌzənt ˈiːt ˈpɔːrk/",
+          "ruPron": "но́у, бат хи да́зэнт и́т по́рк."
+        },
+        {
+          "role": "them",
+          "en": "OK, no problem. Pick-up time is at four.",
+          "ru": "Хорошо, без проблем. Забирать в четыре.",
+          "ipa": "/oʊˈkeɪ ˈnoʊ ˈprɑːbləm ˈpɪk ʌp ˈtaɪm ɪz ət ˈfɔːr/",
+          "ruPron": "оукэ́й, но́у про́блэм. пи́к-ап та́йм из эт фо́р."
+        },
+        {
+          "role": "me",
+          "en": "Can I call during the day?",
+          "ru": "Можно позвонить днём?",
+          "ipa": "/kən aɪ ˈkɔːl ˈdʊrɪŋ ðə ˈdeɪ/",
+          "ruPron": "кэн ай ко́л ду́ринг зэ дэ́й?"
+        },
+        {
+          "role": "them",
+          "en": "Yes, of course. Here's our number.",
+          "ru": "Да, конечно. Вот наш номер.",
+          "ipa": "/ˈjes əv ˈkɔːrs ˈhɪrz ˈaʊər ˈnʌmbər/",
+          "ruPron": "е́с, эв ко́рс. хи́рз а́уэр на́мбэр."
+        },
+        {
+          "role": "me",
+          "en": "Thank you. Bye, Misha!",
+          "ru": "Спасибо. Пока, Миша!",
+          "ipa": "/ˈθæŋk juː ˈbaɪ ˈmiːʃə/",
+          "ruPron": "сэ́нк ю. ба́й, ми́шэ!"
+        }
+      ]
+    }
+  ]
+}

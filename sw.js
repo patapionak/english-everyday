@@ -7,7 +7,7 @@
 // background, so content edits reach users on the next launch
 // without changing VERSION.
 
-const VERSION = 5;
+const VERSION = 6;
 const CACHE = 'eel-v' + VERSION;
 
 const FILES = [
@@ -36,10 +36,13 @@ const FILES = [
   'content/topics.json',
   'content/basics.json',
   'content/grocery.json',
+  'content/food.json',
   'content/pharmacy.json',
   'content/cafe.json',
   'content/transport.json',
+  'content/travel.json',
   'content/home-services.json',
+  'content/children.json',
   'content/doctor.json'
 ];
 

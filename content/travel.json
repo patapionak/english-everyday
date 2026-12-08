@@ -1,0 +1,783 @@
+{
+  "id": "travel",
+  "title": "Гостиница и путешествия",
+  "intro": "Заселение и проблемы в номере, аэропорт, паспортный контроль, багаж, экскурсии.",
+  "items": [
+    {
+      "id": "travel-001",
+      "type": "word",
+      "level": "A1",
+      "group": "Гостиница",
+      "en": "hotel",
+      "ru": "гостиница, отель",
+      "ipa": "/hoʊˈtel/",
+      "ruPron": "хоутэ́л"
+    },
+    {
+      "id": "travel-002",
+      "type": "word",
+      "level": "A1",
+      "group": "Гостиница",
+      "en": "reception",
+      "ru": "стойка регистрации",
+      "ipa": "/rɪˈsepʃən/",
+      "ruPron": "рисэ́пшн"
+    },
+    {
+      "id": "travel-003",
+      "type": "word",
+      "level": "A1",
+      "group": "Гостиница",
+      "en": "room",
+      "ru": "номер, комната",
+      "ipa": "/ˈruːm/",
+      "ruPron": "ру́м"
+    },
+    {
+      "id": "travel-004",
+      "type": "word",
+      "level": "A1",
+      "group": "Гостиница",
+      "en": "single room",
+      "ru": "одноместный номер",
+      "ipa": "/ˈsɪŋɡəl ˈruːm/",
+      "ruPron": "си́нгл ру́м"
+    },
+    {
+      "id": "travel-005",
+      "type": "word",
+      "level": "A1",
+      "group": "Гостиница",
+      "en": "double room",
+      "ru": "двухместный номер",
+      "ipa": "/ˈdʌbəl ˈruːm/",
+      "ruPron": "да́бл ру́м"
+    },
+    {
+      "id": "travel-006",
+      "type": "word",
+      "level": "A1",
+      "group": "Гостиница",
+      "en": "check-in",
+      "ru": "заселение, регистрация",
+      "ipa": "/ˈtʃek ɪn/",
+      "ruPron": "че́к-ин"
+    },
+    {
+      "id": "travel-007",
+      "type": "word",
+      "level": "A1",
+      "group": "Гостиница",
+      "en": "check-out",
+      "ru": "выезд из номера",
+      "ipa": "/ˈtʃek aʊt/",
+      "ruPron": "че́к-аут"
+    },
+    {
+      "id": "travel-008",
+      "type": "word",
+      "level": "A1",
+      "group": "Гостиница",
+      "en": "towel",
+      "ru": "полотенце",
+      "ipa": "/ˈtaʊəl/",
+      "ruPron": "та́уэл"
+    },
+    {
+      "id": "travel-009",
+      "type": "word",
+      "level": "A1",
+      "group": "Гостиница",
+      "en": "Wi-Fi",
+      "ru": "вай-фай",
+      "ipa": "/ˈwaɪ faɪ/",
+      "ruPron": "уа́й-фай"
+    },
+    {
+      "id": "travel-010",
+      "type": "word",
+      "level": "A1",
+      "group": "Гостиница",
+      "en": "password",
+      "ru": "пароль",
+      "ipa": "/ˈpæswɝːd/",
+      "ruPron": "пэ́суэрд",
+      "note": "Буква w не произносится."
+    },
+    {
+      "id": "travel-011",
+      "type": "word",
+      "level": "A1",
+      "group": "Гостиница",
+      "en": "elevator",
+      "ru": "лифт",
+      "ipa": "/ˈelɪveɪtər/",
+      "ruPron": "э́ливэйтэр",
+      "alt": [
+        {
+          "en": "lift",
+          "tag": "брит."
+        }
+      ]
+    },
+    {
+      "id": "travel-012",
+      "type": "word",
+      "level": "A1",
+      "group": "Гостиница",
+      "en": "floor",
+      "ru": "этаж",
+      "ipa": "/ˈflɔːr/",
+      "ruPron": "фло́р",
+      "note": "Также значит «пол»."
+    },
+    {
+      "id": "travel-013",
+      "type": "word",
+      "level": "A1",
+      "group": "Аэропорт и дорога",
+      "en": "luggage",
+      "ru": "багаж",
+      "ipa": "/ˈlʌɡɪdʒ/",
+      "ruPron": "ла́гидж",
+      "alt": [
+        {
+          "en": "baggage"
+        }
+      ]
+    },
+    {
+      "id": "travel-014",
+      "type": "word",
+      "level": "A1",
+      "group": "Аэропорт и дорога",
+      "en": "suitcase",
+      "ru": "чемодан",
+      "ipa": "/ˈsuːtkeɪs/",
+      "ruPron": "су́ткэйс"
+    },
+    {
+      "id": "travel-015",
+      "type": "word",
+      "level": "A1",
+      "group": "Аэропорт и дорога",
+      "en": "backpack",
+      "ru": "рюкзак",
+      "ipa": "/ˈbækpæk/",
+      "ruPron": "бэ́кпэк"
+    },
+    {
+      "id": "travel-016",
+      "type": "word",
+      "level": "A1",
+      "group": "Аэропорт и дорога",
+      "en": "flight",
+      "ru": "рейс, полёт",
+      "ipa": "/ˈflaɪt/",
+      "ruPron": "фла́йт"
+    },
+    {
+      "id": "travel-017",
+      "type": "word",
+      "level": "A1",
+      "group": "Аэропорт и дорога",
+      "en": "gate",
+      "ru": "выход на посадку",
+      "ipa": "/ˈɡeɪt/",
+      "ruPron": "гэ́йт"
+    },
+    {
+      "id": "travel-018",
+      "type": "word",
+      "level": "A1",
+      "group": "Аэропорт и дорога",
+      "en": "boarding pass",
+      "ru": "посадочный талон",
+      "ipa": "/ˈbɔːrdɪŋ pæs/",
+      "ruPron": "бо́рдинг пэс"
+    },
+    {
+      "id": "travel-019",
+      "type": "word",
+      "level": "A1",
+      "group": "Аэропорт и дорога",
+      "en": "visa",
+      "ru": "виза",
+      "ipa": "/ˈviːzə/",
+      "ruPron": "ви́зэ"
+    },
+    {
+      "id": "travel-020",
+      "type": "word",
+      "level": "A2",
+      "group": "Аэропорт и дорога",
+      "en": "customs",
+      "ru": "таможня",
+      "ipa": "/ˈkʌstəmz/",
+      "ruPron": "ка́стэмз"
+    },
+    {
+      "id": "travel-021",
+      "type": "word",
+      "level": "A2",
+      "group": "Аэропорт и дорога",
+      "en": "delay",
+      "ru": "задержка",
+      "ipa": "/dɪˈleɪ/",
+      "ruPron": "дилэ́й"
+    },
+    {
+      "id": "travel-022",
+      "type": "word",
+      "level": "A1",
+      "group": "Отдых",
+      "en": "trip",
+      "ru": "поездка",
+      "ipa": "/ˈtrɪp/",
+      "ruPron": "три́п"
+    },
+    {
+      "id": "travel-023",
+      "type": "word",
+      "level": "A1",
+      "group": "Отдых",
+      "en": "tourist",
+      "ru": "турист",
+      "ipa": "/ˈtʊrɪst/",
+      "ruPron": "ту́рист"
+    },
+    {
+      "id": "travel-024",
+      "type": "word",
+      "level": "A2",
+      "group": "Отдых",
+      "en": "sightseeing",
+      "ru": "осмотр достопримечательностей",
+      "ipa": "/ˈsaɪtsiːɪŋ/",
+      "ruPron": "са́йтсиинг"
+    },
+    {
+      "id": "travel-025",
+      "type": "word",
+      "level": "A1",
+      "group": "Отдых",
+      "en": "museum",
+      "ru": "музей",
+      "ipa": "/mjuˈziːəm/",
+      "ruPron": "мьюзи́эм"
+    },
+    {
+      "id": "travel-026",
+      "type": "word",
+      "level": "A1",
+      "group": "Отдых",
+      "en": "beach",
+      "ru": "пляж",
+      "ipa": "/ˈbiːtʃ/",
+      "ruPron": "би́ч"
+    },
+    {
+      "id": "travel-027",
+      "type": "word",
+      "level": "A1",
+      "group": "Отдых",
+      "en": "souvenir",
+      "ru": "сувенир",
+      "ipa": "/suːvəˈnɪr/",
+      "ruPron": "сувэни́р"
+    },
+    {
+      "id": "travel-028",
+      "type": "word",
+      "level": "A2",
+      "group": "Отдых",
+      "en": "car rental",
+      "ru": "прокат автомобилей",
+      "ipa": "/ˈkɑːr ˌrentəl/",
+      "ruPron": "ка́р рэ́нтл",
+      "alt": [
+        {
+          "en": "car hire",
+          "tag": "брит."
+        }
+      ]
+    },
+    {
+      "id": "travel-029",
+      "type": "phrase",
+      "level": "A1",
+      "group": "В гостинице",
+      "en": "I have a reservation for two nights.",
+      "ru": "У меня бронь на две ночи.",
+      "ipa": "/aɪ ˈhæv ə rezərˈveɪʃən fər ˈtuː ˈnaɪts/",
+      "ruPron": "ай хэ́в э рэзэрвэ́йшн фор ту́ на́йтс.",
+      "speaker": "me"
+    },
+    {
+      "id": "travel-030",
+      "type": "phrase",
+      "level": "A1",
+      "group": "В гостинице",
+      "en": "Do you have a room for tonight?",
+      "ru": "У вас есть номер на сегодня?",
+      "ipa": "/duː juː ˈhæv ə ˈruːm fər təˈnaɪt/",
+      "ruPron": "ду ю хэ́в э ру́м фор тэна́йт?",
+      "speaker": "me"
+    },
+    {
+      "id": "travel-031",
+      "type": "phrase",
+      "level": "A1",
+      "group": "В гостинице",
+      "en": "Is breakfast included?",
+      "ru": "Завтрак включён?",
+      "ipa": "/ɪz ˈbrekfəst ɪnˈkluːdɪd/",
+      "ruPron": "из брэ́кфэст инклу́дид?",
+      "speaker": "me"
+    },
+    {
+      "id": "travel-032",
+      "type": "phrase",
+      "level": "A1",
+      "group": "В гостинице",
+      "en": "What time is check-out?",
+      "ru": "Во сколько нужно выехать из номера?",
+      "ipa": "/ˈwʌt ˈtaɪm ɪz ˈtʃek aʊt/",
+      "ruPron": "уа́т та́йм из че́к-аут?",
+      "speaker": "me"
+    },
+    {
+      "id": "travel-033",
+      "type": "phrase",
+      "level": "A1",
+      "group": "В гостинице",
+      "en": "What's the Wi-Fi password?",
+      "ru": "Какой пароль от вай-фая?",
+      "ipa": "/ˈwʌts ðə ˈwaɪ faɪ ˈpæswɝːd/",
+      "ruPron": "уа́тс зэ уа́й-фай пэ́суэрд?",
+      "speaker": "me"
+    },
+    {
+      "id": "travel-034",
+      "type": "phrase",
+      "level": "A1",
+      "group": "В гостинице",
+      "en": "Can I leave my luggage here?",
+      "ru": "Можно оставить здесь багаж?",
+      "ipa": "/kən aɪ ˈliːv maɪ ˈlʌɡɪdʒ ˈhɪr/",
+      "ruPron": "кэн ай ли́в май ла́гидж хи́р?",
+      "speaker": "me"
+    },
+    {
+      "id": "travel-035",
+      "type": "phrase",
+      "level": "A2",
+      "group": "В гостинице",
+      "en": "The air conditioning doesn't work.",
+      "ru": "Не работает кондиционер.",
+      "ipa": "/ði ˈer kənˌdɪʃənɪŋ ˈdʌzənt ˈwɝːk/",
+      "ruPron": "зи э́р кэнди́шнинг да́зэнт уёрк.",
+      "speaker": "me"
+    },
+    {
+      "id": "travel-036",
+      "type": "phrase",
+      "level": "A2",
+      "group": "В гостинице",
+      "en": "Could I have an extra towel?",
+      "ru": "Можно ещё одно полотенце?",
+      "ipa": "/kʊd aɪ ˈhæv ən ˈekstrə ˈtaʊəl/",
+      "ruPron": "куд ай хэ́в эн э́кстрэ та́уэл?",
+      "speaker": "me"
+    },
+    {
+      "id": "travel-037",
+      "type": "phrase",
+      "level": "A2",
+      "group": "В гостинице",
+      "en": "Could you call a taxi for me?",
+      "ru": "Вызовите мне такси, пожалуйста.",
+      "ipa": "/kʊd juː ˈkɔːl ə ˈtæksi fər ˈmiː/",
+      "ruPron": "куд ю ко́л э тэ́кси фор ми́?",
+      "speaker": "me"
+    },
+    {
+      "id": "travel-038",
+      "type": "phrase",
+      "level": "A1",
+      "group": "В аэропорту и в поездке",
+      "en": "Where is check-in for this flight?",
+      "ru": "Где регистрация на этот рейс?",
+      "ipa": "/ˈwer ɪz ˈtʃek ɪn fər ˈðɪs ˈflaɪt/",
+      "ruPron": "уэ́р из че́к-ин фор зи́с фла́йт?",
+      "speaker": "me"
+    },
+    {
+      "id": "travel-039",
+      "type": "phrase",
+      "level": "A1",
+      "group": "В аэропорту и в поездке",
+      "en": "Which gate is it?",
+      "ru": "Какой выход на посадку?",
+      "ipa": "/ˈwɪtʃ ˈɡeɪt ɪz ɪt/",
+      "ruPron": "уи́ч гэ́йт из ит?",
+      "speaker": "me"
+    },
+    {
+      "id": "travel-040",
+      "type": "phrase",
+      "level": "A1",
+      "group": "В аэропорту и в поездке",
+      "en": "Is the flight on time?",
+      "ru": "Рейс по расписанию?",
+      "ipa": "/ɪz ðə ˈflaɪt ɑːn ˈtaɪm/",
+      "ruPron": "из зэ фла́йт он та́йм?",
+      "speaker": "me"
+    },
+    {
+      "id": "travel-041",
+      "type": "phrase",
+      "level": "A2",
+      "group": "В аэропорту и в поездке",
+      "en": "My luggage didn't arrive.",
+      "ru": "Мой багаж не прилетел.",
+      "ipa": "/maɪ ˈlʌɡɪdʒ ˈdɪdənt əˈraɪv/",
+      "ruPron": "май ла́гидж ди́днт эра́йв.",
+      "speaker": "me"
+    },
+    {
+      "id": "travel-042",
+      "type": "phrase",
+      "level": "A1",
+      "group": "В аэропорту и в поездке",
+      "en": "I'm here on vacation.",
+      "ru": "Я здесь в отпуске.",
+      "ipa": "/aɪm ˈhɪr ɑːn veɪˈkeɪʃən/",
+      "ruPron": "айм хи́р он вэйкэ́йшн.",
+      "speaker": "me",
+      "alt": [
+        {
+          "en": "I'm here on holiday.",
+          "tag": "брит."
+        }
+      ]
+    },
+    {
+      "id": "travel-043",
+      "type": "phrase",
+      "level": "A1",
+      "group": "В аэропорту и в поездке",
+      "en": "I'm staying for one week.",
+      "ru": "Я пробуду неделю.",
+      "ipa": "/aɪm ˈsteɪɪŋ fər ˈwʌn ˈwiːk/",
+      "ruPron": "айм стэ́йинг фор уа́н уи́к.",
+      "speaker": "me"
+    },
+    {
+      "id": "travel-044",
+      "type": "phrase",
+      "level": "A1",
+      "group": "В аэропорту и в поездке",
+      "en": "Can you take a photo of us?",
+      "ru": "Можете нас сфотографировать?",
+      "ipa": "/kən juː ˈteɪk ə ˈfoʊtoʊ əv ʌs/",
+      "ruPron": "кэн ю тэ́йк э фо́утоу эв ас?",
+      "speaker": "me"
+    },
+    {
+      "id": "travel-045",
+      "type": "phrase",
+      "level": "A1",
+      "group": "В аэропорту и в поездке",
+      "en": "I'd like to rent a car.",
+      "ru": "Я хочу взять машину напрокат.",
+      "ipa": "/aɪd ˈlaɪk tə ˈrent ə ˈkɑːr/",
+      "ruPron": "айд ла́йк ту рэ́нт э ка́р.",
+      "speaker": "me"
+    },
+    {
+      "id": "travel-046",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что мне скажут",
+      "en": "Passport, please.",
+      "ru": "Паспорт, пожалуйста.",
+      "ipa": "/ˈpæspɔːrt ˈpliːz/",
+      "ruPron": "пэ́спорт, пли́з.",
+      "speaker": "them"
+    },
+    {
+      "id": "travel-047",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Что мне скажут",
+      "en": "What's the purpose of your visit?",
+      "ru": "Какова цель вашего визита?",
+      "ipa": "/ˈwʌts ðə ˈpɝːpəs əv jər ˈvɪzɪt/",
+      "ruPron": "уа́тс зэ пёрпэс эв юр ви́зит?",
+      "speaker": "them"
+    },
+    {
+      "id": "travel-048",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что мне скажут",
+      "en": "How long are you staying?",
+      "ru": "Как долго вы пробудете?",
+      "ipa": "/ˈhaʊ ˈlɔːŋ ɑːr juː ˈsteɪɪŋ/",
+      "ruPron": "ха́у ло́нг ар ю стэ́йинг?",
+      "speaker": "them"
+    },
+    {
+      "id": "travel-049",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что мне скажут",
+      "en": "Your room is on the third floor.",
+      "ru": "Ваш номер на третьем этаже.",
+      "ipa": "/jər ˈruːm ɪz ɑːn ðə ˈθɝːd ˈflɔːr/",
+      "ruPron": "юр ру́м из он зэ сёрд фло́р.",
+      "speaker": "them"
+    },
+    {
+      "id": "travel-050",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что мне скажут",
+      "en": "Breakfast is from seven to ten.",
+      "ru": "Завтрак с семи до десяти.",
+      "ipa": "/ˈbrekfəst ɪz frəm ˈsevən tə ˈten/",
+      "ruPron": "брэ́кфэст из фрэм сэ́вн ту тэ́н.",
+      "speaker": "them"
+    },
+    {
+      "id": "travel-051",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Что мне скажут",
+      "en": "Boarding starts at nine fifteen.",
+      "ru": "Посадка начинается в девять пятнадцать.",
+      "ipa": "/ˈbɔːrdɪŋ ˈstɑːrts ət ˈnaɪn fɪfˈtiːn/",
+      "ruPron": "бо́рдинг ста́ртс эт на́йн фифти́н.",
+      "speaker": "them"
+    },
+    {
+      "id": "travel-052",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Что мне скажут",
+      "en": "Anything to declare?",
+      "ru": "Есть что задекларировать?",
+      "ipa": "/ˈeniθɪŋ tə dɪˈkler/",
+      "ruPron": "э́нисинг ту диклэ́р?",
+      "speaker": "them"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "travel-d1",
+      "title": "Заселение в гостиницу",
+      "roles": {
+        "me": "Гость",
+        "them": "Администратор"
+      },
+      "lines": [
+        {
+          "role": "them",
+          "en": "Good evening. Welcome to the Park Hotel.",
+          "ru": "Добрый вечер. Добро пожаловать в отель «Парк».",
+          "ipa": "/ɡʊd ˈiːvnɪŋ ˈwelkəm tə ðə ˈpɑːrk hoʊˈtel/",
+          "ruPron": "гуд и́внинг. уэ́лкэм ту зэ па́рк хоутэ́л."
+        },
+        {
+          "role": "me",
+          "en": "Hi. I have a reservation for two nights. My name is Ivanov.",
+          "ru": "Здравствуйте. У меня бронь на две ночи. Моя фамилия Иванов.",
+          "ipa": "/ˈhaɪ aɪ ˈhæv ə rezərˈveɪʃən fər ˈtuː ˈnaɪts maɪ ˈneɪm ɪz ɪˈvɑːnɑːf/",
+          "ruPron": "ха́й. ай хэ́в э рэзэрвэ́йшн фор ту́ на́йтс. май нэ́йм из ива́ноф."
+        },
+        {
+          "role": "them",
+          "en": "Yes, I see it. Can I see your passport, please?",
+          "ru": "Да, вижу. Покажите паспорт, пожалуйста.",
+          "ipa": "/ˈjes aɪ ˈsiː ɪt kən aɪ ˈsiː jər ˈpæspɔːrt ˈpliːz/",
+          "ruPron": "е́с, ай си́ ит. кэн ай си́ юр пэ́спорт, пли́з?"
+        },
+        {
+          "role": "me",
+          "en": "Here you are. Is breakfast included?",
+          "ru": "Вот, пожалуйста. Завтрак включён?",
+          "ipa": "/ˈhɪr juː ˈɑːr ɪz ˈbrekfəst ɪnˈkluːdɪd/",
+          "ruPron": "хи́р ю а́р. из брэ́кфэст инклу́дид?"
+        },
+        {
+          "role": "them",
+          "en": "Yes. Breakfast is from seven to ten.",
+          "ru": "Да. Завтрак с семи до десяти.",
+          "ipa": "/ˈjes ˈbrekfəst ɪz frəm ˈsevən tə ˈten/",
+          "ruPron": "е́с. брэ́кфэст из фрэм сэ́вн ту тэ́н."
+        },
+        {
+          "role": "them",
+          "en": "Your room is on the third floor. Here's your key.",
+          "ru": "Ваш номер на третьем этаже. Вот ключ.",
+          "ipa": "/jər ˈruːm ɪz ɑːn ðə ˈθɝːd ˈflɔːr ˈhɪrz jər ˈkiː/",
+          "ruPron": "юр ру́м из он зэ сёрд фло́р. хи́рз юр ки́."
+        },
+        {
+          "role": "me",
+          "en": "Thank you. What's the Wi-Fi password?",
+          "ru": "Спасибо. Какой пароль от вай-фая?",
+          "ipa": "/ˈθæŋk juː ˈwʌts ðə ˈwaɪ faɪ ˈpæswɝːd/",
+          "ruPron": "сэ́нк ю. уа́тс зэ уа́й-фай пэ́суэрд?"
+        },
+        {
+          "role": "them",
+          "en": "It's on the card with your key.",
+          "ru": "Он написан на карточке с ключом.",
+          "ipa": "/ɪts ɑːn ðə ˈkɑːrd wɪð jər ˈkiː/",
+          "ruPron": "итс он зэ ка́рд уиз юр ки́."
+        }
+      ]
+    },
+    {
+      "id": "travel-d2",
+      "title": "Паспортный контроль",
+      "roles": {
+        "me": "Пассажир",
+        "them": "Пограничник"
+      },
+      "lines": [
+        {
+          "role": "them",
+          "en": "Passport, please.",
+          "ru": "Паспорт, пожалуйста.",
+          "ipa": "/ˈpæspɔːrt ˈpliːz/",
+          "ruPron": "пэ́спорт, пли́з."
+        },
+        {
+          "role": "me",
+          "en": "Here you are.",
+          "ru": "Вот, пожалуйста.",
+          "ipa": "/ˈhɪr juː ˈɑːr/",
+          "ruPron": "хи́р ю а́р."
+        },
+        {
+          "role": "them",
+          "en": "What's the purpose of your visit?",
+          "ru": "Какова цель вашего визита?",
+          "ipa": "/ˈwʌts ðə ˈpɝːpəs əv jər ˈvɪzɪt/",
+          "ruPron": "уа́тс зэ пёрпэс эв юр ви́зит?"
+        },
+        {
+          "role": "me",
+          "en": "Tourism. I'm here on vacation.",
+          "ru": "Туризм. Я здесь в отпуске.",
+          "ipa": "/ˈtʊrɪzəm aɪm ˈhɪr ɑːn veɪˈkeɪʃən/",
+          "ruPron": "ту́ризм. айм хи́р он вэйкэ́йшн."
+        },
+        {
+          "role": "them",
+          "en": "How long are you staying?",
+          "ru": "Как долго вы пробудете?",
+          "ipa": "/ˈhaʊ ˈlɔːŋ ɑːr juː ˈsteɪɪŋ/",
+          "ruPron": "ха́у ло́нг ар ю стэ́йинг?"
+        },
+        {
+          "role": "me",
+          "en": "One week.",
+          "ru": "Одну неделю.",
+          "ipa": "/ˈwʌn ˈwiːk/",
+          "ruPron": "уа́н уи́к."
+        },
+        {
+          "role": "them",
+          "en": "Where are you staying?",
+          "ru": "Где вы остановитесь?",
+          "ipa": "/ˈwer ɑːr juː ˈsteɪɪŋ/",
+          "ruPron": "уэ́р ар ю стэ́йинг?"
+        },
+        {
+          "role": "me",
+          "en": "At the Park Hotel.",
+          "ru": "В отеле «Парк».",
+          "ipa": "/ət ðə ˈpɑːrk hoʊˈtel/",
+          "ruPron": "эт зэ па́рк хоутэ́л."
+        },
+        {
+          "role": "them",
+          "en": "OK. Enjoy your stay.",
+          "ru": "Хорошо. Приятного отдыха.",
+          "ipa": "/oʊˈkeɪ ɪnˈdʒɔɪ jər ˈsteɪ/",
+          "ruPron": "оукэ́й. инджо́й юр стэ́й."
+        }
+      ]
+    },
+    {
+      "id": "travel-d3",
+      "title": "Багаж не прилетел",
+      "roles": {
+        "me": "Пассажир",
+        "them": "Сотрудник аэропорта"
+      },
+      "lines": [
+        {
+          "role": "me",
+          "en": "Excuse me, my luggage didn't arrive.",
+          "ru": "Извините, мой багаж не прилетел.",
+          "ipa": "/ɪkˈskjuːz ˈmiː maɪ ˈlʌɡɪdʒ ˈdɪdənt əˈraɪv/",
+          "ruPron": "икскью́з ми́, май ла́гидж ди́днт эра́йв."
+        },
+        {
+          "role": "them",
+          "en": "I'm sorry. Can I see your boarding pass?",
+          "ru": "Сожалею. Покажите, пожалуйста, посадочный талон.",
+          "ipa": "/aɪm ˈsɑːri kən aɪ ˈsiː jər ˈbɔːrdɪŋ pæs/",
+          "ruPron": "айм со́ри. кэн ай си́ юр бо́рдинг пэс?"
+        },
+        {
+          "role": "me",
+          "en": "Yes, here it is.",
+          "ru": "Да, вот он.",
+          "ipa": "/ˈjes ˈhɪr ɪt ɪz/",
+          "ruPron": "е́с, хи́р ит из."
+        },
+        {
+          "role": "them",
+          "en": "What does your suitcase look like?",
+          "ru": "Как выглядит ваш чемодан?",
+          "ipa": "/ˈwʌt dəz jər ˈsuːtkeɪs ˈlʊk laɪk/",
+          "ruPron": "уа́т даз юр су́ткэйс лу́к лайк?"
+        },
+        {
+          "role": "me",
+          "en": "It's a big blue suitcase.",
+          "ru": "Большой синий чемодан.",
+          "ipa": "/ɪts ə ˈbɪɡ ˈbluː ˈsuːtkeɪs/",
+          "ruPron": "итс э би́г блу́ су́ткэйс."
+        },
+        {
+          "role": "them",
+          "en": "Please fill in this form. We'll call you.",
+          "ru": "Заполните, пожалуйста, этот бланк. Мы вам позвоним.",
+          "ipa": "/ˈpliːz ˈfɪl ˈɪn ˈðɪs ˈfɔːrm wil ˈkɔːl juː/",
+          "ruPron": "пли́з фи́л и́н зи́с фо́рм. уил ко́л ю."
+        },
+        {
+          "role": "me",
+          "en": "How long will it take?",
+          "ru": "Сколько времени это займёт?",
+          "ipa": "/ˈhaʊ ˈlɔːŋ wɪl ɪt ˈteɪk/",
+          "ruPron": "ха́у ло́нг уил ит тэ́йк?"
+        },
+        {
+          "role": "them",
+          "en": "Usually one or two days.",
+          "ru": "Обычно один-два дня.",
+          "ipa": "/ˈjuːʒuəli ˈwʌn ɔːr ˈtuː ˈdeɪz/",
+          "ruPron": "ю́жуэли уа́н ор ту́ дэ́йз."
+        }
+      ]
+    }
+  ]
+}

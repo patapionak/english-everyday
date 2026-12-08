@@ -1,0 +1,780 @@
+{
+  "id": "food",
+  "title": "Виды продуктов",
+  "intro": "Фрукты, овощи, крупы, мясо, рыба, молочные продукты, вкус и способы приготовления.",
+  "items": [
+    {
+      "id": "food-001",
+      "type": "word",
+      "level": "A1",
+      "group": "Фрукты",
+      "en": "banana",
+      "ru": "банан",
+      "ipa": "/bəˈnænə/",
+      "ruPron": "бэнэ́нэ"
+    },
+    {
+      "id": "food-002",
+      "type": "word",
+      "level": "A1",
+      "group": "Фрукты",
+      "en": "orange",
+      "ru": "апельсин",
+      "ipa": "/ˈɔːrɪndʒ/",
+      "ruPron": "о́риндж",
+      "note": "Также значит «оранжевый»."
+    },
+    {
+      "id": "food-003",
+      "type": "word",
+      "level": "A1",
+      "group": "Фрукты",
+      "en": "lemon",
+      "ru": "лимон",
+      "ipa": "/ˈlemən/",
+      "ruPron": "лэ́мэн"
+    },
+    {
+      "id": "food-004",
+      "type": "word",
+      "level": "A1",
+      "group": "Фрукты",
+      "en": "pear",
+      "ru": "груша",
+      "ipa": "/ˈper/",
+      "ruPron": "пэ́р"
+    },
+    {
+      "id": "food-005",
+      "type": "word",
+      "level": "A1",
+      "group": "Фрукты",
+      "en": "grapes",
+      "ru": "виноград",
+      "ipa": "/ˈɡreɪps/",
+      "ruPron": "грэ́йпс"
+    },
+    {
+      "id": "food-006",
+      "type": "word",
+      "level": "A1",
+      "group": "Фрукты",
+      "en": "strawberries",
+      "ru": "клубника",
+      "ipa": "/ˈstrɔːberiz/",
+      "ruPron": "стро́бэриз"
+    },
+    {
+      "id": "food-007",
+      "type": "word",
+      "level": "A1",
+      "group": "Фрукты",
+      "en": "cherries",
+      "ru": "вишня, черешня",
+      "ipa": "/ˈtʃeriz/",
+      "ruPron": "че́риз"
+    },
+    {
+      "id": "food-008",
+      "type": "word",
+      "level": "A1",
+      "group": "Фрукты",
+      "en": "peach",
+      "ru": "персик",
+      "ipa": "/ˈpiːtʃ/",
+      "ruPron": "пи́ч"
+    },
+    {
+      "id": "food-009",
+      "type": "word",
+      "level": "A1",
+      "group": "Фрукты",
+      "en": "watermelon",
+      "ru": "арбуз",
+      "ipa": "/ˈwɔːtərmelən/",
+      "ruPron": "уо́тэрмэлэн"
+    },
+    {
+      "id": "food-010",
+      "type": "word",
+      "level": "A1",
+      "group": "Фрукты",
+      "en": "plum",
+      "ru": "слива",
+      "ipa": "/ˈplʌm/",
+      "ruPron": "пла́м"
+    },
+    {
+      "id": "food-011",
+      "type": "word",
+      "level": "A1",
+      "group": "Овощи",
+      "en": "cucumber",
+      "ru": "огурец",
+      "ipa": "/ˈkjuːkʌmbər/",
+      "ruPron": "кью́камбэр"
+    },
+    {
+      "id": "food-012",
+      "type": "word",
+      "level": "A1",
+      "group": "Овощи",
+      "en": "carrot",
+      "ru": "морковь",
+      "ipa": "/ˈkærət/",
+      "ruPron": "кэ́рэт"
+    },
+    {
+      "id": "food-013",
+      "type": "word",
+      "level": "A1",
+      "group": "Овощи",
+      "en": "onion",
+      "ru": "лук",
+      "ipa": "/ˈʌnjən/",
+      "ruPron": "а́ньэн"
+    },
+    {
+      "id": "food-014",
+      "type": "word",
+      "level": "A1",
+      "group": "Овощи",
+      "en": "garlic",
+      "ru": "чеснок",
+      "ipa": "/ˈɡɑːrlɪk/",
+      "ruPron": "га́рлик"
+    },
+    {
+      "id": "food-015",
+      "type": "word",
+      "level": "A1",
+      "group": "Овощи",
+      "en": "cabbage",
+      "ru": "капуста",
+      "ipa": "/ˈkæbɪdʒ/",
+      "ruPron": "кэ́бидж"
+    },
+    {
+      "id": "food-016",
+      "type": "word",
+      "level": "A1",
+      "group": "Овощи",
+      "en": "pepper",
+      "ru": "перец",
+      "ipa": "/ˈpepər/",
+      "ruPron": "пэ́пэр",
+      "note": "Сладкий перец — bell pepper."
+    },
+    {
+      "id": "food-017",
+      "type": "word",
+      "level": "A1",
+      "group": "Овощи",
+      "en": "mushrooms",
+      "ru": "грибы",
+      "ipa": "/ˈmʌʃruːmz/",
+      "ruPron": "ма́шрумз"
+    },
+    {
+      "id": "food-018",
+      "type": "word",
+      "level": "A1",
+      "group": "Овощи",
+      "en": "beans",
+      "ru": "фасоль",
+      "ipa": "/ˈbiːnz/",
+      "ruPron": "би́нз"
+    },
+    {
+      "id": "food-019",
+      "type": "word",
+      "level": "A1",
+      "group": "Овощи",
+      "en": "peas",
+      "ru": "горошек",
+      "ipa": "/ˈpiːz/",
+      "ruPron": "пи́з"
+    },
+    {
+      "id": "food-020",
+      "type": "word",
+      "level": "A1",
+      "group": "Овощи",
+      "en": "corn",
+      "ru": "кукуруза",
+      "ipa": "/ˈkɔːrn/",
+      "ruPron": "ко́рн"
+    },
+    {
+      "id": "food-021",
+      "type": "word",
+      "level": "A2",
+      "group": "Овощи",
+      "en": "beet",
+      "ru": "свёкла",
+      "ipa": "/ˈbiːt/",
+      "ruPron": "би́т",
+      "alt": [
+        {
+          "en": "beetroot",
+          "tag": "брит."
+        }
+      ]
+    },
+    {
+      "id": "food-022",
+      "type": "word",
+      "level": "A2",
+      "group": "Овощи",
+      "en": "zucchini",
+      "ru": "кабачок",
+      "ipa": "/zuˈkiːni/",
+      "ruPron": "зуки́ни",
+      "alt": [
+        {
+          "en": "courgette",
+          "tag": "брит."
+        }
+      ]
+    },
+    {
+      "id": "food-023",
+      "type": "word",
+      "level": "A2",
+      "group": "Овощи",
+      "en": "eggplant",
+      "ru": "баклажан",
+      "ipa": "/ˈeɡplænt/",
+      "ruPron": "э́гплэнт",
+      "alt": [
+        {
+          "en": "aubergine",
+          "tag": "брит."
+        }
+      ]
+    },
+    {
+      "id": "food-024",
+      "type": "word",
+      "level": "A2",
+      "group": "Крупы и мука",
+      "en": "buckwheat",
+      "ru": "гречка",
+      "ipa": "/ˈbʌkwiːt/",
+      "ruPron": "ба́куит",
+      "note": "В западных магазинах гречку ищите в отделе здорового питания или в «русских» магазинах."
+    },
+    {
+      "id": "food-025",
+      "type": "word",
+      "level": "A1",
+      "group": "Крупы и мука",
+      "en": "oatmeal",
+      "ru": "овсянка",
+      "ipa": "/ˈoʊtmiːl/",
+      "ruPron": "о́утмил",
+      "alt": [
+        {
+          "en": "porridge",
+          "tag": "брит."
+        }
+      ]
+    },
+    {
+      "id": "food-026",
+      "type": "word",
+      "level": "A1",
+      "group": "Крупы и мука",
+      "en": "pasta",
+      "ru": "макароны",
+      "ipa": "/ˈpɑːstə/",
+      "ruPron": "па́стэ"
+    },
+    {
+      "id": "food-027",
+      "type": "word",
+      "level": "A1",
+      "group": "Крупы и мука",
+      "en": "flour",
+      "ru": "мука",
+      "ipa": "/ˈflaʊər/",
+      "ruPron": "фла́уэр",
+      "note": "Звучит так же, как flower (цветок)."
+    },
+    {
+      "id": "food-028",
+      "type": "word",
+      "level": "A1",
+      "group": "Крупы и мука",
+      "en": "cereal",
+      "ru": "хлопья для завтрака",
+      "ipa": "/ˈsɪriəl/",
+      "ruPron": "си́риэл",
+      "note": "Также значит «злаки»."
+    },
+    {
+      "id": "food-029",
+      "type": "word",
+      "level": "A2",
+      "group": "Крупы и мука",
+      "en": "semolina",
+      "ru": "манка",
+      "ipa": "/seməˈliːnə/",
+      "ruPron": "сэмэли́нэ"
+    },
+    {
+      "id": "food-030",
+      "type": "word",
+      "level": "A2",
+      "group": "Крупы и мука",
+      "en": "lentils",
+      "ru": "чечевица",
+      "ipa": "/ˈlentəlz/",
+      "ruPron": "лэ́нтлз"
+    },
+    {
+      "id": "food-031",
+      "type": "word",
+      "level": "A1",
+      "group": "Мясо, рыба, молочное",
+      "en": "beef",
+      "ru": "говядина",
+      "ipa": "/ˈbiːf/",
+      "ruPron": "би́ф"
+    },
+    {
+      "id": "food-032",
+      "type": "word",
+      "level": "A1",
+      "group": "Мясо, рыба, молочное",
+      "en": "pork",
+      "ru": "свинина",
+      "ipa": "/ˈpɔːrk/",
+      "ruPron": "по́рк"
+    },
+    {
+      "id": "food-033",
+      "type": "word",
+      "level": "A2",
+      "group": "Мясо, рыба, молочное",
+      "en": "lamb",
+      "ru": "баранина",
+      "ipa": "/ˈlæm/",
+      "ruPron": "лэ́м",
+      "note": "Буква b не произносится."
+    },
+    {
+      "id": "food-034",
+      "type": "word",
+      "level": "A1",
+      "group": "Мясо, рыба, молочное",
+      "en": "turkey",
+      "ru": "индейка",
+      "ipa": "/ˈtɝːki/",
+      "ruPron": "тёрки"
+    },
+    {
+      "id": "food-035",
+      "type": "word",
+      "level": "A1",
+      "group": "Мясо, рыба, молочное",
+      "en": "sausages",
+      "ru": "сосиски, колбаски",
+      "ipa": "/ˈsɔːsɪdʒɪz/",
+      "ruPron": "со́сиджиз"
+    },
+    {
+      "id": "food-036",
+      "type": "word",
+      "level": "A1",
+      "group": "Мясо, рыба, молочное",
+      "en": "salmon",
+      "ru": "лосось",
+      "ipa": "/ˈsæmən/",
+      "ruPron": "сэ́мэн",
+      "note": "Буква l не произносится."
+    },
+    {
+      "id": "food-037",
+      "type": "word",
+      "level": "A2",
+      "group": "Мясо, рыба, молочное",
+      "en": "shrimp",
+      "ru": "креветки",
+      "ipa": "/ˈʃrɪmp/",
+      "ruPron": "шри́мп",
+      "alt": [
+        {
+          "en": "prawns",
+          "tag": "брит."
+        }
+      ]
+    },
+    {
+      "id": "food-038",
+      "type": "word",
+      "level": "A1",
+      "group": "Мясо, рыба, молочное",
+      "en": "yogurt",
+      "ru": "йогурт",
+      "ipa": "/ˈjoʊɡərt/",
+      "ruPron": "йо́угэрт"
+    },
+    {
+      "id": "food-039",
+      "type": "word",
+      "level": "A2",
+      "group": "Мясо, рыба, молочное",
+      "en": "sour cream",
+      "ru": "сметана",
+      "ipa": "/ˈsaʊər ˈkriːm/",
+      "ruPron": "са́уэр кри́м"
+    },
+    {
+      "id": "food-040",
+      "type": "word",
+      "level": "A2",
+      "group": "Мясо, рыба, молочное",
+      "en": "cottage cheese",
+      "ru": "творог (зернёный)",
+      "ipa": "/ˈkɑːtɪdʒ ˈtʃiːz/",
+      "ruPron": "ко́тидж чи́з",
+      "note": "Похож на творог, но более влажный. Сухой творог иногда продают как farmer's cheese или quark."
+    },
+    {
+      "id": "food-041",
+      "type": "word",
+      "level": "A1",
+      "group": "Вкус и приготовление",
+      "en": "fresh",
+      "ru": "свежий",
+      "ipa": "/ˈfreʃ/",
+      "ruPron": "фрэ́ш"
+    },
+    {
+      "id": "food-042",
+      "type": "word",
+      "level": "A1",
+      "group": "Вкус и приготовление",
+      "en": "frozen",
+      "ru": "замороженный",
+      "ipa": "/ˈfroʊzən/",
+      "ruPron": "фро́узн"
+    },
+    {
+      "id": "food-043",
+      "type": "word",
+      "level": "A1",
+      "group": "Вкус и приготовление",
+      "en": "sweet",
+      "ru": "сладкий",
+      "ipa": "/ˈswiːt/",
+      "ruPron": "суи́т"
+    },
+    {
+      "id": "food-044",
+      "type": "word",
+      "level": "A1",
+      "group": "Вкус и приготовление",
+      "en": "salty",
+      "ru": "солёный",
+      "ipa": "/ˈsɔːlti/",
+      "ruPron": "со́лти"
+    },
+    {
+      "id": "food-045",
+      "type": "word",
+      "level": "A2",
+      "group": "Вкус и приготовление",
+      "en": "sour",
+      "ru": "кислый",
+      "ipa": "/ˈsaʊər/",
+      "ruPron": "са́уэр"
+    },
+    {
+      "id": "food-046",
+      "type": "word",
+      "level": "A2",
+      "group": "Вкус и приготовление",
+      "en": "boiled",
+      "ru": "варёный",
+      "ipa": "/ˈbɔɪld/",
+      "ruPron": "бо́йлд"
+    },
+    {
+      "id": "food-047",
+      "type": "word",
+      "level": "A2",
+      "group": "Вкус и приготовление",
+      "en": "fried",
+      "ru": "жареный",
+      "ipa": "/ˈfraɪd/",
+      "ruPron": "фра́йд"
+    },
+    {
+      "id": "food-048",
+      "type": "word",
+      "level": "A2",
+      "group": "Вкус и приготовление",
+      "en": "gluten-free",
+      "ru": "без глютена",
+      "ipa": "/ˈɡluːtən friː/",
+      "ruPron": "глу́тн-фри"
+    },
+    {
+      "id": "food-049",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "Do you have buckwheat?",
+      "ru": "У вас есть гречка?",
+      "ipa": "/duː juː ˈhæv ˈbʌkwiːt/",
+      "ruPron": "ду ю хэ́в ба́куит?",
+      "speaker": "me"
+    },
+    {
+      "id": "food-050",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "Is this fresh?",
+      "ru": "Это свежее?",
+      "ipa": "/ɪz ˈðɪs ˈfreʃ/",
+      "ruPron": "из зи́с фрэ́ш?",
+      "speaker": "me"
+    },
+    {
+      "id": "food-051",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Я спрашиваю",
+      "en": "Is it ripe?",
+      "ru": "Это спелое?",
+      "ipa": "/ɪz ɪt ˈraɪp/",
+      "ruPron": "из ит ра́йп?",
+      "speaker": "me"
+    },
+    {
+      "id": "food-052",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Я спрашиваю",
+      "en": "A bunch of bananas, please.",
+      "ru": "Связку бананов, пожалуйста.",
+      "ipa": "/ə ˈbʌntʃ əv bəˈnænəz ˈpliːz/",
+      "ruPron": "э ба́нч эв бэнэ́нэз, пли́з.",
+      "speaker": "me"
+    },
+    {
+      "id": "food-053",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "I don't eat meat.",
+      "ru": "Я не ем мясо.",
+      "ipa": "/aɪ ˈdoʊnt ˈiːt ˈmiːt/",
+      "ruPron": "ай до́унт и́т ми́т.",
+      "speaker": "me"
+    },
+    {
+      "id": "food-054",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я спрашиваю",
+      "en": "I like fish, but I don't like pork.",
+      "ru": "Я люблю рыбу, но не люблю свинину.",
+      "ipa": "/aɪ ˈlaɪk ˈfɪʃ bət aɪ ˈdoʊnt ˈlaɪk ˈpɔːrk/",
+      "ruPron": "ай ла́йк фи́ш, бат ай до́унт ла́йк по́рк.",
+      "speaker": "me"
+    },
+    {
+      "id": "food-055",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Я спрашиваю",
+      "en": "What is this made of?",
+      "ru": "Из чего это сделано?",
+      "ipa": "/ˈwʌt ɪz ˈðɪs ˈmeɪd əv/",
+      "ruPron": "уа́т из зи́с мэ́йд эв?",
+      "speaker": "me"
+    },
+    {
+      "id": "food-056",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Я спрашиваю",
+      "en": "Is it gluten-free?",
+      "ru": "Это без глютена?",
+      "ipa": "/ɪz ɪt ˈɡluːtən friː/",
+      "ruPron": "из ит глу́тн-фри?",
+      "speaker": "me"
+    },
+    {
+      "id": "food-057",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что мне скажут",
+      "en": "They're on sale today.",
+      "ru": "Сегодня они со скидкой.",
+      "ipa": "/ðer ɑːn ˈseɪl təˈdeɪ/",
+      "ruPron": "зэр он сэ́йл тэдэ́й.",
+      "speaker": "them"
+    },
+    {
+      "id": "food-058",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что мне скажут",
+      "en": "It's very sweet.",
+      "ru": "Он очень сладкий.",
+      "ipa": "/ɪts ˈveri ˈswiːt/",
+      "ruPron": "итс вэ́ри суи́т.",
+      "speaker": "them"
+    },
+    {
+      "id": "food-059",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Что мне скажут",
+      "en": "They're from Spain.",
+      "ru": "Они из Испании.",
+      "ipa": "/ðer frəm ˈspeɪn/",
+      "ruPron": "зэр фрэм спэ́йн.",
+      "speaker": "them"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "food-d1",
+      "title": "На рынке",
+      "roles": {
+        "me": "Покупатель",
+        "them": "Продавец"
+      },
+      "lines": [
+        {
+          "role": "me",
+          "en": "Hi! How much are the strawberries?",
+          "ru": "Здравствуйте! Сколько стоит клубника?",
+          "ipa": "/ˈhaɪ ˈhaʊ ˈmʌtʃ ɑːr ðə ˈstrɔːberiz/",
+          "ruPron": "ха́й! ха́у ма́ч ар зэ стро́бэриз?"
+        },
+        {
+          "role": "them",
+          "en": "Four euros a box. They're very sweet.",
+          "ru": "Четыре евро за коробку. Очень сладкая.",
+          "ipa": "/ˈfɔːr ˈjʊroʊz ə ˈbɑːks ðer ˈveri ˈswiːt/",
+          "ruPron": "фо́р ю́роуз э бо́кс. зэр вэ́ри суи́т."
+        },
+        {
+          "role": "me",
+          "en": "Are they local?",
+          "ru": "Она местная?",
+          "ipa": "/ɑːr ðeɪ ˈloʊkəl/",
+          "ruPron": "ар зэй ло́укл?"
+        },
+        {
+          "role": "them",
+          "en": "Yes, from a farm near here.",
+          "ru": "Да, с фермы недалеко отсюда.",
+          "ipa": "/ˈjes frəm ə ˈfɑːrm ˈnɪr ˈhɪr/",
+          "ruPron": "е́с, фрэм э фа́рм ни́р хи́р."
+        },
+        {
+          "role": "me",
+          "en": "Great. One box, please. And a kilo of carrots.",
+          "ru": "Отлично. Одну коробку, пожалуйста. И килограмм моркови.",
+          "ipa": "/ˈɡreɪt ˈwʌn ˈbɑːks ˈpliːz ənd ə ˈkiːloʊ əv ˈkærəts/",
+          "ruPron": "грэ́йт. уа́н бо́кс, пли́з. энд э ки́лоу эв кэ́рэтс."
+        },
+        {
+          "role": "them",
+          "en": "Anything else?",
+          "ru": "Что-нибудь ещё?",
+          "ipa": "/ˈeniθɪŋ ˈels/",
+          "ruPron": "э́нисинг э́лс?"
+        },
+        {
+          "role": "me",
+          "en": "No, thanks. How much is that?",
+          "ru": "Нет, спасибо. Сколько с меня?",
+          "ipa": "/ˈnoʊ ˈθæŋks ˈhaʊ ˈmʌtʃ ɪz ˈðæt/",
+          "ruPron": "но́у, сэ́нкс. ха́у ма́ч из зэ́т?"
+        },
+        {
+          "role": "them",
+          "en": "Five fifty, please.",
+          "ru": "Пять пятьдесят, пожалуйста.",
+          "ipa": "/ˈfaɪv ˈfɪfti ˈpliːz/",
+          "ruPron": "фа́йв фи́фти, пли́з."
+        }
+      ]
+    },
+    {
+      "id": "food-d2",
+      "title": "Где найти гречку?",
+      "roles": {
+        "me": "Покупатель",
+        "them": "Сотрудник магазина"
+      },
+      "lines": [
+        {
+          "role": "me",
+          "en": "Excuse me, do you have buckwheat?",
+          "ru": "Извините, у вас есть гречка?",
+          "ipa": "/ɪkˈskjuːz ˈmiː duː juː ˈhæv ˈbʌkwiːt/",
+          "ruPron": "икскью́з ми́, ду ю хэ́в ба́куит?"
+        },
+        {
+          "role": "them",
+          "en": "Buckwheat? Let me check.",
+          "ru": "Гречка? Сейчас проверю.",
+          "ipa": "/ˈbʌkwiːt ˈlet miː ˈtʃek/",
+          "ruPron": "ба́куит? лэ́т ми че́к."
+        },
+        {
+          "role": "them",
+          "en": "Yes, it's in the health food section, aisle nine.",
+          "ru": "Да, в отделе здорового питания, девятый ряд.",
+          "ipa": "/ˈjes ɪts ɪn ðə ˈhelθ ˈfuːd ˈsekʃən ˈaɪl ˈnaɪn/",
+          "ruPron": "е́с, итс ин зэ хэ́лс фу́д сэ́кшн, а́йл на́йн."
+        },
+        {
+          "role": "me",
+          "en": "Thank you. And where is the sour cream?",
+          "ru": "Спасибо. А где сметана?",
+          "ipa": "/ˈθæŋk juː ənd ˈwer ɪz ðə ˈsaʊər ˈkriːm/",
+          "ruPron": "сэ́нк ю. энд уэ́р из зэ са́уэр кри́м?"
+        },
+        {
+          "role": "them",
+          "en": "Dairy is at the back, next to the eggs.",
+          "ru": "Молочные продукты в конце зала, рядом с яйцами.",
+          "ipa": "/ˈderi ɪz ət ðə ˈbæk ˈnekst tə ði ˈeɡz/",
+          "ruPron": "дэ́ри из эт зэ бэ́к, нэ́кст ту зи э́гз."
+        },
+        {
+          "role": "me",
+          "en": "Do you have cottage cheese too?",
+          "ru": "А творог тоже есть?",
+          "ipa": "/duː juː ˈhæv ˈkɑːtɪdʒ ˈtʃiːz ˈtuː/",
+          "ruPron": "ду ю хэ́в ко́тидж чи́з ту́?"
+        },
+        {
+          "role": "them",
+          "en": "Yes, it's on the same shelf.",
+          "ru": "Да, на той же полке.",
+          "ipa": "/ˈjes ɪts ɑːn ðə ˈseɪm ˈʃelf/",
+          "ruPron": "е́с, итс он зэ сэ́йм ше́лф."
+        },
+        {
+          "role": "me",
+          "en": "Perfect, thanks!",
+          "ru": "Отлично, спасибо!",
+          "ipa": "/ˈpɝːfɪkt ˈθæŋks/",
+          "ruPron": "пёрфикт, сэ́нкс!"
+        }
+      ]
+    }
+  ]
+}

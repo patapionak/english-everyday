@@ -119,7 +119,7 @@ Notes:
 | dʒ (j) | дж | juice «джус», large «лардж» |
 | ʃ (sh) | ш | shop «шоп», sure «шур» |
 | ʒ | ж | usually «ю́жуэли» |
-| j (y) + vowel | е, ю, я, йо | yes «ес», you «ю», your «юр», yogurt «йо́гэрт» |
+| j (y) + vowel | е, ю, я, йо | yes «ес», you «ю», your «юр», yogurt «йо́угэрт» |
 | l | л (never ль) | bill «бил», milk «милк» |
 | t between vowels (flap) | т | water «уо́тэр», city «си́ти» |
 
