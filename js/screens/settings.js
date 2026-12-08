@@ -16,22 +16,6 @@ export default async function settingsScreen(el, _p, ctx) {
     h('div.setting' + (col ? '.col' : ''),
       h('span', { text: label }), control);
 
-  const sw = (key, extra) => {
-    const input = h('input.switch', {
-      type: 'checkbox',
-      role: 'switch',
-      onchange: () => {
-        if (extra && !extra(input.checked)) {
-          input.checked = !input.checked;
-          return;
-        }
-        setSetting(key, input.checked);
-      }
-    });
-    input.checked = !!s[key];
-    return input;
-  };
-
   const voiceInfo = h('p.hint');
   function describeVoice() {
     if (!supported) {
@@ -72,23 +56,6 @@ export default async function settingsScreen(el, _p, ctx) {
         voiceInfo)),
     h('p.hint', 'Если звука нет, проверьте, что на iPhone не ' +
       'включён беззвучный режим и громкость не на нуле.'),
-
-    h('h2', 'Транскрипция'),
-    h('div.panel',
-      row('Международная (IPA)', sw('showIpa', (on) => {
-        if (!on && !settings().showRuPron) {
-          toast('Оставьте хотя бы одну транскрипцию');
-          return false;
-        }
-        return true;
-      })),
-      row('Русскими буквами', sw('showRuPron', (on) => {
-        if (!on && !settings().showIpa) {
-          toast('Оставьте хотя бы одну транскрипцию');
-          return false;
-        }
-        return true;
-      }))),
 
     h('h2', 'Оформление'),
     h('div.panel',

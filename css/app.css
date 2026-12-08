@@ -449,10 +449,7 @@ h3 {
 .item .ru, .item .pron { font-size: var(--learn); }
 .item .alt { font-weight: 400; color: var(--muted); font-size: var(--learn); }
 .item .ru { margin-top: 2px; }
-.pron { margin-top: 4px; font-size: calc(15px * var(--fs)); color: var(--muted); }
-.pron .ipa, .pron .rp { display: block; }
-.pron .ipa { margin-bottom: 2px; }
-.pron .rp { color: var(--text); }
+.pron { margin-top: 2px; font-size: var(--learn); color: var(--text); }
 .item .note { margin-top: 4px; font-size: calc(17px * var(--fs)); color: var(--warn); }
 
 .tag {

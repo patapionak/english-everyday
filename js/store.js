@@ -5,8 +5,6 @@ const KEY = 'eel.v1';
 const DEFAULT_SETTINGS = {
   voice: 'us',        // 'us' | 'uk'
   rate: 'normal',     // 'normal' | 'slow'
-  showIpa: true,
-  showRuPron: true,
   theme: 'auto',      // 'auto' | 'light' | 'dark'
   fontSize: 'm',      // 'm' | 'l' | 'xl'
   listRu: true,       // topic list: show translation

@@ -77,17 +77,11 @@ export function altText(item) {
     .join('');
 }
 
-// IPA + Russian transcription, respecting settings.
-export function pron(obj, force = false) {
-  const s = settings();
-  const parts = [];
-  if (s.showIpa || force === 'all') {
-    parts.push(h('span.ipa', { text: obj.ipa }));
-  }
-  if (s.showRuPron || force === 'all' || !s.showIpa) {
-    parts.push(h('span.rp', { text: '«' + obj.ruPron + '»' }));
-  }
-  return h('div.pron', parts);
+// Russian-letter transcription, same size and colour as the
+// Russian translation. IPA stays in the data but is not shown:
+// the learners do not read it.
+export function pron(obj) {
+  return h('div.pron', h('span.rp', { text: '«' + obj.ruPron + '»' }));
 }
 
 export function speakerTag(item) {

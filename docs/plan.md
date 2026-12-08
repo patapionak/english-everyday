@@ -194,10 +194,15 @@ Bottom tab bar: **Главная · Повторить · Прогресс · Н
    повторению сегодня, серия дней, per-topic bars;
    «Сбросить прогресс» with confirmation.
 8. **Настройки** `#/settings` — голос (американский /
-   британский), скорость (обычная / медленная), показывать
-   IPA, показывать русскую транскрипцию, тема (как в
-   системе / светлая / тёмная), button «Проверить звук»,
+   британский), скорость (обычная / медленная), тема (как в
+   системе / светлая / тёмная), размер шрифта (обычный /
+   крупный / очень крупный), button «Проверить звук»,
    note if no English voice is installed.
+
+   Change after testing with learners: IPA is kept in the
+   data (and checked by the validator) but is not shown in
+   the app; only the Russian-letter transcription is shown,
+   at the same size as the Russian translation.
 
 ## Speech (iOS details)
 
