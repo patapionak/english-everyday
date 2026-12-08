@@ -1,0 +1,843 @@
+{
+  "id": "pharmacy",
+  "title": "Аптека",
+  "intro": "Жалобы, просьбы о лекарствах и то, что скажет фармацевт: как принимать лекарство.",
+  "items": [
+    {
+      "id": "pharmacy-001",
+      "type": "word",
+      "level": "A1",
+      "group": "Аптека и лекарства",
+      "en": "pharmacy",
+      "ru": "аптека",
+      "ipa": "/ˈfɑːrməsi/",
+      "ruPron": "фа́рмэси",
+      "alt": [
+        {
+          "en": "chemist's",
+          "tag": "брит."
+        },
+        {
+          "en": "drugstore",
+          "tag": "амер."
+        }
+      ]
+    },
+    {
+      "id": "pharmacy-002",
+      "type": "word",
+      "level": "A1",
+      "group": "Аптека и лекарства",
+      "en": "pharmacist",
+      "ru": "фармацевт",
+      "ipa": "/ˈfɑːrməsɪst/",
+      "ruPron": "фа́рмэсист"
+    },
+    {
+      "id": "pharmacy-003",
+      "type": "word",
+      "level": "A1",
+      "group": "Аптека и лекарства",
+      "en": "medicine",
+      "ru": "лекарство",
+      "ipa": "/ˈmedəsən/",
+      "ruPron": "мэ́дисн"
+    },
+    {
+      "id": "pharmacy-004",
+      "type": "word",
+      "level": "A1",
+      "group": "Аптека и лекарства",
+      "en": "prescription",
+      "ru": "рецепт",
+      "ipa": "/prɪˈskrɪpʃən/",
+      "ruPron": "прискри́пшн"
+    },
+    {
+      "id": "pharmacy-005",
+      "type": "word",
+      "level": "A1",
+      "group": "Аптека и лекарства",
+      "en": "pill",
+      "ru": "таблетка",
+      "ipa": "/ˈpɪl/",
+      "ruPron": "пи́л",
+      "alt": [
+        {
+          "en": "tablet"
+        }
+      ]
+    },
+    {
+      "id": "pharmacy-006",
+      "type": "word",
+      "level": "A1",
+      "group": "Аптека и лекарства",
+      "en": "painkiller",
+      "ru": "обезболивающее",
+      "ipa": "/ˈpeɪnkɪlər/",
+      "ruPron": "пэ́йнкилэр"
+    },
+    {
+      "id": "pharmacy-007",
+      "type": "word",
+      "level": "A2",
+      "group": "Аптека и лекарства",
+      "en": "cough syrup",
+      "ru": "сироп от кашля",
+      "ipa": "/ˈkɔːf ˌsɪrəp/",
+      "ruPron": "ко́ф си́рэп"
+    },
+    {
+      "id": "pharmacy-008",
+      "type": "word",
+      "level": "A2",
+      "group": "Аптека и лекарства",
+      "en": "eye drops",
+      "ru": "глазные капли",
+      "ipa": "/ˈaɪ drɑːps/",
+      "ruPron": "а́й дропс"
+    },
+    {
+      "id": "pharmacy-009",
+      "type": "word",
+      "level": "A1",
+      "group": "Аптека и лекарства",
+      "en": "cream",
+      "ru": "крем, мазь",
+      "ipa": "/ˈkriːm/",
+      "ruPron": "кри́м"
+    },
+    {
+      "id": "pharmacy-010",
+      "type": "word",
+      "level": "A2",
+      "group": "Аптека и лекарства",
+      "en": "band-aid",
+      "ru": "пластырь",
+      "ipa": "/ˈbændeɪd/",
+      "ruPron": "бэ́ндэйд",
+      "alt": [
+        {
+          "en": "plaster",
+          "tag": "брит."
+        }
+      ]
+    },
+    {
+      "id": "pharmacy-011",
+      "type": "word",
+      "level": "A2",
+      "group": "Аптека и лекарства",
+      "en": "thermometer",
+      "ru": "градусник",
+      "ipa": "/θərˈmɑːmɪtər/",
+      "ruPron": "сэрмо́митэр"
+    },
+    {
+      "id": "pharmacy-012",
+      "type": "word",
+      "level": "A1",
+      "group": "Аптека и лекарства",
+      "en": "vitamins",
+      "ru": "витамины",
+      "ipa": "/ˈvaɪtəmɪnz/",
+      "ruPron": "ва́йтэминз"
+    },
+    {
+      "id": "pharmacy-013",
+      "type": "word",
+      "level": "A2",
+      "group": "Аптека и лекарства",
+      "en": "dose",
+      "ru": "доза",
+      "ipa": "/ˈdoʊs/",
+      "ruPron": "до́ус"
+    },
+    {
+      "id": "pharmacy-014",
+      "type": "word",
+      "level": "A2",
+      "group": "Аптека и лекарства",
+      "en": "side effects",
+      "ru": "побочные эффекты",
+      "ipa": "/ˈsaɪd ɪˌfekts/",
+      "ruPron": "са́йд ифэ́ктс"
+    },
+    {
+      "id": "pharmacy-015",
+      "type": "word",
+      "level": "A1",
+      "group": "Жалобы",
+      "en": "headache",
+      "ru": "головная боль",
+      "ipa": "/ˈhedeɪk/",
+      "ruPron": "хэ́дэйк"
+    },
+    {
+      "id": "pharmacy-016",
+      "type": "word",
+      "level": "A1",
+      "group": "Жалобы",
+      "en": "sore throat",
+      "ru": "боль в горле",
+      "ipa": "/ˈsɔːr ˈθroʊt/",
+      "ruPron": "со́р сро́ут"
+    },
+    {
+      "id": "pharmacy-017",
+      "type": "word",
+      "level": "A1",
+      "group": "Жалобы",
+      "en": "cough",
+      "ru": "кашель",
+      "ipa": "/ˈkɔːf/",
+      "ruPron": "ко́ф"
+    },
+    {
+      "id": "pharmacy-018",
+      "type": "word",
+      "level": "A1",
+      "group": "Жалобы",
+      "en": "cold",
+      "ru": "простуда",
+      "ipa": "/ˈkoʊld/",
+      "ruPron": "ко́улд",
+      "note": "Также значит «холодный»."
+    },
+    {
+      "id": "pharmacy-019",
+      "type": "word",
+      "level": "A1",
+      "group": "Жалобы",
+      "en": "fever",
+      "ru": "температура, жар",
+      "ipa": "/ˈfiːvər/",
+      "ruPron": "фи́вэр",
+      "note": "В Великобритании чаще говорят high temperature."
+    },
+    {
+      "id": "pharmacy-020",
+      "type": "word",
+      "level": "A1",
+      "group": "Жалобы",
+      "en": "allergy",
+      "ru": "аллергия",
+      "ipa": "/ˈælərdʒi/",
+      "ruPron": "э́лэрджи"
+    },
+    {
+      "id": "pharmacy-021",
+      "type": "word",
+      "level": "A1",
+      "group": "Жалобы",
+      "en": "stomachache",
+      "ru": "боль в животе",
+      "ipa": "/ˈstʌməkeɪk/",
+      "ruPron": "ста́мэкэйк"
+    },
+    {
+      "id": "pharmacy-022",
+      "type": "word",
+      "level": "A1",
+      "group": "Жалобы",
+      "en": "runny nose",
+      "ru": "насморк",
+      "ipa": "/ˈrʌni ˈnoʊz/",
+      "ruPron": "ра́ни но́уз"
+    },
+    {
+      "id": "pharmacy-023",
+      "type": "word",
+      "level": "A2",
+      "group": "Жалобы",
+      "en": "rash",
+      "ru": "сыпь",
+      "ipa": "/ˈræʃ/",
+      "ruPron": "рэ́ш"
+    },
+    {
+      "id": "pharmacy-024",
+      "type": "word",
+      "level": "A1",
+      "group": "Жалобы",
+      "en": "toothache",
+      "ru": "зубная боль",
+      "ipa": "/ˈtuːθeɪk/",
+      "ruPron": "ту́сэйк"
+    },
+    {
+      "id": "pharmacy-025",
+      "type": "word",
+      "level": "A2",
+      "group": "Жалобы",
+      "en": "diarrhea",
+      "ru": "диарея",
+      "ipa": "/daɪəˈriːə/",
+      "ruPron": "дайэри́э",
+      "alt": [
+        {
+          "en": "diarrhoea",
+          "tag": "брит. написание"
+        }
+      ]
+    },
+    {
+      "id": "pharmacy-026",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я прошу",
+      "en": "Do you have something for a headache?",
+      "ru": "У вас есть что-нибудь от головной боли?",
+      "ipa": "/duː juː ˈhæv ˈsʌmθɪŋ fər ə ˈhedeɪk/",
+      "ruPron": "ду ю хэ́в са́мсинг фор э хэ́дэйк?",
+      "speaker": "me"
+    },
+    {
+      "id": "pharmacy-027",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я прошу",
+      "en": "I'd like something for a cough.",
+      "ru": "Мне нужно что-нибудь от кашля.",
+      "ipa": "/aɪd ˈlaɪk ˈsʌmθɪŋ fər ə ˈkɔːf/",
+      "ruPron": "айд ла́йк са́мсинг фор э ко́ф.",
+      "speaker": "me"
+    },
+    {
+      "id": "pharmacy-028",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я прошу",
+      "en": "I have a cold.",
+      "ru": "У меня простуда.",
+      "ipa": "/aɪ ˈhæv ə ˈkoʊld/",
+      "ruPron": "ай хэ́в э ко́улд.",
+      "speaker": "me"
+    },
+    {
+      "id": "pharmacy-029",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я прошу",
+      "en": "I have a sore throat.",
+      "ru": "У меня болит горло.",
+      "ipa": "/aɪ ˈhæv ə ˈsɔːr ˈθroʊt/",
+      "ruPron": "ай хэ́в э со́р сро́ут.",
+      "speaker": "me"
+    },
+    {
+      "id": "pharmacy-030",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я прошу",
+      "en": "I have a fever.",
+      "ru": "У меня температура.",
+      "ipa": "/aɪ ˈhæv ə ˈfiːvər/",
+      "ruPron": "ай хэ́в э фи́вэр.",
+      "speaker": "me"
+    },
+    {
+      "id": "pharmacy-031",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я прошу",
+      "en": "It hurts here.",
+      "ru": "Здесь болит.",
+      "ipa": "/ɪt ˈhɝːts ˈhɪr/",
+      "ruPron": "ит хёртс хи́р.",
+      "speaker": "me"
+    },
+    {
+      "id": "pharmacy-032",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Я прошу",
+      "en": "I'm allergic to penicillin.",
+      "ru": "У меня аллергия на пенициллин.",
+      "ipa": "/aɪm əˈlɝːdʒɪk tə penɪˈsɪlɪn/",
+      "ruPron": "айм элёрджик ту пэниси́лин.",
+      "speaker": "me"
+    },
+    {
+      "id": "pharmacy-033",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я прошу",
+      "en": "Do I need a prescription?",
+      "ru": "Мне нужен рецепт?",
+      "ipa": "/duː aɪ ˈniːd ə prɪˈskrɪpʃən/",
+      "ruPron": "ду ай ни́д э прискри́пшн?",
+      "speaker": "me"
+    },
+    {
+      "id": "pharmacy-034",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я прошу",
+      "en": "How often should I take it?",
+      "ru": "Как часто это принимать?",
+      "ipa": "/ˈhaʊ ˈɔːfən ʃəd aɪ ˈteɪk ɪt/",
+      "ruPron": "ха́у о́фн шуд ай тэ́йк ит?",
+      "speaker": "me"
+    },
+    {
+      "id": "pharmacy-035",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я прошу",
+      "en": "Can I take it with food?",
+      "ru": "Можно принимать во время еды?",
+      "ipa": "/kən aɪ ˈteɪk ɪt wɪð ˈfuːd/",
+      "ruPron": "кэн ай тэ́йк ит уиз фу́д?",
+      "speaker": "me"
+    },
+    {
+      "id": "pharmacy-036",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я прошу",
+      "en": "Is it safe for children?",
+      "ru": "Это безопасно для детей?",
+      "ipa": "/ɪz ɪt ˈseɪf fər ˈtʃɪldrən/",
+      "ruPron": "из ит сэ́йф фор чи́лдрэн?",
+      "speaker": "me"
+    },
+    {
+      "id": "pharmacy-037",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Я прошу",
+      "en": "I'm pregnant.",
+      "ru": "Я беременна.",
+      "ipa": "/aɪm ˈpreɡnənt/",
+      "ruPron": "айм прэ́гнэнт.",
+      "speaker": "me"
+    },
+    {
+      "id": "pharmacy-038",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я прошу",
+      "en": "Do you have a cheaper one?",
+      "ru": "У вас есть подешевле?",
+      "ipa": "/duː juː ˈhæv ə ˈtʃiːpər ˈwʌn/",
+      "ruPron": "ду ю хэ́в э чи́пэр уа́н?",
+      "speaker": "me"
+    },
+    {
+      "id": "pharmacy-039",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я прошу",
+      "en": "How much is it?",
+      "ru": "Сколько это стоит?",
+      "ipa": "/ˈhaʊ ˈmʌtʃ ɪz ɪt/",
+      "ruPron": "ха́у ма́ч из ит?",
+      "speaker": "me"
+    },
+    {
+      "id": "pharmacy-040",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Я прошу",
+      "en": "Is there a pharmacy near here?",
+      "ru": "Здесь рядом есть аптека?",
+      "ipa": "/ɪz ðer ə ˈfɑːrməsi ˈnɪr ˈhɪr/",
+      "ruPron": "из зэр э фа́рмэси ни́р хи́р?",
+      "speaker": "me"
+    },
+    {
+      "id": "pharmacy-041",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажут в аптеке",
+      "en": "Can I help you?",
+      "ru": "Чем могу помочь?",
+      "ipa": "/kən aɪ ˈhelp juː/",
+      "ruPron": "кэн ай хэ́лп ю?",
+      "speaker": "them"
+    },
+    {
+      "id": "pharmacy-042",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажут в аптеке",
+      "en": "Do you have a prescription?",
+      "ru": "У вас есть рецепт?",
+      "ipa": "/duː juː ˈhæv ə prɪˈskrɪpʃən/",
+      "ruPron": "ду ю хэ́в э прискри́пшн?",
+      "speaker": "them"
+    },
+    {
+      "id": "pharmacy-043",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажут в аптеке",
+      "en": "You need a prescription for this.",
+      "ru": "Для этого нужен рецепт.",
+      "ipa": "/juː ˈniːd ə prɪˈskrɪpʃən fər ˈðɪs/",
+      "ruPron": "ю ни́д э прискри́пшн фор зи́с.",
+      "speaker": "them"
+    },
+    {
+      "id": "pharmacy-044",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Что скажут в аптеке",
+      "en": "Are you allergic to anything?",
+      "ru": "У вас есть на что-нибудь аллергия?",
+      "ipa": "/ɑːr juː əˈlɝːdʒɪk tə ˈeniθɪŋ/",
+      "ruPron": "ар ю элёрджик ту э́нисинг?",
+      "speaker": "them"
+    },
+    {
+      "id": "pharmacy-045",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Что скажут в аптеке",
+      "en": "Are you taking any other medicine?",
+      "ru": "Вы принимаете другие лекарства?",
+      "ipa": "/ɑːr juː ˈteɪkɪŋ ˈeni ˈʌðər ˈmedəsən/",
+      "ruPron": "ар ю тэ́йкинг э́ни а́зэр мэ́дисн?",
+      "speaker": "them"
+    },
+    {
+      "id": "pharmacy-046",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажут в аптеке",
+      "en": "Would you like a bag?",
+      "ru": "Вам нужен пакет?",
+      "ipa": "/wʊd juː ˈlaɪk ə ˈbæɡ/",
+      "ruPron": "вуд ю ла́йк э бэ́г?",
+      "speaker": "them"
+    },
+    {
+      "id": "pharmacy-047",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Что скажут в аптеке",
+      "en": "That's eight fifty.",
+      "ru": "С вас восемь пятьдесят.",
+      "ipa": "/ðæts ˈeɪt ˈfɪfti/",
+      "ruPron": "зэтс э́йт фи́фти.",
+      "speaker": "them",
+      "note": "Цены часто называют без слова «евро/доллар»: eight fifty = 8,50."
+    },
+    {
+      "id": "pharmacy-048",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Как принимать лекарство",
+      "en": "Take one tablet twice a day.",
+      "ru": "Принимайте по одной таблетке два раза в день.",
+      "ipa": "/ˈteɪk ˈwʌn ˈtæblət ˈtwaɪs ə ˈdeɪ/",
+      "ruPron": "тэ́йк уа́н тэ́блэт туа́йс э дэ́й.",
+      "speaker": "them"
+    },
+    {
+      "id": "pharmacy-049",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Как принимать лекарство",
+      "en": "Take it after meals.",
+      "ru": "Принимайте после еды.",
+      "ipa": "/ˈteɪk ɪt ˈæftər ˈmiːlz/",
+      "ruPron": "тэ́йк ит э́фтэр ми́лз.",
+      "speaker": "them"
+    },
+    {
+      "id": "pharmacy-050",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Как принимать лекарство",
+      "en": "Take it before bed.",
+      "ru": "Принимайте перед сном.",
+      "ipa": "/ˈteɪk ɪt bɪˈfɔːr ˈbed/",
+      "ruPron": "тэ́йк ит бифо́р бэ́д.",
+      "speaker": "them"
+    },
+    {
+      "id": "pharmacy-051",
+      "type": "phrase",
+      "level": "A1",
+      "group": "Как принимать лекарство",
+      "en": "Every eight hours.",
+      "ru": "Каждые восемь часов.",
+      "ipa": "/ˈevri ˈeɪt ˈaʊərz/",
+      "ruPron": "э́ври э́йт а́уэрз.",
+      "speaker": "them"
+    },
+    {
+      "id": "pharmacy-052",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Как принимать лекарство",
+      "en": "Don't take more than six a day.",
+      "ru": "Не принимайте больше шести в день.",
+      "ipa": "/ˈdoʊnt ˈteɪk ˈmɔːr ðən ˈsɪks ə ˈdeɪ/",
+      "ruPron": "до́унт тэ́йк мо́р зэн си́кс э дэ́й.",
+      "speaker": "them"
+    },
+    {
+      "id": "pharmacy-053",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Как принимать лекарство",
+      "en": "It may make you sleepy.",
+      "ru": "Может вызывать сонливость.",
+      "ipa": "/ɪt meɪ ˈmeɪk juː ˈsliːpi/",
+      "ruPron": "ит мэй мэ́йк ю сли́пи.",
+      "speaker": "them"
+    },
+    {
+      "id": "pharmacy-054",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Как принимать лекарство",
+      "en": "Don't drink alcohol with it.",
+      "ru": "Не пейте с ним алкоголь.",
+      "ipa": "/ˈdoʊnt ˈdrɪŋk ˈælkəhɔːl wɪð ɪt/",
+      "ruPron": "до́унт дри́нк э́лкэхол уиз ит.",
+      "speaker": "them"
+    },
+    {
+      "id": "pharmacy-055",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Как принимать лекарство",
+      "en": "Shake well before use.",
+      "ru": "Перед применением взбалтывать.",
+      "ipa": "/ˈʃeɪk ˈwel bɪˈfɔːr ˈjuːs/",
+      "ruPron": "ше́йк уэ́л бифо́р ю́с.",
+      "speaker": "them",
+      "note": "Так пишут на сиропах и каплях."
+    },
+    {
+      "id": "pharmacy-056",
+      "type": "phrase",
+      "level": "A2",
+      "group": "Как принимать лекарство",
+      "en": "If it doesn't get better, see a doctor.",
+      "ru": "Если не станет лучше, обратитесь к врачу.",
+      "ipa": "/ɪf ɪt ˈdʌzənt ɡet ˈbetər ˈsiː ə ˈdɑːktər/",
+      "ruPron": "иф ит да́зэнт гэт бэ́тэр, си́ э до́ктэр.",
+      "speaker": "them"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "pharmacy-d1",
+      "title": "Простуда",
+      "roles": {
+        "me": "Покупатель",
+        "them": "Фармацевт"
+      },
+      "lines": [
+        {
+          "role": "them",
+          "en": "Hi, can I help you?",
+          "ru": "Здравствуйте, чем могу помочь?",
+          "ipa": "/ˈhaɪ kən aɪ ˈhelp juː/",
+          "ruPron": "ха́й, кэн ай хэ́лп ю?"
+        },
+        {
+          "role": "me",
+          "en": "Hi. I have a cold and a sore throat.",
+          "ru": "Здравствуйте. У меня простуда и болит горло.",
+          "ipa": "/ˈhaɪ aɪ ˈhæv ə ˈkoʊld ənd ə ˈsɔːr ˈθroʊt/",
+          "ruPron": "ха́й. ай хэ́в э ко́улд энд э со́р сро́ут."
+        },
+        {
+          "role": "them",
+          "en": "Do you have a fever?",
+          "ru": "У вас есть температура?",
+          "ipa": "/duː juː ˈhæv ə ˈfiːvər/",
+          "ruPron": "ду ю хэ́в э фи́вэр?"
+        },
+        {
+          "role": "me",
+          "en": "No, I don't.",
+          "ru": "Нет.",
+          "ipa": "/ˈnoʊ aɪ ˈdoʊnt/",
+          "ruPron": "но́у, ай до́унт."
+        },
+        {
+          "role": "them",
+          "en": "Are you allergic to anything?",
+          "ru": "У вас есть на что-нибудь аллергия?",
+          "ipa": "/ɑːr juː əˈlɝːdʒɪk tə ˈeniθɪŋ/",
+          "ruPron": "ар ю элёрджик ту э́нисинг?"
+        },
+        {
+          "role": "me",
+          "en": "No.",
+          "ru": "Нет.",
+          "ipa": "/ˈnoʊ/",
+          "ruPron": "но́у."
+        },
+        {
+          "role": "them",
+          "en": "Try this spray. Use it three times a day.",
+          "ru": "Попробуйте этот спрей. Используйте три раза в день.",
+          "ipa": "/ˈtraɪ ðɪs ˈspreɪ ˈjuːz ɪt ˈθriː ˈtaɪmz ə ˈdeɪ/",
+          "ruPron": "тра́й зис спрэ́й. ю́з ит сри́ та́ймз э дэ́й."
+        },
+        {
+          "role": "me",
+          "en": "Thank you. How much is it?",
+          "ru": "Спасибо. Сколько это стоит?",
+          "ipa": "/ˈθæŋk juː ˈhaʊ ˈmʌtʃ ɪz ɪt/",
+          "ruPron": "сэ́нк ю. ха́у ма́ч из ит?"
+        },
+        {
+          "role": "them",
+          "en": "It's seven ninety.",
+          "ru": "Семь девяносто.",
+          "ipa": "/ɪts ˈsevən ˈnaɪnti/",
+          "ruPron": "итс сэ́вн на́йнти."
+        },
+        {
+          "role": "me",
+          "en": "Here you are.",
+          "ru": "Вот, пожалуйста.",
+          "ipa": "/ˈhɪr juː ˈɑːr/",
+          "ruPron": "хи́р ю а́р."
+        }
+      ]
+    },
+    {
+      "id": "pharmacy-d2",
+      "title": "Нужен рецепт",
+      "roles": {
+        "me": "Покупатель",
+        "them": "Фармацевт"
+      },
+      "lines": [
+        {
+          "role": "me",
+          "en": "Excuse me, do you have antibiotics?",
+          "ru": "Извините, у вас есть антибиотики?",
+          "ipa": "/ɪkˈskjuːz ˈmiː duː juː ˈhæv æntibaɪˈɑːtɪks/",
+          "ruPron": "икскью́з ми́, ду ю хэ́в энтибайо́тикс?"
+        },
+        {
+          "role": "them",
+          "en": "Yes, but you need a prescription.",
+          "ru": "Да, но нужен рецепт.",
+          "ipa": "/ˈjes bət juː ˈniːd ə prɪˈskrɪpʃən/",
+          "ruPron": "е́с, бат ю ни́д э прискри́пшн."
+        },
+        {
+          "role": "me",
+          "en": "I don't have one.",
+          "ru": "У меня его нет.",
+          "ipa": "/aɪ ˈdoʊnt ˈhæv wʌn/",
+          "ruPron": "ай до́унт хэ́в уан."
+        },
+        {
+          "role": "them",
+          "en": "Then you need to see a doctor first.",
+          "ru": "Тогда сначала нужно сходить к врачу.",
+          "ipa": "/ˈðen juː ˈniːd tə ˈsiː ə ˈdɑːktər ˈfɝːst/",
+          "ruPron": "зэ́н ю ни́д ту си́ э до́ктэр фёрст."
+        },
+        {
+          "role": "me",
+          "en": "OK. Can you give me something for the pain?",
+          "ru": "Хорошо. Можете дать что-нибудь от боли?",
+          "ipa": "/oʊˈkeɪ kən juː ˈɡɪv miː ˈsʌmθɪŋ fər ðə ˈpeɪn/",
+          "ruPron": "оукэ́й. кэн ю ги́в ми са́мсинг фор зэ пэ́йн?"
+        },
+        {
+          "role": "them",
+          "en": "Yes. This is ibuprofen.",
+          "ru": "Да. Вот ибупрофен.",
+          "ipa": "/ˈjes ˈðɪs ɪz aɪbjuːˈproʊfən/",
+          "ruPron": "е́с. зи́с из айбьюпро́уфн."
+        },
+        {
+          "role": "them",
+          "en": "Take one tablet every six hours with food.",
+          "ru": "Принимайте по одной таблетке каждые шесть часов во время еды.",
+          "ipa": "/ˈteɪk ˈwʌn ˈtæblət ˈevri ˈsɪks ˈaʊərz wɪð ˈfuːd/",
+          "ruPron": "тэ́йк уа́н тэ́блэт э́ври си́кс а́уэрз уиз фу́д."
+        },
+        {
+          "role": "me",
+          "en": "Got it. Thank you very much.",
+          "ru": "Понятно. Большое спасибо.",
+          "ipa": "/ˈɡɑːt ɪt ˈθæŋk juː ˈveri ˈmʌtʃ/",
+          "ruPron": "го́т ит. сэ́нк ю вэ́ри ма́ч."
+        }
+      ]
+    },
+    {
+      "id": "pharmacy-d3",
+      "title": "Аллергия",
+      "roles": {
+        "me": "Покупатель",
+        "them": "Фармацевт"
+      },
+      "lines": [
+        {
+          "role": "me",
+          "en": "Hello. I think I have an allergy.",
+          "ru": "Здравствуйте. Кажется, у меня аллергия.",
+          "ipa": "/həˈloʊ aɪ ˈθɪŋk aɪ ˈhæv ən ˈælərdʒi/",
+          "ruPron": "хэло́у. ай си́нк ай хэ́в эн э́лэрджи."
+        },
+        {
+          "role": "them",
+          "en": "What are your symptoms?",
+          "ru": "Какие у вас симптомы?",
+          "ipa": "/ˈwʌt ɑːr jər ˈsɪmptəmz/",
+          "ruPron": "уа́т ар юр си́мптэмз?"
+        },
+        {
+          "role": "me",
+          "en": "I have a rash and itchy eyes.",
+          "ru": "У меня сыпь, и чешутся глаза.",
+          "ipa": "/aɪ ˈhæv ə ˈræʃ ənd ˈɪtʃi ˈaɪz/",
+          "ruPron": "ай хэ́в э рэ́ш энд и́чи а́йз."
+        },
+        {
+          "role": "them",
+          "en": "Did you eat something new?",
+          "ru": "Вы ели что-нибудь новое?",
+          "ipa": "/dɪd juː ˈiːt ˈsʌmθɪŋ ˈnuː/",
+          "ruPron": "дид ю и́т са́мсинг ну́?"
+        },
+        {
+          "role": "me",
+          "en": "Maybe. I'm not sure.",
+          "ru": "Может быть. Не уверен.",
+          "ipa": "/ˈmeɪbi aɪm ˈnɑːt ˈʃʊr/",
+          "ruPron": "мэ́йби. айм но́т шу́р."
+        },
+        {
+          "role": "them",
+          "en": "These allergy tablets can help. Take one a day.",
+          "ru": "Эти таблетки от аллергии помогут. Одна в день.",
+          "ipa": "/ˈðiːz ˈælərdʒi ˈtæbləts kən ˈhelp ˈteɪk ˈwʌn ə ˈdeɪ/",
+          "ruPron": "зи́з э́лэрджи тэ́блэтс кэн хэ́лп. тэ́йк уа́н э дэ́й."
+        },
+        {
+          "role": "me",
+          "en": "Will they make me sleepy?",
+          "ru": "От них будет клонить в сон?",
+          "ipa": "/wɪl ðeɪ ˈmeɪk miː ˈsliːpi/",
+          "ruPron": "уил зэй мэ́йк ми сли́пи?"
+        },
+        {
+          "role": "them",
+          "en": "No, these don't. But if it gets worse, see a doctor.",
+          "ru": "Нет, от этих не будет. Но если станет хуже, идите к врачу.",
+          "ipa": "/ˈnoʊ ˈðiːz ˈdoʊnt bət ɪf ɪt ˈɡets ˈwɝːs ˈsiː ə ˈdɑːktər/",
+          "ruPron": "но́у, зи́з до́унт. бат иф ит гэ́тс уёрс, си́ э до́ктэр."
+        }
+      ]
+    }
+  ]
+}

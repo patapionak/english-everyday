@@ -26,16 +26,15 @@
 │   └── app.css             all styles, light/dark via variables
 ├── js/
 │   ├── main.js             start-up, router, tab bar
-│   ├── i18n.js             every Russian UI string in one place
 │   ├── data.js             loads topics + content JSON, search index
 │   ├── store.js            progress/settings in localStorage
 │   ├── srs.js              spaced repetition (SM-2 lite)
 │   ├── speech.js           speechSynthesis wrapper with iOS fixes
-│   ├── ui.js               small DOM helpers, item card, toggles
+│   ├── ui.js               small DOM helpers, toggles, dialogs
+│   ├── item.js             one word/phrase row
 │   └── screens/
 │       ├── home.js         Главная
 │       ├── topic.js        Тема → Слова / Фразы / Диалоги
-│       ├── search.js       Поиск
 │       ├── cards.js        Карточки
 │       ├── quiz.js         Тесты
 │       ├── dialogue.js     Диалог (чтение и роли)
@@ -176,8 +175,9 @@ Bottom tab bar: **Главная · Повторить · Прогресс · Н
    «Тест» for this topic; list items show en, ru, IPA,
    ruPron, a speaker button, a «я говорю / мне скажут» tag
    on phrases; toggles «Перевод» and «Транскрипция».
-3. **Поиск** `#/search` — searches en and ru in all topics
-   (case- and accent-insensitive), results grouped by topic.
+3. **Поиск** — the search field on Главная searches en and ru
+   in all topics (case- and accent-insensitive), results
+   grouped by topic.
 4. **Карточки** `#/cards/pharmacy` or `#/cards/due` — choose
    «Английский → русский» or «Русский → английский»; front,
    tap «Показать ответ», then «Не знаю / Трудно / Знаю»;

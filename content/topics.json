@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "topics": [
+    {
+      "id": "basics",
+      "title": "Базовые фразы и общение",
+      "icon": "💬",
+      "file": "basics.json"
+    },
+    {
+      "id": "grocery",
+      "title": "Продуктовый магазин",
+      "icon": "🛒",
+      "file": "grocery.json"
+    },
+    {
+      "id": "pharmacy",
+      "title": "Аптека",
+      "icon": "💊",
+      "file": "pharmacy.json"
+    },
+    {
+      "id": "cafe",
+      "title": "Кафе и ресторан",
+      "icon": "☕",
+      "file": "cafe.json"
+    },
+    {
+      "id": "transport",
+      "title": "Транспорт и дорога",
+      "icon": "🚌",
+      "file": "transport.json"
+    },
+    {
+      "id": "home-services",
+      "title": "Жильё и услуги",
+      "icon": "🏠",
+      "file": "home-services.json"
+    },
+    {
+      "id": "doctor",
+      "title": "Врач и экстренные ситуации",
+      "icon": "🚑",
+      "file": "doctor.json"
+    }
+  ]
+}

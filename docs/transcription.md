@@ -39,14 +39,20 @@ the parts that can be checked automatically (see the end).
   marked, even if it has one syllable: «би́л», «ба́с».
 - **Compounds** said like one word (bus stop, ice cream,
   credit card, post office) get **one** mark, on the stressed
-  part: «ба́с стоп», «а́йс крим».
+  part: «ба́с стоп», «а́йс крим». If the second part has two
+  or more syllables, it keeps its own mark, and the IPA puts
+  `ˌ` before that part's stressed syllable: cough syrup
+  /ˈkɔːf ˌsɪrəp/ «ко́ф си́рэп», side effects /ˈsaɪd ɪˌfekts/
+  «са́йд ифэ́ктс».
+- Otherwise `ˌ` is not used: a word gets only its main
+  stress (information /ɪnfərˈmeɪʃən/).
 - **ё is always stressed** and counts as the mark; write no
   extra accent on it. Write ё only in a stressed syllable;
   unstressed, use э.
 - **IPA uses the same rule**: `ˈ` before the stressed syllable
-  of every marked word. So the number of `ˈ` in `ipa` equals
-  the number of stress marks in `ruPron`; the validation
-  script checks this.
+  of every marked word. So the number of `ˈ` and `ˌ` in `ipa`
+  equals the number of stress marks in `ruPron`; the
+  validation script checks this.
 
 ## 3. Vowels (General American)
 
@@ -106,13 +112,14 @@ Notes:
 | th in *thank* θ | с | thank «сэнк», three «сри» |
 | th in *the* ð | з | the «зэ», this «зис» |
 | w before a vowel | у | where «уэр», water «уо́тэр», twenty «туэ́нти» |
+| w before the oo sound (ʊ, uː) | в | would «вуд», woman «ву́мэн» |
 | h | х | help «хэлп», how «хау» |
 | ŋ (ng) | нг; before k/g: н | morning «мо́рнинг», thank «сэнк» |
 | tʃ (ch) | ч | cheese «чиз», check «чек» |
 | dʒ (j) | дж | juice «джус», large «лардж» |
 | ʃ (sh) | ш | shop «шоп», sure «шур» |
 | ʒ | ж | usually «ю́жуэли» |
-| j (y) + vowel | е, ю, я, йо | yes «ес», you «ю», your «ёр», yogurt «йо́гэрт» |
+| j (y) + vowel | е, ю, я, йо | yes «ес», you «ю», your «юр», yogurt «йо́гэрт» |
 | l | л (never ль) | bill «бил», milk «милк» |
 | t between vowels (flap) | т | water «уо́тэр», city «си́ти» |
 
@@ -140,7 +147,7 @@ In phrases these words use their usual weak, unstressed form:
 | for | фор |
 | from | фрэм |
 | some | сэм |
-| you / your | ю / ёр |
+| you / your | ю / юр |
 | are | ар |
 | have (helper verb) | хэв |
 
@@ -169,10 +176,11 @@ Contractions are written as spoken: I'm «айм», don't
   has exactly one acute accent or one ё.
 - No word has more than one stress mark.
 - A single-word item is marked.
-- The common function words above (зэ, э, ай, ю, из, кэн, ту
-  …) carry no mark.
-- The number of `ˈ` in `ipa` equals the number of stress marks
-  in `ruPron`.
+- A stressed one-syllable word that looks like a function word
+  (зэ, ай, ю, из, кэн, ит …) is listed as a **warning**: it is
+  fine for *eye* «а́й» or *eat* «и́т», wrong for *I* or *it*.
+- The number of `ˈ` and `ˌ` in `ipa` equals the number of
+  stress marks in `ruPron`.
 
 The script cannot tell a content word from a function word
 in general, so that part is also checked by eye in stage 5.
