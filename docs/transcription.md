@@ -1,0 +1,159 @@
+# Russian pronunciation transcription: style guide
+
+This guide defines how the `ruPron` field is written. Every item
+and every dialogue line follows it. The validation script checks
+the parts that can be checked automatically (see the end).
+
+## 1. Principles
+
+1. **Reference accent: General American** (the default en-US
+   voice). IPA and `ruPron` always describe the same accent.
+2. **Closest Russian letters only.** No invented symbols, no
+   Latin letters, no ъ/ь tricks, no apostrophes.
+3. **Readable first.** A learner should be able to read the
+   line aloud at first sight. When precision and readability
+   conflict, readability wins, as long as a native speaker
+   would still understand the result.
+4. **Phrases are written as spoken**: weak forms, natural
+   rhythm, but each English word stays a separate Russian
+   word (no merging), so the learner can match the two.
+5. Punctuation of the English (`?`, `!`, `,`) is copied.
+   `ruPron` is all lower-case.
+
+## 2. Stress
+
+- Stress is marked with an **acute accent** (combining U+0301)
+  on the stressed vowel: «фа́рмэси».
+- **One-syllable words get no mark**: «бил», «плиз».
+- **Every word of two or more syllables gets exactly one
+  mark**: «до́ктэр», «прискри́пшн».
+- **ё is always stressed** and needs no extra accent. Write ё
+  only in a stressed syllable; unstressed, use э.
+- **Compounds and fixed two-word units** that are pronounced
+  like one word (bus stop, thank you, ice cream, credit card,
+  post office) get **one** mark, on the stressed part, even if
+  both parts are one syllable: «ба́с стоп», «сэ́нк ю»,
+  «а́йс крим». The IPA marks the same syllable.
+- IPA follows the same logic: `ˈ` before the stressed syllable
+  of every multi-syllable word and of compounds; no mark on
+  one-syllable words in a phrase.
+
+## 3. Vowels (General American)
+
+| Sound | IPA | Russian | Examples |
+|---|---|---|---|
+| short a (cat) | æ | э | thank «сэнк», have «хэв», bag «бэг» |
+| e (bed) | e | э | ten «тэн», help «хэлп», egg «эг» |
+| i (sit), ee (see) | ɪ, iː | и | is «из», bill «бил», please «плиз» |
+| u (book), oo (food) | ʊ, uː | у | good «гуд», food «фуд» |
+| u (cup) | ʌ | а | bus «бас», cup «кап», money «ма́ни» |
+| a (father, car) | ɑː | а | car «кар», pharmacy «фа́рмэси» |
+| o (stop, hot) | ɑː | о | stop «стоп», doctor «до́ктэр», hot «хот» |
+| aw (call, water) | ɔː | о | call «кол», water «уо́тэр» |
+| schwa | ə | э | the «зэ», a «э», pharmacy «фа́рмэси» |
+| er (bird, nurse) | ɝː / ɚ | ёр stressed, эр unstressed | nurse «нёрс», first «фёрст», doctor «до́ктэр» |
+
+Notes:
+
+- GA uses /ɑː/ in both *father* and *stop*. We write «а» when
+  the English spelling has **a** and «о» when it has **o**.
+  This is what learners expect, and it is understood in every
+  accent.
+- Vowel length (iː vs ɪ, uː vs ʊ) is not shown.
+- Schwa before a final **n** or **l** after a consonant is
+  dropped when that is how it is spoken: -tion «шн»
+  (prescription «прискри́пшн»), -ble «бл» (table «тэ́йбл»),
+  apple «э́пл». Elsewhere schwa is «э».
+
+### Diphthongs
+
+| IPA | Russian | Examples |
+|---|---|---|
+| eɪ | эй | day «дэй», name «нэйм» |
+| aɪ | ай | I «ай», time «тайм» |
+| ɔɪ | ой | boy «бой» |
+| aʊ | ау | how «хау», now «нау» |
+| oʊ | оу | no «ноу», go «гоу», cold «коулд» |
+
+### Vowel + r (GA is rhotic: r is always written)
+
+| IPA | Russian | Examples |
+|---|---|---|
+| ɪr | ир | here «хир», near «нир» |
+| er | эр | where «уэр», there «зэр», hair «хэр» |
+| ɑːr | ар | car «кар», card «кард» |
+| ɔːr | ор | four «фор», morning «мо́рнинг» |
+| ʊr | ур | sure «шур», tour «тур» |
+| aɪr | айр | fire «файр» |
+
+## 4. Consonants
+
+| Sound | Russian | Examples |
+|---|---|---|
+| th in *thank* θ | с | thank «сэнк», three «сри» |
+| th in *the* ð | з | the «зэ», this «зис» |
+| w before a vowel | у | where «уэр», water «уо́тэр», twenty «туэ́нти» |
+| h | х | help «хэлп», how «хау» |
+| ŋ (ng) | нг; before k/g: н | morning «мо́рнинг», thank «сэнк» |
+| tʃ (ch) | ч | cheese «чиз», check «чек» |
+| dʒ (j) | дж | juice «джус», large «лардж» |
+| ʃ (sh) | ш | shop «шоп», sure «шур» |
+| ʒ | ж | usually «ю́жуэли» |
+| j (y) + vowel | е, ю, я, йо | yes «ес», you «ю», your «ёр», yogurt «йо́гэрт» |
+| l | л (never ль) | bill «бил», milk «милк» |
+| t between vowels (flap) | т | water «уо́тэр», city «си́ти» |
+
+- Consonants after which a Russian reader would soften
+  (т, д, н, л, с, з, р before е) use **э**, not е:
+  «тэн», not «тен». Exception: after ч and ш, use е
+  («чек», «шеф»).
+- Final voiced consonants are written as voiced (bag «бэг»,
+  need «нид»); English does not devoice them.
+- Double letters in English are single in Russian
+  (dinner «ди́нэр», bill «бил»).
+
+## 5. Weak forms in phrases
+
+In phrases these words use their usual weak, unstressed form:
+
+| Word | Weak form |
+|---|---|
+| a / an | э / эн |
+| the | зэ (before a vowel sound: зи) |
+| can (not at the end) | кэн |
+| and | энд |
+| of | эв |
+| to | ту |
+| for | фор |
+| from | фрэм |
+| some | сэм |
+| you / your | ю / ёр |
+| are | ар |
+| have (helper verb) | хэв |
+
+Contractions are written as spoken: I'm «айм», don't
+«доунт», I'd like «айд лайк», it's «итс».
+
+## 6. Calibration examples
+
+| English | IPA | По-русски | Перевод |
+|---|---|---|---|
+| Thank you | /ˈθæŋk juː/ | сэ́нк ю | Спасибо |
+| pharmacy | /ˈfɑːrməsi/ | фа́рмэси | аптека |
+| Where is the bus stop? | /wer ɪz ðə ˈbʌs stɑːp/ | уэр из зэ ба́с стоп? | Где автобусная остановка? |
+| Can I have the bill, please? | /kən aɪ hæv ðə bɪl pliːz/ | кэн ай хэв зэ бил, плиз? | Можно счёт, пожалуйста? |
+| Do I need a prescription? | /duː aɪ niːd ə prɪˈskrɪpʃən/ | ду ай нид э прискри́пшн? | Мне нужен рецепт? |
+| headache | /ˈhedeɪk/ | хэ́дэйк | головная боль |
+
+## 7. What the validation script checks
+
+- `ruPron` contains only Cyrillic letters, spaces,
+  the combining acute, and `? ! , . -`.
+- Every word with **two or more vowel groups** (a run of
+  vowel letters counts as one group, so «уэр», «ноу» are one)
+  has exactly one acute accent or one ё.
+- No word has more than one stress mark.
+- An accent on a one-syllable word is allowed (compounds such
+  as «ба́с стоп»), but the script lists every such case as a
+  warning so it can be reviewed by eye.
+- `ipa` starts and ends with `/`.
