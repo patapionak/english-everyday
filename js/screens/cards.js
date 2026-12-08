@@ -124,6 +124,7 @@ export default async function cards(el, [scope], ctx) {
           b('no', 'Не знаю', 0),
           b('hard', 'Трудно', 1),
           b('yes', 'Знаю', 2)));
+        controls.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       }
 
       function answer(g) {

@@ -157,4 +157,4 @@ export function applyTheme() {
   root.style.setProperty('--fs', String(scale));
 }
 
-export const FONT_SCALE = { m: 1, l: 1.15, xl: 1.3 };
+export const FONT_SCALE = { m: 1, l: 1.2, xl: 1.45 };

@@ -158,7 +158,7 @@ export default async function quiz(el, [id], ctx) {
           show(true);
         }
       }, n + 1 < qs.length ? 'Дальше' : 'Результат'));
-      feedback.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      next.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
   }
 
